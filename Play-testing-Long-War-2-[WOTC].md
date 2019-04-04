@@ -1,0 +1,38 @@
+If you would like to play test Long War 2 [WOTC], first: thank you! It's much appreciated.
+
+The game needs a lot of play testing to discover issues that appear later in a campaign than just within the first month. We also need to find out how it interacts with the new WOTC features, like the Chosen. We're particularly interested in game-breaking bugs or major balance issues.
+
+To get up and running, just follow these instructions:
+
+ 1. Download the [mod package](https://www.dropbox.com/s/g84kzxt9xphz9a1/LongWar2_WOTC-1.6-alpha-1.zip?dl=0) (from Dropbox)
+
+ 2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory
+
+ 3. Start the game with as few other mods as possible (and definitely **not** X2WOTCCommunityHighlander)
+
+    These quality of life mods seem to be OK:
+    
+    * Free Camera Rotation (although it overrides the left alt key by default)
+    * Evac All - WOTC
+    * Perfect Information [WOTC] (sort of: the aim is always 0% over enemy icons)
+    * Yet another F1
+
+ 4. Start a fresh campaign and disable Lost And Found. Do not try iron man!
+
+ 5. Make sure auto saving is enabled. It will make it easier to get a save file that you can attach to a bug report.
+
+ 5. You can try enabling red fog. All the other other gameplay settings are ignored, including the graze band (which doesn't exist in the current version).
+
+Some behaviour, like overwatch, is the same as vanilla WOTC rather than Long War 2. That will probably change in the future, but don't be surprised at seeing vanilla-like behaviour in some scenarios.
+
+Finally, have fun!
+
+## Reporting issues
+
+You will encounter problems in the game. [There are known ones already](https://github.com/pledbrook/lwotc/issues). If you would like to report an issue, please follow these steps:
+
+ 1. [Create an issue](https://github.com/pledbrook/lwotc/issues) in this GitHub repository
+
+ 2. Attach a save file that replicates the problem if possible
+
+ 3. Provide as much information as you can, including what other mods you have enabled, the steps that reproduce the problem, what the impact of the problem is, and so on.
