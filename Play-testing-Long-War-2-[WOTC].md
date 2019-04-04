@@ -17,6 +17,11 @@ To get up and running, just follow these instructions:
     * Perfect Information [WOTC] (sort of: the aim is always 0% over enemy icons)
     * Yet another F1
 
+    Note that these mods are already integrated into LW2 [WOTC]:
+
+    * robojumper's Squad Select
+    * Detailed Soldier Lists
+
  4. Start a fresh campaign and disable Lost And Found. Do not try iron man!
 
  5. Make sure auto saving is enabled. It will make it easier to get a save file that you can attach to a bug report.
