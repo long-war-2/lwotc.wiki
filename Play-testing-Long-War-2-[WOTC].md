@@ -34,9 +34,9 @@ Finally, have fun!
 
 ## Reporting issues
 
-You will encounter problems in the game. [There are known ones already](https://github.com/pledbrook/lwotc/issues). If you would like to report an issue, please follow these steps:
+You will encounter problems in the game. [There are known ones already](https://github.com/long-war-2/lwotc/issues). If you would like to report an issue, please follow these steps:
 
- 1. [Create an issue](https://github.com/pledbrook/lwotc/issues) in this GitHub repository
+ 1. [Create an issue](https://github.com/long-war-2/lwotc/issues) in this GitHub repository
 
  2. Attach a save file that replicates the problem if possible
 
