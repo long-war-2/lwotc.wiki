@@ -4,13 +4,20 @@ The game needs a lot of play testing to discover issues that appear later in a c
 
 To get up and running, just follow these instructions:
 
- 1. Download the [mod package](https://www.dropbox.com/s/g84kzxt9xphz9a1/LongWar2_WOTC-1.6-alpha-1.zip?dl=1) (from Dropbox)
+ 1. Download the [mod package](https://www.dropbox.com/s/pinexjshkk4y6q7/LongWar2_WOTC-1.6-alpha-2.zip?dl=0) (from Dropbox)
 
  2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory
 
- 3. Start the game with as few other mods as possible (and definitely **not** X2WOTCCommunityHighlander)
+    **Note** Remove any _LongWarOfTheChosen_ or _X2WOTCCommunityHighlander_ directory from the Mods folder before unpacking the distribution. The community highlander in the above package is compatible with version 1.17.0, but not other custom/patched versions of the highlander.
 
-    These quality of life mods seem to be OK:
+ 3. Start the game with the _Long War 2 [WOTC]_ and _X2WOTCCommunityHighlander_ mods selected.
+
+    Avoid these mods as they seem to cause crashes when launching some missions in LW2 [WOTC]:
+
+    * Missing Packages Fix + Resources
+    * Missing Packages Fix - Parcels and Maps Edition
+
+    These quality of life mods seem to work OK with LW2 [WOTC] if you want to use them:
     
     * Free Camera Rotation (although it overrides the left alt key by default)
     * Evac All - WOTC
@@ -22,7 +29,7 @@ To get up and running, just follow these instructions:
     * robojumper's Squad Select
     * Detailed Soldier Lists
 
- 4. Start a fresh campaign and disable Lost and Abandoned. Do not try iron man!
+ 4. Start a fresh campaign and disable Lost and Abandoned (unless you have a campaign from a previous LW2 [WOTC] alpha. Do not try iron man!
 
  5. Make sure auto saving is enabled. It will make it easier to get a save file that you can attach to a bug report.
 
