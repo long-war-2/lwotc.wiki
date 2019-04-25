@@ -9,8 +9,9 @@ To get up and running, just follow these instructions:
  2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory
 
     **Note** Remove any `LongWarOfTheChosen` or `X2WOTCCommunityHighlander` directory from the Mods folder before unpacking the distribution. The community highlander that comes in the LW2 [WOTC] alpha distribution is compatible with the published 1.17.0 highlander version, but not other custom/patched versions of it.
+ 3. Unsubscribe from X2WOTCCommunityHighlander if you're subscribed to it
 
- 3. Start the game with the _Long War 2 [WOTC]_ and _X2WOTCCommunityHighlander_ mods selected.
+ 4. Start the game with the _Long War 2 [WOTC]_ and _X2WOTCCommunityHighlander_ mods selected.
 
     Avoid these mods as they seem to cause crashes when launching some missions in LW2 [WOTC]:
 
@@ -19,9 +20,11 @@ To get up and running, just follow these instructions:
 
     These quality of life mods seem to work OK with LW2 [WOTC] if you want to use them:
     
+    * Additional Icons [WOTC]
     * Free Camera Rotation (although it overrides the left alt key by default)
     * Evac All - WOTC
     * Perfect Information [WOTC] (sort of: the aim is always 0% over enemy icons)
+    * TacticalUI Kill Counter
     * Yet another F1
 
     Note that these mods are already integrated into LW2 [WOTC]:
@@ -29,11 +32,11 @@ To get up and running, just follow these instructions:
     * robojumper's Squad Select
     * Detailed Soldier Lists
 
- 4. Start a fresh campaign and disable Lost and Abandoned (unless you have a campaign from a previous LW2 [WOTC] alpha). Do not try iron man!
+ 5. Start a fresh campaign and disable Lost and Abandoned (unless you have a campaign from a previous LW2 [WOTC] alpha). Do not try iron man!
 
- 5. Make sure auto saving is enabled. It will make it easier to get a save file that you can attach to a bug report.
+ 6. Make sure auto saving is enabled. It will make it easier to get a save file that you can attach to a bug report.
 
- 5. You can try enabling red fog. All the other other gameplay settings are ignored, including the graze band (which doesn't exist in the current version).
+ 7. You can try enabling red fog. All the other other gameplay settings are ignored, including the graze band (which doesn't exist in the current version).
 
 Some behaviour, like overwatch, is the same as vanilla WOTC rather than Long War 2. That will probably change in the future, but don't be surprised at seeing vanilla-like behaviour in some scenarios.
 
