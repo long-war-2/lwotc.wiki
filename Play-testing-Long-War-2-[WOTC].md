@@ -48,6 +48,6 @@ You will encounter problems in the game. [There are known ones already](https://
 
  1. [Create an issue](https://github.com/long-war-2/lwotc/issues) in this GitHub repository
 
- 2. Attach a save file that replicates the problem if possible
+ 2. Attach a zipped save file that replicates the problem if possible
 
  3. Provide as much information as you can, including what other mods you have enabled, the steps that reproduce the problem, what the impact of the problem is, and so on.
