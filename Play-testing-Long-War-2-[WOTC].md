@@ -4,7 +4,7 @@ The game needs a lot of play testing to discover issues that appear later in a c
 
 To get up and running, just follow these instructions:
 
- 1. Download the [mod package](https://www.dropbox.com/s/cnigkfz6u58gh48/LongWar2_WOTC-1.6-alpha-3.zip?dl=0?dl=0) for the current version — 1.6.0 alpha 3 — from Dropbox.
+ 1. Download the [mod package](https://www.dropbox.com/s/cnigkfz6u58gh48/LongWar2_WOTC-1.6-alpha-3.zip?dl=0) for the current version — 1.6.0 alpha 3 — from Dropbox.
 
  2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory
 
