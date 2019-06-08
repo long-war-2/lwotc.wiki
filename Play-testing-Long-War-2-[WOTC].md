@@ -21,7 +21,7 @@ To get up and running, just follow these instructions:
 
     We strongly recommend you subscribe to and enable these mods:
 
-    * [\[WOTC\] New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091)
+    * ~~[\[WOTC\] New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091)~~ **Edit** This doesn't work on the end of mission screen at the moment, so it probably shouldn't be used right now
     * [\[WotC\] Mod Config Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=667104300) - provides a "Mod Settings" button on the XCOM 2 options menu that gives you access to configuration settings for various mods, including robojumper's Squad Select
 
     These quality of life mods seem to work OK with LW2 [WOTC] if you want to use them:
