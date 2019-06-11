@@ -33,13 +33,16 @@ To get up and running, just follow these instructions:
     * [TacticalUI Kill Counter](https://steamcommunity.com/sharedfiles/filedetails/?id=749138678)
     * [Yet another F1](https://steamcommunity.com/sharedfiles/filedetails/?id=934236622)
 
+    In addition, we have a [[community-maintained list of mods and their compatibility|Mod-compatibility-(community-maintained)]].
+
     Note that these mods are already integrated into LW2 [WOTC]:
 
     * robojumper's Squad Select
     * Detailed Soldier Lists
 
- 5a. If you already have a LW2 [WOTC] campaign up and running, you can continue with that. Otherwise,
- 5b. Start a fresh campaign and disable Lost and Abandoned. Do not try iron man!
+ 5. If you already have a LW2 [WOTC] campaign up and running, you can continue with that.
+
+    Otherwise, start a fresh campaign and disable Lost and Abandoned. Do not try iron man!
 
  6. If you want to test play with the Chosen active, change the value of `ACTIVATE_CHOSEN` in the mod's _Config/XComLW_Overhaul.ini_ file to `true`.
 
