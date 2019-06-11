@@ -1,0 +1,58 @@
+This is a community-maintained list of mods and how they interact with Long War 2 [WOTC].
+
+### Incompatible (hard crash)
+
+ * _LW2 Show me the Skills_ - Revived - immediate crash
+ * _LW2 Tactical Suppressors_ - immediate crash
+ * _WOTC World War L_ - crash on spawning new Lost units?
+ * _LW2 View Infiltrating Squad_ - crash mid mission, error box blamed this mod??
+ * _Upcoming days in hours_ - hard in armory / soldier screens
+
+### Mods that do not function properly
+
+ * _Always bleed out_ (I guess due to LW2 tampering with the bleed out chances)
+ * _TLP: Unlocker_ - Beyond the basic weapons, it seems you cannot get the batch of weapons once you hit the mag tier.
+
+### Mods that hurt performance but work
+
+ * _WOTC Idle Suppression_ - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
+ * _Allies Unknown_ (As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably).
+
+### Mods that work with but have errors or issues
+
+ * _WOTC Cost-Based Ability Colours_ - mod functions, but causes some icons to be blank
+ * _RPGO_ - promotion screen issues (see post by Anxoczt) (PAL: This is because of issues with New Promotion Screen By Default. Once we get that working, this will not longer be an issue)
+ * _Grimis loot mod (WOTC)_ - item spawn rate not working as intended
+
+### Mods that seem to work without issue
+
+ * _Cost-Based Ability Colours Non-WOTC_
+ * _WOTC Show Health Values_
+ * _WOTC New Target Icons_
+ * _No Reveal Cinematics_
+ * _Disable More VO_
+ * _WOTC Advent Flashlights_
+ * _WOTC Extended Personnel Info_
+ * _Unrestricted Customization WOTC_
+ * _I am the commander here_
+ * _Less overwatch lockups_
+ * _After max level advancement_
+ * _Buildable Geths_
+ * _Disable any class_
+ * _Ballistic shields_
+ * _WOTC Flawless_
+ * _Soldier's development_
+ * _Primary secondaries_
+ * _WOTC dropship naration blackscreen fix_
+
+### Mods that seem to be working (undergoing testing)
+
+ * _WOTC Extended Information_
+ * _Covert Action Missions_
+ * _More Resistance Ops_
+ * _WOTC Robotic Spectre_
+
+### Unknown status (require more testing)
+
+ * _WOTC Fair Lost Targeting_
+ * _No rank up throttling_
