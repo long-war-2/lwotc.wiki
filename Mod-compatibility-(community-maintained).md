@@ -30,7 +30,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _WOTC Robotic Spectre_
  * _Covert Action Missions_
  * _WOTC Fair Lost Targeting_
- * _Upcoming events in hours_WOTC
+ * _Upcoming events in hours WOTC_
  * _WOTC Show Health Values_
  * _WOTC New Target Icons_
  * _No Reveal Cinematics_
