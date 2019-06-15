@@ -4,14 +4,14 @@ This is a community-maintained list of mods and how they interact with Long War 
 
  * _LW2 Show me the Skills_ - Revived - immediate crash
  * _LW2 Tactical Suppressors_ - immediate crash
- * _WOTC World War L_ - crash on spawning new Lost units?
  * _LW2 View Infiltrating Squad_ - crash mid mission, error box blamed this mod??
- * _Upcoming days in hours_ - hard in armory / soldier screens
+ * _Upcoming events in hours_ - hard crash in armory / soldier screens
 
 ### Mods that do not function properly
 
  * _Always bleed out_ (I guess due to LW2 tampering with the bleed out chances)
  * _TLP: Unlocker_ - Beyond the basic weapons, it seems you cannot get the batch of weapons once you hit the mag tier.
+ * _WOTC World War L_ - there are file conflicts between LWOTC and this. New units will function but the added skins/behaviour cause FPS loss during movement. Tested on 5 different Lost maps, hard crash on Lost spawn on 2 / 5 tests.
 
 ### Mods that hurt performance but work
 
@@ -27,6 +27,10 @@ This is a community-maintained list of mods and how they interact with Long War 
 ### Mods that seem to work without issue
 
  * _Cost-Based Ability Colours Non-WOTC_
+ * _WOTC Robotic Spectre_
+ * _Covert Action Missions_
+ * _WOTC Fair Lost Targeting_
+ * _Upcoming events in hours_WOTC
  * _WOTC Show Health Values_
  * _WOTC New Target Icons_
  * _No Reveal Cinematics_
@@ -48,11 +52,9 @@ This is a community-maintained list of mods and how they interact with Long War 
 ### Mods that seem to be working (undergoing testing)
 
  * _WOTC Extended Information_
- * _Covert Action Missions_
  * _More Resistance Ops_
- * _WOTC Robotic Spectre_
+ * _WOTC Electrical Damage Consistancy_
 
 ### Unknown status (require more testing)
 
- * _WOTC Fair Lost Targeting_
  * _No rank up throttling_
