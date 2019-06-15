@@ -54,6 +54,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _WOTC Extended Information_
  * _More Resistance Ops_
  * _WOTC Electrical Damage Consistancy_
+ * _WOTC Mechatronic Warfare: Spark Overhaul_
 
 ### Unknown status (require more testing)
 
