@@ -50,6 +50,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Soldier's development_
  * _Primary secondaries_
  * _WOTC dropship naration blackscreen fix_
+ * _Drone Reveal Animation_
 
 ### Mods that seem to be working (undergoing testing)
 
