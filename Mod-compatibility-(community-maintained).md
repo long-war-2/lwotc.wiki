@@ -23,6 +23,8 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _WOTC Cost-Based Ability Colours_ - mod functions, but causes some icons to be blank
  * _RPGO_ - promotion screen issues (see post by Anxoczt) (PAL: This is because of issues with New Promotion Screen By Default. Once we get that working, this will not longer be an issue)
  * _Grimis loot mod (WOTC)_ - item spawn rate not working as intended
+ * _Quicker Start_ - Correctly skips Gatecrasher, but soldiers will not be awarded XP
+ * _Commander's Choice_ - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
 
 ### Mods that seem to work without issue
 
