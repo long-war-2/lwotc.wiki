@@ -25,6 +25,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Grimis loot mod (WOTC)_ - item spawn rate not working as intended
  * _Quicker Start_ - Correctly skips Gatecrasher, but soldiers will not be awarded XP
  * _Commander's Choice_ - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
+ * _Drone Reveal Animation_ - Activation effects remain suspended in the air after the drone goes through the animation
 
 ### Mods that seem to work without issue
 
@@ -50,7 +51,6 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Soldier's development_
  * _Primary secondaries_
  * _WOTC dropship naration blackscreen fix_
- * _Drone Reveal Animation_
 
 ### Mods that seem to be working (undergoing testing)
 
