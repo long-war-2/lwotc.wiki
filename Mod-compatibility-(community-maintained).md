@@ -29,6 +29,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 
 ### Mods that seem to work without issue
 
+ * _Make Heals Persist_
  * _Cost-Based Ability Colours Non-WOTC_
  * _WOTC Robotic Spectre_
  * _Covert Action Missions_
