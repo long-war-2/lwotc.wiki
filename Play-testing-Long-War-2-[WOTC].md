@@ -6,7 +6,7 @@ To get up and running, just follow these instructions:
 
  1. Download the [mod package](https://www.dropbox.com/s/rrqebpn9g916hxc/LongWar2_WOTC-1.6-alpha-4.zip?dl=0) for the current version — 1.6.0 alpha 4 — from Dropbox.
 
- 2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory
+ 2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory (just create the 'Mods' directory if it doesn't already exist)
 
     **Note** Remove any `LongWarOfTheChosen` or `X2WOTCCommunityHighlander` directory from the Mods folder before unpacking the distribution. The community highlander that comes in the LW2 [WOTC] alpha distribution is compatible with the published 1.18.2 highlander version, but not other custom/patched versions of it (like the one used for the Covert Infiltration mod).
 
