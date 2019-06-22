@@ -8,7 +8,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Upcoming events in hours_ - hard crash in armory / soldier screens
 
 ### Mods that do not function properly
-
+ * _Show Infiltration percentage in Squad Select
  * _Always bleed out_ (I guess due to LW2 tampering with the bleed out chances)
  * _TLP: Unlocker_ - Beyond the basic weapons, it seems you cannot get the batch of weapons once you hit the mag tier.
  * _WOTC World War L_ - there are file conflicts between LWOTC and this. New units will function but the added skins/behaviour cause FPS loss during movement. Tested on 5 different Lost maps, hard crash on Lost spawn on 2 / 5 tests.
