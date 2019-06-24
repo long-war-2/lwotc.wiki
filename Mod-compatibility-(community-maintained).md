@@ -21,7 +21,8 @@ This is a community-maintained list of mods and how they interact with Long War 
 ### Mods that work with but have errors or issues
 
  * _WOTC Cost-Based Ability Colours_ - mod functions, but causes some icons to be blank
- * _RPGO_ - promotion screen issues (see post by Anxoczt) (PAL: This is because of issues with New Promotion Screen By Default. Once we get that working, this will not longer be an issue)
+ * _RPGO_ - promotion screen issues (see post by Anxoczt) (PAL: This is because of issues with New Promotion Screen By Default. Once we get that working, this will not longer be an issue) 
+Addendum to RPGO : More issues were discovered, all pistol related perks wont work due to LW2 change of turning them in to item rather than secondary weapon also gauntlent will not work on soldiers even if they have perks to use it.
  * _Grimis loot mod (WOTC)_ - item spawn rate not working as intended
  * _Quicker Start_ - Correctly skips Gatecrasher, but soldiers will not be awarded XP
  * _Commander's Choice_ - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
@@ -54,7 +55,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Soldier's development_
  * _Primary secondaries_
  * _WOTC dropship naration blackscreen fix_
-
+ * Flamer mod 2
 ### Mods that seem to be working (undergoing testing)
 
  * _WOTC Extended Information_
