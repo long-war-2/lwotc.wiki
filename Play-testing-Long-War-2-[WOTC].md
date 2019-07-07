@@ -4,7 +4,7 @@ The game needs a lot of play testing to discover issues that appear later in a c
 
 To get up and running, just follow these instructions:
 
- 1. Download the [mod package](https://www.dropbox.com/s/rrqebpn9g916hxc/LongWar2_WOTC-1.6-alpha-4.zip?dl=0) for the current version — 1.6.0 alpha 4 — from Dropbox.
+ 1. Download the [mod package](https://github.com/long-war-2/lwotc/releases/tag/v1.6.0-alpha-5) for the current version — 1.6.0 alpha 5. You can find the link to the zip at the bottom of the page.
 
  2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory (just create the 'Mods' directory if it doesn't already exist)
 
@@ -21,8 +21,14 @@ To get up and running, just follow these instructions:
 
     We strongly recommend you subscribe to and enable these mods:
 
-    * ~~[\[WOTC\] New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091)~~ **Edit** This doesn't work on the end of mission screen at the moment, so it probably shouldn't be used right now
+    * ~~[\[WOTC\] New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091)~~ **Edit** This is now integrated into LW2 [WOTC]
+    * [\[WOTC\] Stats on New Promotion Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=1716973380)
     * [\[WotC\] Mod Config Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=667104300) - provides a "Mod Settings" button on the XCOM 2 options menu that gives you access to configuration settings for various mods, including robojumper's Squad Select
+
+    You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/filedetails/?id=1183444470) mod, but you will need to follow these steps to do so:
+
+    * Edit the LW2 [WOTC] config file _XComPerfectInformation.ini_ and change the `ENABLE_PERFECT_INFORMATION` entry to `false`
+    * Open the mod settings for Extended Information and *disable* anything related to Aim Assist
 
     These quality of life mods seem to work OK with LW2 [WOTC] if you want to use them:
     
@@ -39,10 +45,11 @@ To get up and running, just follow these instructions:
 
     * robojumper's Squad Select
     * Detailed Soldier Lists
+    * New Promotion Screen By Default
+    * LW2: View Infiltrating Squad
+    * LW2 Information Display
 
- 5. If you already have a LW2 [WOTC] campaign up and running, you can continue with that.
-
-    Otherwise, start a fresh campaign and disable Lost and Abandoned. Do not try iron man!
+ 5. Start a fresh campaign with alpha 5 and disable Lost and Abandoned. Do not try iron man!
 
  6. If you want to test play with the Chosen active, change the value of `ACTIVATE_CHOSEN` in the mod's _Config/XComLW_Overhaul.ini_ file to `true`.
 
@@ -62,8 +69,10 @@ Finally, have fun!
 
 You will encounter problems in the game. [There are known ones already](https://github.com/long-war-2/lwotc/issues). If you would like to report an issue, please follow these steps:
 
- 1. [Create an issue](https://github.com/long-war-2/lwotc/issues) in this GitHub repository
+ 1. If you're having problems starting the game, try clearing your config directory (_Documents\My Games\XCOM2 War of the Chosen\XComGame\Config_) and moving your _profile.bin_ file out of the _SaveData_ directory (which is next to the _Config_ folder)
 
- 2. Attach a zipped save file that replicates the problem if possible
+ 2. [Create an issue](https://github.com/long-war-2/lwotc/issues) in this GitHub repository if you're still having issues.
 
- 3. Provide as much information as you can, including what other mods you have enabled, the steps that reproduce the problem, what the impact of the problem is, and so on.
+ 3. Attach a zipped save file that replicates the problem if possible. If you have an autosave, please load it and then save it explicitly with an meaningful name.
+
+ 4. Provide as much information as you can, including what other mods you have enabled, the steps that reproduce the problem, what the impact of the problem is, and so on.
