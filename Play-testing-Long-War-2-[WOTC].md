@@ -2,9 +2,11 @@ If you would like to play test Long War 2 [WOTC], first: thank you! It's much ap
 
 The game needs a lot of play testing to discover issues that appear later in a campaign than just within the first month. We also need to find out how it interacts with the new WOTC features, like the Chosen. We're particularly interested in game-breaking bugs or major balance issues.
 
+**Note** There is a hot patch for alpha 5, 1.6.0-alpha-5.1, that fixes a bug with psi operatives gaining promotions only very, very slowly.
+
 To get up and running, just follow these instructions:
 
- 1. Download the [mod package](https://github.com/long-war-2/lwotc/releases/tag/v1.6.0-alpha-5) for the current version — 1.6.0 alpha 5. You can find the link to the zip at the bottom of the page.
+ 1. Download the [mod package](https://github.com/long-war-2/lwotc/releases/tag/v1.6.0-alpha-5) for the current version — 1.6.0 alpha 5.1. You can find the link to the zip at the bottom of the page.
 
  2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory (just create the 'Mods' directory if it doesn't already exist)
 
