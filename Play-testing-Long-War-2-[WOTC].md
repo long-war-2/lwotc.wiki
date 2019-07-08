@@ -59,9 +59,7 @@ To get up and running, just follow these instructions:
 
  7. Make sure auto saving is enabled. It will make it easier to get a save file that you can attach to a bug report.
 
- 8. You can try enabling red fog. All the other other gameplay settings are ignored, including the graze band (which doesn't exist in the current version).
-
-Some behaviour, like overwatch, is the same as vanilla WOTC rather than Long War 2. That will probably change in the future, but don't be surprised at seeing vanilla-like behaviour in some scenarios.
+Some behaviour, like overwatch, is the same as vanilla WOTC rather than Long War 2. That will probably change in the future, but don't be surprised at seeing vanilla-like behaviour in some scenarios. To change that overwatch behaviour back to the original game, you can use the [Revert Overwatch Rules](https://steamcommunity.com/sharedfiles/filedetails/?id=1127539414) mod.
 
 Finally, have fun!
 
