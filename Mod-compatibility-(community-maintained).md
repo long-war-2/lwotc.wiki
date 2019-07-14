@@ -62,7 +62,18 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _More Resistance Ops_
  * _WOTC Electrical Damage Consistancy_
  * _WOTC Mechatronic Warfare: Spark Overhaul_
-
+ * _Multiple Covert Actions_
+ * _Don't unequip_
+ * _[WOTC] Civilians Revamped_
+ * _Bondmates With More Benefits_
+ * _[WOTC] Modify Continent Bonus_
+ * _Blackmarket Usage_
+ * _Ultimate Workshop Reloaded WOTC_
+ * _[WotC] I'm the Commander here_
+ * _[WOTC] LifetimeStats_
+ * _WotC: Color Coded Bonds_
+ * _Cross Weapon Training_
+ * _[WotC] I'm the Commander here_
 ### Unknown status (require more testing)
 
  * _No rank up throttling_
