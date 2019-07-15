@@ -56,6 +56,14 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _Primary secondaries_
  * _WOTC dropship naration blackscreen fix_
  * Flamer mod 2
+ * _[WOTC] Modify Continent Bonus_
+ * _Blackmarket Usage_
+ * _[WOTC] LifetimeStats_
+ * _WotC: Color Coded Bonds_
+ * _Stop Wasting My Time - WotC_
+ * _Still Stop Wasting My Time_
+ * _Instant Avenger Menus - WotC_
+ * _Evac All - WotC_
 ### Mods that seem to be working (undergoing testing)
 
  * _WOTC Extended Information_
@@ -66,14 +74,9 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _Don't unequip_
  * _[WOTC] Civilians Revamped_
  * _Bondmates With More Benefits_
- * _[WOTC] Modify Continent Bonus_
- * _Blackmarket Usage_
  * _Ultimate Workshop Reloaded WOTC_
- * _[WotC] I'm the Commander here_
- * _[WOTC] LifetimeStats_
- * _WotC: Color Coded Bonds_
  * _Cross Weapon Training_
- * _[WotC] I'm the Commander here_
+ * _Unrestricted Skirmisher Reflexes_
 ### Unknown status (require more testing)
 
  * _No rank up throttling_
