@@ -27,9 +27,9 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _Quicker Start_ - Correctly skips Gatecrasher, but soldiers will not be awarded XP
  * _Commander's Choice_ - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
  * _Drone Reveal Animation_ - Activation effects remain suspended in the air after the drone goes through the animation
+ * _Don't unequip_ - It seems to work sometime, but soldiers still unequip in a few occasions.
 
 ### Mods that seem to work without issue
-
 
  * _Hack Plus - WOTC_
  * _Make Heals Persist_
@@ -64,19 +64,19 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _Still Stop Wasting My Time_
  * _Instant Avenger Menus - WotC_
  * _Evac All - WotC_
+ * _Unrestricted Skirmisher Reflexes_
+ * _Multiple Covert Actions_
+
 ### Mods that seem to be working (undergoing testing)
 
  * _WOTC Extended Information_
  * _More Resistance Ops_
  * _WOTC Electrical Damage Consistancy_
  * _WOTC Mechatronic Warfare: Spark Overhaul_
- * _Multiple Covert Actions_
- * _Don't unequip_
  * _[WOTC] Civilians Revamped_
  * _Bondmates With More Benefits_
- * _Ultimate Workshop Reloaded WOTC_
  * _Cross Weapon Training_
- * _Unrestricted Skirmisher Reflexes_
+
 ### Unknown status (require more testing)
 
  * _No rank up throttling_
