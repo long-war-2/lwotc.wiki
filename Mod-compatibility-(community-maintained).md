@@ -17,6 +17,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 
  * _WOTC Idle Suppression_ - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * _Allies Unknown_ (As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably).
+ * _New Promotion Screen By Default_ - will allow you to get multiple skills from each rank. But will cause stuttering lag on the Geoscape. Will also make the game way too easy if you have enough AP, unless that's what you want. It is pretty much integrated into the LWOTC mod already.
 
 ### Mods that work with but have errors or issues
 
