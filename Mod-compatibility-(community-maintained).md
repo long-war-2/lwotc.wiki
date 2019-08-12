@@ -6,6 +6,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _LW2 Tactical Suppressors_ - immediate crash
  * _LW2 View Infiltrating Squad_ - crash mid mission, error box blamed this mod??
  * _Upcoming events in hours_ - hard crash in armory / soldier screens
+ * _Nice DropShip (De)Briefing_ - hard crash when a fight starts, the first shot is taken.
 
 ### Mods that do not function properly
  * _Show Infiltration percentage in Squad Select
