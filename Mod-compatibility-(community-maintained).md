@@ -17,7 +17,6 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _WOTC World War L_ - there are file conflicts between LWOTC and this. New units will function but the added skins/behaviour cause FPS loss during movement. Tested on 5 different Lost maps, hard crash on Lost spawn on 2 / 5 tests.
  * _LW2: Rebel Job Selector_ - Game will load and mod will work, however you can not assign a haven advisor. Also doe something to the soldier screen in the barracks.
  * _Facility Hunt, Guerilla, Liberate, and Manufacture Jobs_ - Game will load and mod will work, however you can not assign a haven advisor. Also doe something to the soldier screen in the barracks.
- * _Remove Missing Mods for WotC_ - loads but no button to remove mods.
  * _LW2: Better Squad Icon Selector_ - squads button are hidden after installing.
 
 ### Mods that hurt performance but work
@@ -83,6 +82,7 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _One Million Colours_
  * _One Million Colours Plugin For WOTC_
  * _[WotC] Military Camouflage Patterns_
+ * _Remove Missing Mods for WotC_
 
 ### Mods that seem to be working (undergoing testing)
 
