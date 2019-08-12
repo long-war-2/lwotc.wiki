@@ -18,6 +18,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _LW2: Rebel Job Selector_ - Game will load and mod will work, however you can not assign a haven advisor. Also does something to the soldier screen in the barracks.
  * _Facility Hunt, Guerilla, Liberate, and Manufacture Jobs_ - Game will load and mod will work, however you can not assign a haven advisor. Also does something to the soldier screen in the barracks.
  * _LW2: Better Squad Icon Selector_ - squads button are hidden after installing.
+ * _No Drop-down Lists_ - lets you select a soldier but then after selecting soldier screen is blank.
 
 ### Mods that hurt performance but work
 
