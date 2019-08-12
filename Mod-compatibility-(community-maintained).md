@@ -12,7 +12,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Always bleed out_ (I guess due to LW2 tampering with the bleed out chances)
  * _TLP: Unlocker_ - Beyond the basic weapons, it seems you cannot get the batch of weapons once you hit the mag tier.
  * _WOTC World War L_ - there are file conflicts between LWOTC and this. New units will function but the added skins/behaviour cause FPS loss during movement. Tested on 5 different Lost maps, hard crash on Lost spawn on 2 / 5 tests.
- * _[WOTC] Soldier Development_ Not working at all but won't crash the game.
+
 
 ### Mods that hurt performance but work
 
@@ -83,7 +83,7 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _[WOTC] Peek From Concealment_
  * _[WOTC][WIP] Rocket Launchers by Iridar_
  * _[WOTC] Disposable Rocket Launchers_
-  
+ * _[WOTC] Soldier Development_ 
 
 ### Unknown status (require more testing)
 
