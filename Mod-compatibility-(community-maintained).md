@@ -83,6 +83,7 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _One Million Colours Plugin For WOTC_
  * _[WotC] Military Camouflage Patterns_
  * _Remove Missing Mods for WotC_
+ * _WOTC Save Games Delete All Option_
 
 ### Mods that seem to be working (undergoing testing)
 
@@ -102,6 +103,7 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _WOTC Flawless_
  * _More Cities WotC_
  * _New Countries_
+ * _WotC Mod Everything Reloaded_
 
 ### Unknown status (require more testing)
 
