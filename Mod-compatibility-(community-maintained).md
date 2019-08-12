@@ -7,13 +7,18 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _LW2 View Infiltrating Squad_ - crash mid mission, error box blamed this mod??
  * _Upcoming events in hours_ - hard crash in armory / soldier screens
  * _Nice DropShip (De)Briefing_ - hard crash when a fight starts, the first shot is taken.
-
+ * _Overwatch All/Others and Overwatch All/Others WotC_ hard crash when putting all troops in overwatch, sometimes will make it through and crash on first shot.
+ * _Grimy's Loot Mod: Long War 2 OPEN BETA_ - game will not load.
+ 
 ### Mods that do not function properly
  * _Show Infiltration percentage in Squad Select
  * _Always bleed out_ (I guess due to LW2 tampering with the bleed out chances)
  * _TLP: Unlocker_ - Beyond the basic weapons, it seems you cannot get the batch of weapons once you hit the mag tier.
  * _WOTC World War L_ - there are file conflicts between LWOTC and this. New units will function but the added skins/behaviour cause FPS loss during movement. Tested on 5 different Lost maps, hard crash on Lost spawn on 2 / 5 tests.
-
+ * _LW2: Rebel Job Selector_ - Game will load and mod will work, however you can not assign a haven advisor. Also doe something to the soldier screen in the barracks.
+ * _Facility Hunt, Guerilla, Liberate, and Manufacture Jobs_ - Game will load and mod will work, however you can not assign a haven advisor. Also doe something to the soldier screen in the barracks.
+ * _Remove Missing Mods for WotC_ - loads but no button to remove mods.
+ * _LW2: Better Squad Icon Selector_ - squads button are hidden after installing.
 
 ### Mods that hurt performance but work
 
@@ -26,7 +31,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _WOTC Cost-Based Ability Colours_ - mod functions, but causes some icons to be blank
  * _RPGO_ - promotion screen issues (see post by Anxoczt) (PAL: This is because of issues with New Promotion Screen By Default. Once we get that working, this will not longer be an issue) 
 Addendum to RPGO : More issues were discovered, all pistol related perks wont work due to LW2 change of turning them in to item rather than secondary weapon also gauntlent will not work on soldiers even if they have perks to use it.
- * _Grimis loot mod (WOTC)_ - item spawn rate not working as intended
+ * _Grimy's loot mod (WOTC)_ - item spawn rate not working as intended. *spawn rate can be adjusted in config file
  * _Quicker Start_ - Correctly skips Gatecrasher, but soldiers will not be awarded XP
  * _Commander's Choice_ - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
  * _Drone Reveal Animation_ - Activation effects remain suspended in the air after the drone goes through the animation
@@ -70,6 +75,14 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _Unrestricted Skirmisher Reflexes_
  * _Multiple Covert Actions_
  * _[WOTC] Hand to Hand Abilities_
+ * _More Breakthroughs_
+ * _[WotC] Melee Weapon Breakthrough_
+ * _DLC Breakthroughs Support_
+ * _XXL Tattoo - War of the Chosen_
+ * _Custom Face Paints_
+ * _One Million Colours_
+ * _One Million Colours Plugin For WOTC_
+ * _[WotC] Military Camouflage Patterns_
 
 ### Mods that seem to be working (undergoing testing)
 
@@ -85,6 +98,10 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _[WOTC][WIP] Rocket Launchers by Iridar_
  * _[WOTC] Disposable Rocket Launchers_
  * _[WOTC] Soldier Development_ 
+ * _Mod Achievement System_
+ * _WOTC Flawless_
+ * _More Cities WotC_
+ * _New Countries_
 
 ### Unknown status (require more testing)
 
