@@ -15,8 +15,6 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Always bleed out_ (I guess due to LW2 tampering with the bleed out chances)
  * _TLP: Unlocker_ - Beyond the basic weapons, it seems you cannot get the batch of weapons once you hit the mag tier.
  * _WOTC World War L_ - there are file conflicts between LWOTC and this. New units will function but the added skins/behaviour cause FPS loss during movement. Tested on 5 different Lost maps, hard crash on Lost spawn on 2 / 5 tests.
- * _LW2: Rebel Job Selector_ - Game will load and mod will work, however you can not assign a haven advisor. Also does something to the soldier screen in the barracks.
- * _Facility Hunt, Guerilla, Liberate, and Manufacture Jobs_ - Game will load and mod will work, however you can not assign a haven advisor. Also does something to the soldier screen in the barracks.
  * _LW2: Better Squad Icon Selector_ - squads button are hidden after installing.
  * _No Drop-down Lists_ - lets you select a soldier but then after selecting soldier screen is blank.
 
@@ -105,6 +103,11 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _More Cities WotC_
  * _New Countries_
  * _WotC Mod Everything Reloaded_
+ * _LW2: Rebel Job Selector_
+ * _Facility Hunt Job_ 
+ * _Guerilla Job_
+ * _Liberate Job_
+ * _Manufacture Job_
 
 ### Unknown status (require more testing)
 
