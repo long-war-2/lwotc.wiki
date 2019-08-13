@@ -35,11 +35,11 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _Drone Reveal Animation_ - Activation effects remain suspended in the air after the drone goes through the animation
  * _Don't unequip_ - It seems to work sometime, but soldiers still unequip in a few occasions.
  * _I am the commander here_ - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
- * _LW2: Rebel Job Selector_ - Breaks Squad Selection in barracks.
- * _Facility Hunt Job_ - Breaks Squad Selection in barracks, not sure if it works, but doesn't crash or hang the game. Can also choose job.
- * _Guerilla Job_ - Breaks Squad Selection in barracks, not sure if it works, but doesn't crash or hang the game. Can also choose job.
- * _Liberate Job_ - Breaks Squad Selection in barracks, not sure if it works, but doesn't crash or hang the game. Can also choose job.
- * _Manufacture Job_ - Breaks Squad Selection in barracks, not sure if it works, but doesn't crash or hang the game. Can also choose job.
+ * _LW2: Rebel Job Selector_ - Breaks Squad Selection in armory. *Testing to see if it can be worked around.
+ * _Facility Hunt Job_ - Breaks Squad Selection in armory, not sure if it works, but doesn't crash or hang the game. Can also choose job.
+ * _Guerilla Job_ - Breaks Squad Selection in armory, not sure if it works, but doesn't crash or hang the game. Can also choose job.
+ * _Liberate Job_ - Breaks Squad Selection in armory, not sure if it works, but doesn't crash or hang the game. Can also choose job.
+ * _Manufacture Job_ - Breaks Squad Selection in armory, not sure if it works, but doesn't crash or hang the game. Can also choose job.
 
 ### Mods that seem to work without issue
 
