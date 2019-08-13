@@ -7,7 +7,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _LW2 View Infiltrating Squad_ - crash mid mission, error box blamed this mod??
  * _Upcoming events in hours_ - hard crash in armory / soldier screens
  * _Nice DropShip (De)Briefing_ - hard crash when a fight starts, the first shot is taken.
- * _Overwatch All/Others and Overwatch All/Others WotC_ hard crash when putting all troops in overwatch, sometimes will make it through and crash on first shot.
+ * _Overwatch All/Others_ - Throws error when starting game.
  * _Grimy's Loot Mod: Long War 2 OPEN BETA_ - game will not load.
  
 ### Mods that do not function properly
@@ -22,6 +22,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Guerilla Job_ - Breaks Squad Selection in armory and in deployment screen, not sure if it works, but doesn't crash or hang the game. Can also choose job.
  * _Liberate Job_ - Breaks Squad Selection in armory and in deployment screen, not sure if it works, but doesn't crash or hang the game. Can also choose job.
  * _Manufacture Job_ - Breaks Squad Selection in armory and in deployment screen, not sure if it works, but doesn't crash or hang the game. Can also choose job.
+ * _Overwatch All/Others WotC_ hard - Doesn't even show up in abilities, game loads fine though.
 
 ### Mods that hurt performance but work
 
