@@ -109,6 +109,7 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _More Cities WotC_
  * _New Countries_
  * _WotC Mod Everything Reloaded_
+ * _[WOTC] Spart's Standalone Multipurpose Combat Rifles_ - Note: visual changes only, damages are the same as default weapons of same type.
 
 ### Unknown status (require more testing)
 
