@@ -9,6 +9,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Nice DropShip (De)Briefing_ - hard crash when a fight starts, the first shot is taken.
  * _Overwatch All/Others_ - Throws error when starting game.
  * _Grimy's Loot Mod: Long War 2 OPEN BETA_ - game will not load.
+ * _Squad Cohesion_ - Throws errors and won't load.
  
 ### Mods that do not function properly
  * _Show Infiltration percentage in Squad Select
@@ -89,6 +90,7 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _[WotC] Military Camouflage Patterns_
  * _Remove Missing Mods for WotC_
  * _WOTC Save Games Delete All Option_
+ * _LW2: Requested Squad Icons_
 
 ### Mods that seem to be working (undergoing testing)
 
@@ -110,6 +112,7 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _New Countries_
  * _WotC Mod Everything Reloaded_
  * _[WOTC] Spart's Standalone Multipurpose Combat Rifles_ - Note: visual changes only, damages are the same as default weapons of same type.
+ * _No Drop-down Lists_
 
 ### Unknown status (require more testing)
 
