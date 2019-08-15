@@ -113,6 +113,7 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _WotC Mod Everything Reloaded_
  * _[WOTC] Spart's Standalone Multipurpose Combat Rifles_ - Note: visual changes only, damages are the same as default weapons of same type.
  * _No Drop-down Lists_
+ * _WotC: Show GTS Class Counts_ - Doesn't show up on GTS screen, however shows up on soldier list. 
 
 ### Unknown status (require more testing)
 
