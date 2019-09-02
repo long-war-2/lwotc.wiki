@@ -85,14 +85,20 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _DLC Breakthroughs Support_
  * _XXL Tattoo - War of the Chosen_
  * _Custom Face Paints_
- * _One Million Colours_
- * _One Million Colours Plugin For WOTC_
+ * _One Million Colours - https://steamcommunity.com/sharedfiles/filedetails/?id=1091135816_
+ * _One Million SPARK Colours - https://steamcommunity.com/sharedfiles/filedetails/?id=1134598754_
+ * _One Million Colours Plugin For WOTC - https://steamcommunity.com/sharedfiles/filedetails/?id=1133948141_
  * _[WotC] Military Camouflage Patterns_
- * _Remove Missing Mods for WotC_
+ * _Remove Missing Mods for WotC - https://steamcommunity.com/sharedfiles/filedetails/?id=1127050498_
  * _WOTC Save Games Delete All Option_
  * _WOTC Loot Mind Control - https://steamcommunity.com/sharedfiles/filedetails/?id=1130134672_
  * _WotC Revival Protocol Fixes - https://steamcommunity.com/sharedfiles/filedetails/?id=1123037187_
  * _WOTC Facility Clearing UI Indicator Fix - https://steamcommunity.com/sharedfiles/filedetails/?id=1130714554_
+ * _[WOTC] Peek From Concealment - https://steamcommunity.com/sharedfiles/filedetails/?id=1123555539_
+ * _Peek From Concealment UI Fix (REQUIRES Gotcha Again to function) - https://steamcommunity.com/sharedfiles/filedetails/?id=1136981000_
+ * _Soundtrack Restoration - WotC + TLE - https://steamcommunity.com/sharedfiles/filedetails/?id=1137361817_
+
+
 
 ### Mods that seem to be working (undergoing testing)
 
@@ -103,8 +109,6 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _[WOTC] Civilians Revamped_
  * _Bondmates With More Benefits_
  * _Cross Weapon Training_
- * _Peek From Concealment UI Fix_
- * _[WOTC] Peek From Concealment_
  * _[WOTC][WIP] Rocket Launchers by Iridar_
  * _[WOTC] Disposable Rocket Launchers_
  * _[WOTC] Soldier Development_ 
