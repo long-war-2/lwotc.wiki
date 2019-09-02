@@ -90,10 +90,9 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _[WotC] Military Camouflage Patterns_
  * _Remove Missing Mods for WotC_
  * _WOTC Save Games Delete All Option_
- * _[url=https://steamcommunity.com/sharedfiles/filedetails/?id=1130134672]WOTC Loot Mind Control
-[/url]_
- * _[url=https://steamcommunity.com/sharedfiles/filedetails/?id=1123037187]WotC Revival Protocol Fixes_
- * _[url=https://steamcommunity.com/sharedfiles/filedetails/?id=1130714554]WOTC Facility Clearing UI Indicator Fix_
+ * _WOTC Loot Mind Control - https://steamcommunity.com/sharedfiles/filedetails/?id=1130134672_
+ * _WotC Revival Protocol Fixes - https://steamcommunity.com/sharedfiles/filedetails/?id=1123037187_
+ * _WOTC Facility Clearing UI Indicator Fix - https://steamcommunity.com/sharedfiles/filedetails/?id=1130714554_
 
 ### Mods that seem to be working (undergoing testing)
 
