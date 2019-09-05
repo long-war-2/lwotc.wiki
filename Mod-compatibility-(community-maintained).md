@@ -97,6 +97,8 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _[WOTC] Peek From Concealment - https://steamcommunity.com/sharedfiles/filedetails/?id=1123555539_
  * _Peek From Concealment UI Fix (REQUIRES Gotcha Again to function) - https://steamcommunity.com/sharedfiles/filedetails/?id=1136981000_
  * _Soundtrack Restoration - WotC + TLE - https://steamcommunity.com/sharedfiles/filedetails/?id=1137361817_
+ * _[WOTC] Numeric Health Display_
+ * _Smooth Scrolling_
 
 
 
