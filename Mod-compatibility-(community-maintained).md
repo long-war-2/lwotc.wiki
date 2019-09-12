@@ -99,7 +99,7 @@ Addendum to RPGO : More issues were discovered, all pistol related perks wont wo
  * _Soundtrack Restoration - WotC + TLE - https://steamcommunity.com/sharedfiles/filedetails/?id=1137361817_
  * _[WOTC] Numeric Health Display_
  * _Smooth Scrolling_
-
+ * _Smart Overwatch All (WOTC)_ - Works fine, but would require some ini tweaking to make the stock-equipped soldiers to steady weapon rather than overwatch/hunker
 
 
 ### Mods that seem to be working (undergoing testing)
