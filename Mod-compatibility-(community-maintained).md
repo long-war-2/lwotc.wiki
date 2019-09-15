@@ -12,7 +12,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Squad Cohesion_ - Throws errors and won't load.
  
 ### Mods that do not function properly
-* _RPGO_ -  No longer functions properly since Beta, soldiers cannot recieve more than a single ability per rank, defeating the main function of the mod. Furthermore, certain addons will break LW2 classes (Technicals), pistols nor LW2 new weapons will malfunction even with perks that support them. And there are many more problems that i could list in this entry but lets keep it short.
+* _RPGO_ -  No longer functions properly since Beta, soldiers cannot recieve more than a single ability per rank, defeating the main function of the mod. Furthermore, certain addons will break LW2 classes (Technicals), pistols and LW2 new weapons will malfunction even with perks that support them. And there are many more problems that i could list in this entry but lets keep it short.
  * _Show Infiltration percentage in Squad Select_ (this is now integrated into LWOTC)
  * _Always bleed out_ (I guess due to LW2 tampering with the bleed out chances)
  * _TLP: Unlocker_ - Beyond the basic weapons, it seems you cannot get the batch of weapons once you hit the mag tier.
