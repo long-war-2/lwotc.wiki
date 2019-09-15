@@ -12,6 +12,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Squad Cohesion_ - Throws errors and won't load.
  
 ### Mods that do not function properly
+* _RPGO_ -  No longer functions properly since Beta, soldiers cannot recieve more than a single ability per rank, defeating the main function of the mod. Furthermore, certain addons will break LW2 classes (Technicals), pistols nor LW2 new weapons will malfunction even with perks that support them. And there are many more problems that i could list in this entry but lets keep it short.
  * _Show Infiltration percentage in Squad Select_ (this is now integrated into LWOTC)
  * _Always bleed out_ (I guess due to LW2 tampering with the bleed out chances)
  * _TLP: Unlocker_ - Beyond the basic weapons, it seems you cannot get the batch of weapons once you hit the mag tier.
@@ -34,8 +35,6 @@ This is a community-maintained list of mods and how they interact with Long War 
 ### Mods that work with but have errors or issues
 
  * _WOTC Cost-Based Ability Colours_ - mod functions, but causes some icons to be blank
- * _RPGO_ - promotion screen issues (see post by Anxoczt) (PAL: This is because of issues with New Promotion Screen By Default. Once we get that working, this will not longer be an issue) 
-Addendum to RPGO : More issues were discovered, all pistol related perks wont work due to LW2 change of turning them in to item rather than secondary weapon also gauntlent will not work on soldiers even if they have perks to use it.
  * _Grimy's loot mod (WOTC)_ - item spawn rate not working as intended. *spawn rate can be adjusted in config file
  * _Quicker Start_ - Correctly skips Gatecrasher, but soldiers will not be awarded XP
  * _Commander's Choice_ - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
