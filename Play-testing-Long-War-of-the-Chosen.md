@@ -10,7 +10,7 @@ To get up and running, just follow these instructions:
 
     **Note** Remove any `LongWarOfTheChosen` or `X2WOTCCommunityHighlander` directory from the Mods folder before unpacking the distribution. The community highlander that comes in the LWOTC beta distribution is compatible with the published 1.18.2 highlander version and the current beta highlander, but not other custom/patched versions of it.
 
- 3. Unsubscribe from X2WOTCCommunityHighlander if you're subscribed to it.
+ 3. Unsubscribe from [X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495) if you're subscribed to it.
 
  4. Subscribe to these required mods:
 
