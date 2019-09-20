@@ -72,19 +72,19 @@ This is a community-maintained list of mods and how they interact with Long War 
 
 ### Mods that hurt performance but work:
 
- * _WOTC Idle Suppression_ - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
- * _Allies Unknown_ (As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably).
- * _New Promotion Screen By Default_ - will allow you to get multiple skills from each rank. But will cause stuttering lag on the Geoscape. Will also make the game way too easy if you have enough AP, unless that's what you want. It is pretty much integrated into the LWOTC mod already.
+ * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
+ * Allies Unknown (As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably).
+ * New Promotion Screen By Default - will allow you to get multiple skills from each rank. But will cause stuttering lag on the Geoscape. Will also make the game way too easy if you have enough AP, unless that's what you want. It is pretty much integrated into the LWOTC mod already.
 
 ### Mods that work but have minor issues:
 
- * _WOTC Cost-Based Ability Colours_ - mod functions, but causes some icons to be blank
- * _Grimy's loot mod (WOTC)_ - item spawn rate not working as intended. *spawn rate can be adjusted in config file
- * _Quicker Start_ - Correctly skips Gatecrasher, but soldiers will not be awarded XP
- * _Commander's Choice_ - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
- * _Drone Reveal Animation_ - Activation effects remain suspended in the air after the drone goes through the animation
- * _Don't unequip_ - It seems to work sometime, but soldiers still unequip in a few occasions.
- * _I am the commander here_ - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
+ * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank
+ * Grimy's loot mod (WOTC) - item spawn rate not working as intended. *spawn rate can be adjusted in config file
+ * Quicker Start - Correctly skips Gatecrasher, but soldiers will not be awarded XP
+ * Commander's Choice - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
+ * Drone Reveal Animation - Activation effects remain suspended in the air after the drone goes through the animation
+ * Don't unequip - It seems to work sometime, but soldiers still unequip in a few occasions.
+ * I am the commander here - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
 *  Yet Another F1
 
 ### Compatible Mods (as of 2019/09/19):
