@@ -11,6 +11,64 @@ This is a community-maintained list of mods and how they interact with Long War 
 * Map mods compatible with WotC should all work as well, but they probably should be tested to be safe
 * Read each mod’s descriptions and comment section thoroughly, there are quite a few abandoned mods and it is worth a few minutes to avoid hours of frustration when you are twenty hours into your campaign and you get an unsolvable CTD.
 * War of the Chosen was released on August 29th, 2017 if a mod has not been updated since that date, and it is not specifically identified in the description or comments as “works with WotC” it is a safe bet that that mod will not be compatible.
+### Mods Required by LWotC: 
+**_Install these prior to starting your first campaign_**
+* Better Second Wave Mod Support
+* wotc: robojumper's Squad Select
+* [WOTC] Revert Overwatch Rules Change
+
+
+
+### Mods integrated into LWotC or mods where the functionality is included or duplicated:
+
+**_Don't install these mods_:**
+
+* 30 Ability Icons
+* Advanced Modular Weapons
+* Berserker Shaky Camera Fix
+* Better Laboratory
+* BleedOutMod
+* CutContentAmmo
+* Detailed Soldier Lists
+* Dragonpunk: Second Wave Plus
+* EU Aim Rolls
+* Explosions Destroy Corpses
+* Hero Class Rebalnce
+* Long War 2
+* Long War Alien Pack
+* Long War Hero Perk Pack
+* Long War Laser Pack
+* Long War Leader Pack
+* Long War Perk Pack
+* Long War SMG Pack
+* Long War Toolbox
+* LW Promotion Screen For Vanilla
+* LW2 Information Display
+* LW2: View Infiltrating Squad
+* Make Neutralize All Enemies Objective Optional
+* Mission Penalty Rebalance
+* New Promotion Screen by Default
+* Not Enough Skirmishing
+* Panic Mod
+* Permanent Dark Events
+* Realistic Panic Behavior
+* Reinforcement Missions
+* Reliable Smoke
+* Remove Rage Shaking Cam
+* Remove Unconsciousness Tests
+* Revival Protocol and Restoration Fix
+* Reward Decks Refresher
+* Show Defense in Armory
+* Show Infiltration percentage in Squad Select
+* Simple Red Fog
+* Skillful Skirmishing
+* Skulljack Feedback Fix
+* Supreme Focus
+* SWR Hidden Potential 
+* SWR Not Created Equal
+* Tempest Combat
+* Templar Reflect on Parry
+* Working Scientists
 
 ### Mods that hurt performance but work:
 
@@ -28,7 +86,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Don't unequip_ - It seems to work sometime, but soldiers still unequip in a few occasions.
  * _I am the commander here_ - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
 
-### Mods that seem to work without issue:
+### Mods currently compatible with LWotC:
 
  * _Hack Plus - WOTC_
  * _Make Heals Persist_
@@ -106,10 +164,8 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _WotC Mod Everything Reloaded_
  * _[WOTC] Spart's Standalone Multipurpose Combat Rifles_ - Note: visual changes only, damages are the same as default weapons of same type.
  * _WotC: Show GTS Class Counts_ - Doesn't show up on GTS screen, however shows up on soldier list. 
-
-### Unknown status (require more testing):
-
  * _No rank up throttling_
 
 ### WotC Compatible mods that are not compatible with LWotC:
+*
 
