@@ -84,7 +84,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * Allies Unknown (As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably).
 
-### Compatible Mods (as of 2019/09/19):
+### Compatible Mods (as of 2019/09/20):
 
 *  (AL) APEX LEGENDS: Wraith [WOTC]                                                                 
 *  (AO) ASCENDANT ONE - Hebe's Outfit [WOTC]                                                        
@@ -260,6 +260,12 @@ This is a community-maintained list of mods and how they interact with Long War 
 *  WOTC Show Health Values
 *  WotC: Color Coded Bonds
 *  XXL Tattoo  War of the Chosen
+* [WOTC] System Infiltration 2.0
+* [WOTC] XCom Scamper
+* [WotC][LWotC] Global Weapon Stat Changer
+* SIGINT Soldier Nicknames
+* Skirmisher Cape
+* Stronger Templar Parry
 
 
 
@@ -285,16 +291,10 @@ _(As of 2019/09/20)_
  * WotC: Show GTS Class Counts - Doesn't show up on GTS screen, however shows up on soldier list. 
  * No rank up throttling
 * Show More Buff Details
-* SIGINT Soldier Nicknames
-* Skirmisher Cape
-* Stronger Templar Parry
 * [WOTC] Passive Icons
 * [WOTC] Robotic Spectre
 * [WOTC] SPARK Repair Fix
 * [WotC] Strip Weapon Upgrades and Customization
-* [WOTC] System Infiltration 2.0
-* [WOTC] XCom Scamper
-* [WotC][LWotC] Global Weapon Stat Changer
 
 ### WotC Compatible mods that are not compatible with LWotC:
 *  [WOTC] Perfect Information
