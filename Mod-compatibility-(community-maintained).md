@@ -70,11 +70,11 @@ This is a community-maintained list of mods and how they interact with Long War 
 * Templar Reflect on Parry
 * Working Scientists
 
-### Mods that hurt performance but work:
+### Mods that function but can have a negative impact on performance:
 
  * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * Allies Unknown (As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably).
- * New Promotion Screen By Default - will allow you to get multiple skills from each rank. But will cause stuttering lag on the Geoscape. Will also make the game way too easy if you have enough AP, unless that's what you want. It is pretty much integrated into the LWOTC mod already.
+
 
 ### Mods that work but have minor issues:
 
