@@ -133,7 +133,6 @@ This is a community-maintained list of mods and how they interact with Long War 
 *  [WotC] MGSV: TPP :: DLC Sneaking Suits + Extras                                                  
 *  [WotC] MGSV: TPP :: Enforcer + Battle Armors                                                     
 *  [WOTC] Military Camouflage Patterns
-*  [WotC] Military Camouflage Patterns
 *  [WOTC] Mod Config Menu
 *  [WOTC] Modify Continent Bonus                                                                    
 *  [WOTC] New Target Icons
@@ -168,14 +167,14 @@ This is a community-maintained list of mods and how they interact with Long War 
 *  Black Market Usage
 *  Bondmates with More Benefits
 *  Buildable Geths
-*  Capnbubs Accessories Pack
+*  Capnbubs Accessories Pack WOTC
 *  Clean Camera Angles Fix      
 *  COD Advanced Warfare Lennox/Ash Voice Pack - WTR
 *  CoD: MW2 :: Simon 'Ghost' Riley's Balaclava + Headgear
 *  CoD4: MWR - 'All Ghillied Up' Uniforms
 *  CoD4: MWR SAS Uniforms
 *  CoDG: The Ghosts' Balaclavas + Headgear
-*  Commander's Choice
+*  Commander's Choice WOTC
 *  Cosmetic Katana Pack
 *  Cost-Based Ability Colours Non-WOTC
 *  Covert Action Missions
@@ -215,14 +214,11 @@ This is a community-maintained list of mods and how they interact with Long War 
 *  No Reveal Cinematics
 *  One Million Colours 
 *  One Million Colours Plugin For WOTC 
-*  One Million Colours WOTC
-*  One Million Spark Colours
 *  One Million SPARK Colours 
 *  Peek From Concealment UI Fix (REQUIRES Gotcha Again to function) 
 *  Perfect Information
 *  Primary Secondaries
 *  Recruit Multiple Heroes From All
-*  Remove Missing Mods
 *  Remove Missing Mods for WotC 
 *  Sabotage Covert Action Rebalance         
 *  SECTION 9: MOTOKO PACK [WOTC]        
@@ -248,7 +244,6 @@ This is a community-maintained list of mods and how they interact with Long War 
 *  Turrets Are Cover [WOTC]
 *  Unrestricted Customization WOTC
 *  Unrestricted Skirmisher Reflexes
-*  Upcoming Events [WotC]
 *  Upcoming events in hours WOTC
 *  WOTC Advent Flashlights
 *  WOTC dropship naration blackscreen fix
