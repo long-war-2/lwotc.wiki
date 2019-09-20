@@ -70,13 +70,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 * Templar Reflect on Parry
 * Working Scientists
 
-### Mods that function but can have a negative impact on performance:
-
- * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
- * Allies Unknown (As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably).
-
-
-### Mods that work but have minor issues:
+### Mods that are compatible but can have minor issues:
 
  * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank. LW2 includes a similar functionality that conflicts with this mod. It is usable and you may be able to do some tweaking to get them to play well together but YMMV.
  * Grimy's loot mod (WOTC) - item spawn rate not working as intended. *spawn rate can be adjusted in config file
@@ -87,6 +81,8 @@ This is a community-maintained list of mods and how they interact with Long War 
  * [WotC] I am the commander here - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
 * [WotC] I'm the Commander here Extension
 * Yet Another F1 - It works but it is suggested hat you run Show More Buff Details with it
+ * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
+ * Allies Unknown (As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably).
 
 ### Compatible Mods (as of 2019/09/19):
 
