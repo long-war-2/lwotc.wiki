@@ -2,7 +2,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 
 ### General Note:
 
-**_Mods created for the original Long War 2 will not be compatible unless they are also compatible with with WoTC. There is no point in listing all of them as incompatible so we'll focus on the the ones that work. If an LW2 mod is not listed as compatible it is safe to assume that it will not work._**
+**_Mods created for the original Long War 2 will not be compatible unless they are also compatible with WoTC. There is no point in listing all of them as incompatible so we'll focus on the the ones that work. If an LW2 mod is not listed as compatible it is safe to assume that it will not work._**
 
 ### Testing Tips:
 * Only mods compatible with WotC can possibly be compatible. If it isn't compatible with WotC it will not work with LWotC.
