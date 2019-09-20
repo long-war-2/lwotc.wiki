@@ -216,7 +216,6 @@ This is a community-maintained list of mods and how they interact with Long War 
 *  One Million Colours Plugin For WOTC 
 *  One Million SPARK Colours 
 *  Peek From Concealment UI Fix (REQUIRES Gotcha Again to function) 
-*  Perfect Information
 *  Primary Secondaries
 *  Recruit Multiple Heroes From All
 *  Remove Missing Mods for WotC 
@@ -286,5 +285,5 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Show More Buff Details_
 
 ### WotC Compatible mods that are not compatible with LWotC:
-*
+*  [WOTC] Perfect Information
 
