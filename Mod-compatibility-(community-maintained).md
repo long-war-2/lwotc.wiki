@@ -78,7 +78,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 
 ### Mods that work but have minor issues:
 
- * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank
+ * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank. LW2 includes a similar functionality that conflicts with this mod. It is usable and you may be able to do some tweaking to get them to play well together but YMMV.
  * Grimy's loot mod (WOTC) - item spawn rate not working as intended. *spawn rate can be adjusted in config file
  * Quicker Start - Correctly skips Gatecrasher, but soldiers will not be awarded XP
  * Commander's Choice WOTC - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
@@ -86,7 +86,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * Don't unequip - It seems to work sometime, but soldiers still unequip in a few occasions.
  * [WotC] I am the commander here - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
 * [WotC] I'm the Commander here Extension
-* Yet Another F1 - suggested to run Show More Buff Details with it
+* Yet Another F1 - It works but it is suggested hat you run Show More Buff Details with it
 
 ### Compatible Mods (as of 2019/09/19):
 
