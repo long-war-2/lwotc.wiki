@@ -283,6 +283,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _[WOTC] Spart's Standalone Multipurpose Combat Rifles_ - Note: visual changes only, damages are the same as default weapons of same type.
  * _WotC: Show GTS Class Counts_ - Doesn't show up on GTS screen, however shows up on soldier list. 
  * _No rank up throttling_
+ * _Show More Buff Details_
 
 ### WotC Compatible mods that are not compatible with LWotC:
 *
