@@ -1,38 +1,24 @@
 This is a community-maintained list of mods and how they interact with Long War 2 [WOTC].
 
-### Incompatible (hard crash)
+### General Note:
 
- * _LW2 Show me the Skills_ - Revived - immediate crash
- * _LW2 Tactical Suppressors_ - immediate crash
- * _LW2 View Infiltrating Squad_ - crash mid mission, error box blamed this mod??
- * _Upcoming events in hours_ - hard crash in armory / soldier screens
- * _Nice DropShip (De)Briefing_ - hard crash when a fight starts, the first shot is taken.
- * _Overwatch All/Others_ - Throws error when starting game.
- * _Grimy's Loot Mod: Long War 2 OPEN BETA_ - game will not load.
- * _Squad Cohesion_ - Throws errors and won't load.
- 
-### Mods that do not function properly
-* _RPGO_ -  No longer functions properly since Beta, soldiers cannot recieve more than a single ability per rank, defeating the main function of the mod. Furthermore, certain addons will break LW2 classes (Technicals), pistols and LW2 new weapons will malfunction even with perks that support them. And there are many more problems that i could list in this entry but lets keep it short.
- * _Show Infiltration percentage in Squad Select_ (this is now integrated into LWOTC)
- * _Always bleed out_ (I guess due to LW2 tampering with the bleed out chances)
- * _TLP: Unlocker_ - Beyond the basic weapons, it seems you cannot get the batch of weapons once you hit the mag tier.
- * _WOTC World War L_ - there are file conflicts between LWOTC and this. New units will function but the added skins/behaviour cause FPS loss during movement. Tested on 5 different Lost maps, hard crash on Lost spawn on 2 / 5 tests.
- * _LW2: Better Squad Icon Selector_ - squads button are hidden after installing.
- * _No Drop-down Lists_ - lets you select a soldier but then after selecting soldier screen is blank.
- * _LW2: Rebel Job Selector_ - Breaks Squad Selection in armory and in deployment screen.
- * _Facility Hunt Job_ - Breaks Squad Selection in armory and in deployment screen, not sure if it works, but doesn't crash or hang the game. Can also choose job.
- * _Guerilla Job_ - Breaks Squad Selection in armory and in deployment screen, not sure if it works, but doesn't crash or hang the game. Can also choose job.
- * _Liberate Job_ - Breaks Squad Selection in armory and in deployment screen, not sure if it works, but doesn't crash or hang the game. Can also choose job.
- * _Manufacture Job_ - Breaks Squad Selection in armory and in deployment screen, not sure if it works, but doesn't crash or hang the game. Can also choose job.
- * _Overwatch All/Others WotC_ hard - Doesn't even show up in abilities, game loads fine though.
+**_Mods created for the original Long War 2 will not be compatible unless they are also compatible with with WoTC. There is no point in listing all of them as incompatible so we'll focus on the the ones that work. If a LW2 mod is not listed as compatible it is safe to assume that it will not work._**
 
-### Mods that hurt performance but work
+### Testing Tips:
+* Only mods compatible with WotC can possibly be compatible. If it isn't compatible with WotC it will not work with LWotC.
+* Install [Remove Missing Mods for WotC](https://steamcommunity.com/sharedfiles/filedetails/?id=1127050498) and use it if you need to remove a conflicting mod. There is no 100% guarantee that it will prevent save corruption, but it should allow you to continue testing.
+* Nearly all cosmetic mods and voice packs will work out-of-the-box. 
+* Map mods compatible with WotC should all work as well, but they probably should be tested to be safe
+* Read each mod’s descriptions and comment section thoroughly, there are quite a few abandoned mods and it is worth a few minutes to avoid hours of frustration when you are twenty hours into your campaign and you get an unsolvable CTD.
+* War of the Chosen was released on August 29th, 2017 if a mod has not been updated since that date, and it is not specifically identified in the description or comments as “works with WotC” it is a safe bet that that mod will not be compatible.
+
+### Mods that hurt performance but work:
 
  * _WOTC Idle Suppression_ - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * _Allies Unknown_ (As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably).
  * _New Promotion Screen By Default_ - will allow you to get multiple skills from each rank. But will cause stuttering lag on the Geoscape. Will also make the game way too easy if you have enough AP, unless that's what you want. It is pretty much integrated into the LWOTC mod already.
 
-### Mods that work with but have errors or issues
+### Mods that work but have minor issues:
 
  * _WOTC Cost-Based Ability Colours_ - mod functions, but causes some icons to be blank
  * _Grimy's loot mod (WOTC)_ - item spawn rate not working as intended. *spawn rate can be adjusted in config file
@@ -42,7 +28,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Don't unequip_ - It seems to work sometime, but soldiers still unequip in a few occasions.
  * _I am the commander here_ - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
 
-### Mods that seem to work without issue
+### Mods that seem to work without issue:
 
  * _Hack Plus - WOTC_
  * _Make Heals Persist_
@@ -99,16 +85,16 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _[WOTC] Numeric Health Display_
  * _Smooth Scrolling_
  * _Smart Overwatch All (WOTC)_ - Works fine, but would require some ini tweaking to make the stock-equipped soldiers to steady weapon rather than overwatch/hunker
-
-
-### Mods that seem to be working (undergoing testing)
-
  * _WOTC Extended Information_
+ * _Bondmates With More Benefits_
+ * _No Drop-down Lists_
+
+### Mods that seem to be working (undergoing testing):
+
  * _More Resistance Ops_
  * _WOTC Electrical Damage Consistancy_
  * _WOTC Mechatronic Warfare: Spark Overhaul_
  * _[WOTC] Civilians Revamped_
- * _Bondmates With More Benefits_
  * _Cross Weapon Training_
  * _[WOTC][WIP] Rocket Launchers by Iridar_
  * _[WOTC] Disposable Rocket Launchers_
@@ -119,9 +105,11 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _New Countries_
  * _WotC Mod Everything Reloaded_
  * _[WOTC] Spart's Standalone Multipurpose Combat Rifles_ - Note: visual changes only, damages are the same as default weapons of same type.
- * _No Drop-down Lists_
  * _WotC: Show GTS Class Counts_ - Doesn't show up on GTS screen, however shows up on soldier list. 
 
-### Unknown status (require more testing)
+### Unknown status (require more testing):
 
  * _No rank up throttling_
+
+### WotC Compatible mods that are not compatible with LWotC:
+
