@@ -21,7 +21,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 
 ### Mods integrated into LWotC or mods where the functionality is included or duplicated:
 
-**_Don't install these mods_:**
+**_Don't install these mods, either vanilla or WotC versions_:**
 
 * 30 Ability Icons
 * Advanced Modular Weapons
