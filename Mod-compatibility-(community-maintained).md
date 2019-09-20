@@ -263,17 +263,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 *  WOTC Show Health Values
 *  WotC: Color Coded Bonds
 *  XXL Tattoo  War of the Chosen
-* Show More Buff Details
-* SIGINT Soldier Nicknames
-* Skirmisher Cape
-* Stronger Templar Parry
-* [WOTC] Passive Icons
-* [WOTC] Robotic Spectre
-* [WOTC] SPARK Repair Fix
-* [WotC] Strip Weapon Upgrades and Customization
-* [WOTC] System Infiltration 2.0
-* [WOTC] XCom Scamper
-* [WotC][LWotC] Global Weapon Stat Changer
+
 
 
 
@@ -296,6 +286,17 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _WotC: Show GTS Class Counts_ - Doesn't show up on GTS screen, however shows up on soldier list. 
  * _No rank up throttling_
  * _Show More Buff Details_
+* Show More Buff Details
+* SIGINT Soldier Nicknames
+* Skirmisher Cape
+* Stronger Templar Parry
+* [WOTC] Passive Icons
+* [WOTC] Robotic Spectre
+* [WOTC] SPARK Repair Fix
+* [WotC] Strip Weapon Upgrades and Customization
+* [WOTC] System Infiltration 2.0
+* [WOTC] XCom Scamper
+* [WotC][LWotC] Global Weapon Stat Changer
 
 ### WotC Compatible mods that are not compatible with LWotC:
 *  [WOTC] Perfect Information
