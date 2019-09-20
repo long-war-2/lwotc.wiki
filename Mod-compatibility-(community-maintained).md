@@ -86,66 +86,189 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Don't unequip_ - It seems to work sometime, but soldiers still unequip in a few occasions.
  * _I am the commander here_ - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
 
-### Mods currently compatible with LWotC:
+### Compatible Mods (as of 2019/09/19):
 
- * _Hack Plus - WOTC_
- * _Make Heals Persist_
- * _Cost-Based Ability Colours Non-WOTC_
- * _WOTC Robotic Spectre_
- * _Covert Action Missions_
- * _WOTC Fair Lost Targeting_
- * _Upcoming events in hours WOTC_
- * _WOTC Show Health Values_
- * _WOTC New Target Icons_
- * _No Reveal Cinematics_
- * _Disable More VO_
- * _WOTC Advent Flashlights_
- * _WOTC Extended Personnel Info_
- * _Unrestricted Customization WOTC_
- * _Less overwatch lockups_
- * _After max level advancement_
- * _Buildable Geths_
- * _Disable any class_
- * _Ballistic shields_
- * _WOTC Flawless_
- * _Soldier's development_
- * _Primary secondaries_
- * _WOTC dropship naration blackscreen fix_
- * Flamer mod 2
- * _[WOTC] Modify Continent Bonus_
- * _Blackmarket Usage_
- * _[WOTC] LifetimeStats_
- * _WotC: Color Coded Bonds_
- * _Stop Wasting My Time - WotC_
- * _Still Stop Wasting My Time_
- * _Instant Avenger Menus - WotC_
- * _Evac All - WotC_
- * _Unrestricted Skirmisher Reflexes_
- * _Multiple Covert Actions_
- * _[WOTC] Hand to Hand Abilities_
- * _More Breakthroughs_
- * _[WotC] Melee Weapon Breakthrough_
- * _DLC Breakthroughs Support_
- * _XXL Tattoo - War of the Chosen_
- * _Custom Face Paints_
- * _One Million Colours - https://steamcommunity.com/sharedfiles/filedetails/?id=1091135816_
- * _One Million SPARK Colours - https://steamcommunity.com/sharedfiles/filedetails/?id=1134598754_
- * _One Million Colours Plugin For WOTC - https://steamcommunity.com/sharedfiles/filedetails/?id=1133948141_
- * _[WotC] Military Camouflage Patterns_
- * _Remove Missing Mods for WotC - https://steamcommunity.com/sharedfiles/filedetails/?id=1127050498_
- * _WOTC Save Games Delete All Option_
- * _WOTC Loot Mind Control - https://steamcommunity.com/sharedfiles/filedetails/?id=1130134672_
- * _WotC Revival Protocol Fixes - https://steamcommunity.com/sharedfiles/filedetails/?id=1123037187_
- * _WOTC Facility Clearing UI Indicator Fix - https://steamcommunity.com/sharedfiles/filedetails/?id=1130714554_
- * _[WOTC] Peek From Concealment - https://steamcommunity.com/sharedfiles/filedetails/?id=1123555539_
- * _Peek From Concealment UI Fix (REQUIRES Gotcha Again to function) - https://steamcommunity.com/sharedfiles/filedetails/?id=1136981000_
- * _Soundtrack Restoration - WotC + TLE - https://steamcommunity.com/sharedfiles/filedetails/?id=1137361817_
- * _[WOTC] Numeric Health Display_
- * _Smooth Scrolling_
- * _Smart Overwatch All (WOTC)_ - Works fine, but would require some ini tweaking to make the stock-equipped soldiers to steady weapon rather than overwatch/hunker
- * _WOTC Extended Information_
- * _Bondmates With More Benefits_
- * _No Drop-down Lists_
+*  (AL) APEX LEGENDS: Wraith [WOTC]                                                                 
+*  (AO) ASCENDANT ONE - Hebe's Outfit [WOTC]                                                        
+*  (B:R) BLACKLIGHT: RETRIBUTION -  Artemis's Gear [WOTC]                                           
+*  (B:R) BLACKLIGHT: RETRIBUTION -  Heavy Trooper's Gear [WOTC]                                     
+*  (B:R) BLACKLIGHT: RETRIBUTION -  Seal's Gear [WOTC]                                              
+*  (B:R) BLACKLIGHT: RETRIBUTION - Female Soldier Customization Pack [WOTC]                         
+*  (B:R) BLACKLIGHT: RETRIBUTION - Sniper's Gear [WOTC]                                             
+*  (BF4) BATTLEFIELD 4: Hannah's Gear [WOTC]                                                        
+*  [WOTC] Additional Icons
+*  [WOTC] Advent Flashlights
+*  [WotC] ADVENT MEC for SPARK                                                                      
+*  [WotC] Armory Camera Tweak                                                                       
+*  [WotC] Call of Duty: Black Ops III :: Helmets + Uniforms                                         
+*  [WotC] Call of Duty: Black Ops III :: Weapon Pack - Assets                                       
+*  [WotC] Call of Duty: Black Ops III :: Weapon Pack - Main Module                                  
+*  [WotC] Call of Duty: Infinite Warfare :: Weapon Pack - Assets                                    
+*  [WotC] Call of Duty: Infinite Warfare :: Weapon Pack - Main Module                               
+*  [WotC] CoD: Black Ops III :: Shared Assets                                                       
+*  [WotC] EU Psi Armor                                                                              
+*  [WotC] EW MEC Ports                                                                              
+*  [WOTC] Extended Perk Pack                                                                        
+*  [WOTC] Extended Personnel Info
+*  [WOTC] Facility Clearing UI Indicator Fix                                                        
+*  [WOTC] Fair Lost Targeting
+*  [WOTC] Free Reload Anytime                                                                       
+*  [WotC] Get A Rifle Grip! - Animation Fix                                                         
+*  [WOTC] Gotcha Again
+*  [WOTC] Hand to Hand Abilities
+*  [WOTC] Helmet Glass Fix Complete Edition                                                         
+*  [WOTC] Hours Insetad of Days
+*  [WOTC] Instant Loot
+*  [WotC] Insurgency: Sandstorm :: Weapon Pack - Assets                                             
+*  [WotC] Insurgency: Sandstorm :: Weapon Pack - Main Module                                        
+*  [WOTC] Invisible Parts For Hero Units                                                            
+*  [WOTC] Iridar's Weapon Skin Replacer                                                             
+*  [WOTC] Less Overwatch Lock Ups!                                                                  
+*  [WOTC] LifetimeStats
+*  [WOTC] Mechatronic Warfare: Total SPARK Overhaul                                                 
+*  [WotC] Melee Weapon Breakthrough
+*  [WotC] MGS4: Guns of the Patriots :: Haven Trooper Armor                                         
+*  [WotC] MGSV: TPP / MGO3 :: Scout Uniforms                                                        
+*  [WotC] MGSV: TPP :: Diamond Dogs Uniforms                                                        
+*  [WotC] MGSV: TPP :: DLC Sneaking Suits + Extras                                                  
+*  [WotC] MGSV: TPP :: Enforcer + Battle Armors                                                     
+*  [WOTC] Military Camouflage Patterns
+*  [WotC] Military Camouflage Patterns
+*  [WOTC] Mod Config Menu
+*  [WOTC] Modify Continent Bonus                                                                    
+*  [WOTC] New Target Icons
+*  [WOTC] Numeric Health Display
+*  [WOTC] Peek From Concealment
+*  [WOTC] Peek From Concealment UI Fix
+*  [WOTC] Playable Titan Armor                                                                      
+*  [WOTC] Quick Soldier Info                                                                        
+*  [WOTC] Random Soldier Info Mod                                                                   
+*  [WotC] Resident Evil: Hunk's Outfit                                                              
+*  [WotC] Resistance Firearms - Assets                                                              
+*  [WotC] Resistance Firearms - Attachments                                                         
+*  [WotC] Resistance Firearms - Main Module                                                         
+*  [WOTC] Revert Overwatch Rules Change                                                             
+*  [WOTC] Revival Protocol Fixes
+*  [WOTC] SECTION 9: CUSTOMIZATION PACK #1                                                          
+*  [WOTC] Shadow Ops Perk Pack                                                                      
+*  [WOTC] Stats on New Promotion Screen                                                             
+*  [WOTC] Titanfall Sparks                                                                          
+*  [WOTC] TLP Conventional Weapons with Vanilla Attachments                                         
+*  [WOTC] TLP Magnetic Weapons with Laser Attachments                                               
+*  [WOTC] TLP Magnetic Weapons with Vanilla Attachments                                             
+*  [WOTC] TLP Plasma Weapons with Visual Attachments                                                
+*  [WOTC] TLP Tier Replacer with Visual Upgrades                                                    
+*  [WOTC] Weapon Skin Replacer Configuration                                                        
+*  Add Part Names
+*  After max level advancement
+*  Arms and Shoulders
+*  Arms and Shoulders: Asymmetric Arms
+*  Arms and Shoulders: Cross-Tier
+*  Ballistic shields
+*  Black Market Usage
+*  Bondmates with More Benefits
+*  Buildable Geths
+*  Capnbubs Accessories Pack
+*  Clean Camera Angles Fix      
+*  COD Advanced Warfare Lennox/Ash Voice Pack - WTR
+*  CoD: MW2 :: Simon 'Ghost' Riley's Balaclava + Headgear
+*  CoD4: MWR - 'All Ghillied Up' Uniforms
+*  CoD4: MWR SAS Uniforms
+*  CoDG: The Ghosts' Balaclavas + Headgear
+*  Commander's Choice
+*  Cosmetic Katana Pack
+*  Cost-Based Ability Colours Non-WOTC
+*  Covert Action Missions
+*  Custom Bandanas - Armour Colours/Pattern
+*  Custom Face Paints
+*  Custom Tattoos and Patterns
+*  Disable any class
+*  Disable More VO
+*  DLC Breakthroughs Support
+*  Dor's Helmets
+*  Drimakus War Gear
+*  Eldritch Facepaints v1.2
+*  Evac All WotC
+*  Extract Corpses WOTC
+*  Faces of XCOM
+*  Flamer mod 2
+*  Flawless
+*  Free Camera Rotation
+*  Free The Hood
+*  Gravely Wounded Scars
+*  Grim Style Armor
+*  Hack Plus - WOTC
+*  Historical Camo Pack
+*  Improved Camera Updated WotC       
+*  Ink and paint
+*  Instant Avenger Menus - WOTC
+*  iSky Big LW2 Name Mod
+*  Less overwatch lockups
+*  Make Heals Persist
+*  Missing FX Packages Fix + Resource
+*  More Breakthroughs
+*  More Cities
+*  More Nations and Names WotC
+*  Multiple Covert Actions
+*  Narrative Control
+*  No Drop-down Lists
+*  No Reveal Cinematics
+*  One Million Colours 
+*  One Million Colours Plugin For WOTC 
+*  One Million Colours WOTC
+*  One Million Spark Colours
+*  One Million SPARK Colours 
+*  Peek From Concealment UI Fix (REQUIRES Gotcha Again to function) 
+*  Perfect Information
+*  Primary Secondaries
+*  Recruit Multiple Heroes From All
+*  Remove Missing Mods
+*  Remove Missing Mods for WotC 
+*  Sabotage Covert Action Rebalance         
+*  SECTION 9: MOTOKO PACK [WOTC]        
+*  SECTION 9: SAITO PACK    
+*  Sensor Fences
+*  Smart Overwatch All (fomerly "Quick End Turn") [WotC]
+*  Smooth Scrolling
+*  Soldier's development
+*  Soundtrack Restoration  WotC + TLE 
+*  Spart's DLCBashes                                                                                
+*  Spart's ResistanceBashes                                                                         
+*  Still Stop Wasting My Time
+*  Stop Wasting My Time - WotC
+*  TacticalUI KillCounter
+*  TITANFALL 2: Blisk's Gear [WOTC]                                                                 
+*  TITANFALL 2: BT-7274/Monarch Gear [WOTC]                                                         
+*  TITANFALL 2: Cooper/Lastimosa Gear [WOTC]                                                        
+*  TITANFALL 2: Grapple Pilot Gear [WOTC]                                                           
+*  TITANFALL 2: Holographic Decoy Pilot Gear [WOTC]                                                 
+*  TITANFALL 2: Northstar Gear [WOTC]                                                               
+*  TITANFALL 2: Ronin Gear [WOTC]                                                                   
+*  TITANFALL 2: Scorch Gear [WOTC]                                                                  
+*  Turrets Are Cover [WOTC]
+*  Unrestricted Customization WOTC
+*  Unrestricted Skirmisher Reflexes
+*  Upcoming Events [WotC]
+*  Upcoming events in hours WOTC
+*  WOTC Advent Flashlights
+*  WOTC dropship naration blackscreen fix
+*  WOTC Extended Information
+*  WOTC Extended Personnel Info
+*  WOTC Facility Clearing UI Indicator Fix 
+*  WOTC Fair Lost Targeting
+*  WOTC Female Hair Pack
+*  WOTC Flawless
+*  WOTC Loot Mind Control 
+*  WOTC Male Hair Pack
+*  WOTC New Heads Pack
+*  WOTC New Target Icons
+*  WotC Revival Protocol Fixes 
+*  WOTC Robotic Spectre
+*  WOTC Save Games Delete All Option
+*  WOTC Show Health Values
+*  WotC: Color Coded Bonds
+*  XXL Tattoo  War of the Chosen
+*  Yet Another F1
 
 ### Mods that seem to be working (undergoing testing):
 
