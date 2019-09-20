@@ -81,11 +81,12 @@ This is a community-maintained list of mods and how they interact with Long War 
  * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank
  * Grimy's loot mod (WOTC) - item spawn rate not working as intended. *spawn rate can be adjusted in config file
  * Quicker Start - Correctly skips Gatecrasher, but soldiers will not be awarded XP
- * Commander's Choice - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
+ * Commander's Choice WOTC - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
  * Drone Reveal Animation - Activation effects remain suspended in the air after the drone goes through the animation
  * Don't unequip - It seems to work sometime, but soldiers still unequip in a few occasions.
- * I am the commander here - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
-*  Yet Another F1
+ * [WotC] I am the commander here - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
+* [WotC] I'm the Commander here Extension
+* Yet Another F1 - suggested to run Show More Buff Details with it
 
 ### Compatible Mods (as of 2019/09/19):
 
@@ -269,23 +270,22 @@ This is a community-maintained list of mods and how they interact with Long War 
 
 ### Mods that seem to be working (undergoing testing):
 
- * _More Resistance Ops_
- * _WOTC Electrical Damage Consistancy_
- * _WOTC Mechatronic Warfare: Spark Overhaul_
- * _[WOTC] Civilians Revamped_
- * _Cross Weapon Training_
- * _[WOTC][WIP] Rocket Launchers by Iridar_
- * _[WOTC] Disposable Rocket Launchers_
- * _[WOTC] Soldier Development_ 
- * _Mod Achievement System_
- * _WOTC Flawless_
- * _More Cities WotC_
- * _New Countries_
- * _WotC Mod Everything Reloaded_
- * _[WOTC] Spart's Standalone Multipurpose Combat Rifles_ - Note: visual changes only, damages are the same as default weapons of same type.
- * _WotC: Show GTS Class Counts_ - Doesn't show up on GTS screen, however shows up on soldier list. 
- * _No rank up throttling_
- * _Show More Buff Details_
+ * More Resistance Ops
+ * WOTC Electrical Damage Consistancy
+ * WOTC Mechatronic Warfare: Spark Overhaul
+ * [WOTC] Civilians Revamped
+ * Cross Weapon Training
+ * [WOTC][WIP] Rocket Launchers by Iridar
+ * [WOTC] Disposable Rocket Launchers
+ * [WOTC] Soldier Development
+ * Mod Achievement System
+ * WOTC Flawless
+ * More Cities WotC
+ * New Countries
+ * WotC Mod Everything Reloaded
+ * [WOTC] Spart's Standalone Multipurpose Combat Rifles_ - Note: visual changes only, damages are the same as default weapons of same type.
+ * WotC: Show GTS Class Counts - Doesn't show up on GTS screen, however shows up on soldier list. 
+ * No rank up throttling
 * Show More Buff Details
 * SIGINT Soldier Nicknames
 * Skirmisher Cape
