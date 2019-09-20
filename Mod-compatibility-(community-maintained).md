@@ -85,6 +85,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * _Drone Reveal Animation_ - Activation effects remain suspended in the air after the drone goes through the animation
  * _Don't unequip_ - It seems to work sometime, but soldiers still unequip in a few occasions.
  * _I am the commander here_ - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
+*  Yet Another F1
 
 ### Compatible Mods (as of 2019/09/19):
 
@@ -262,7 +263,19 @@ This is a community-maintained list of mods and how they interact with Long War 
 *  WOTC Show Health Values
 *  WotC: Color Coded Bonds
 *  XXL Tattoo  War of the Chosen
-*  Yet Another F1
+* Show More Buff Details
+* SIGINT Soldier Nicknames
+* Skirmisher Cape
+* Stronger Templar Parry
+* [WOTC] Passive Icons
+* [WOTC] Robotic Spectre
+* [WOTC] SPARK Repair Fix
+* [WotC] Strip Weapon Upgrades and Customization
+* [WOTC] System Infiltration 2.0
+* [WOTC] XCom Scamper
+* [WotC][LWotC] Global Weapon Stat Changer
+
+
 
 ### Mods that seem to be working (undergoing testing):
 
