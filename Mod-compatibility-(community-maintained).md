@@ -264,10 +264,10 @@ This is a community-maintained list of mods and how they interact with Long War 
 
 
 
-### Mods that seem to be working (undergoing testing):
+### Mods currently undergoing testing that appear to be compatible (as of 2019/09/20):
 
  * More Resistance Ops
- * WOTC Electrical Damage Consistancy
+ * WOTC Electrical Damage Consistency
  * WOTC Mechatronic Warfare: Spark Overhaul
  * [WOTC] Civilians Revamped
  * Cross Weapon Training
