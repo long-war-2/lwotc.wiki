@@ -1,14 +1,14 @@
-If you would like to play test Long War of the Chose, first: thank you! It's much appreciated.
+If you would like to play test Long War of the Chosen, first: thank you! It's much appreciated.
 
 The game needs a lot of play testing to discover issues that appear later in a campaign than just within the first month. We also need to find out how it interacts with the new WOTC features, like the Chosen. We're particularly interested in game-breaking bugs or major balance issues.
 
 To get up and running, just follow these instructions:
 
- 1. Download the [mod package](https://github.com/long-war-2/lwotc/releases/tag/v1.0-beta-1) for the current version — 1.0 beta 1. You can find the link to the zip at the bottom of the page.
+ 1. Download the [mod package](https://github.com/long-war-2/lwotc/releases/tag/v1.0-beta-1) for the current version. This includes Long War of the chose, and a custom version of Community Highlander.
 
- 2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory (just create the 'Mods' directory if it doesn't already exist)
+ 2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory. Some people mistake this, make sure it's correct! Normally, the 'Mods' folder won't exist inside XComGame so just create it, and place the unzipped LongWarOfTheChosen and X2WOTCCommunityHighlander folders inside.
 
-    **Note** Remove any `LongWarOfTheChosen` or `X2WOTCCommunityHighlander` directory from the Mods folder before unpacking the distribution. The community highlander that comes in the LWOTC beta distribution is compatible with the published 1.18.2 highlander version and the current beta highlander, but not other custom/patched versions of it.
+    **Note on updating** Completly nuke / Remove any `LongWarOfTheChosen` or `X2WOTCCommunityHighlander` folders from the Mods folder before unpacking the new ones. The community highlander that comes in the LWOTC beta distribution is compatible with the published 1.18.2 highlander version and the current beta highlander, but not other custom/patched versions of it.
 
  3. Unsubscribe from [X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495) if you're subscribed to it.
 
@@ -18,7 +18,11 @@ To get up and running, just follow these instructions:
     * [[WOTC] Revert Overwatch Rules Change](https://steamcommunity.com/sharedfiles/filedetails/?id=1127539414)​ by Charmed
     * [WotC: robojumper's Squad Select](https://steamcommunity.com/sharedfiles/filedetails/?id=1122974240)​ by robojumper 
 
- 5. Start the game with the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in the previous step.
+ 5. Go to your My Documents folder / My Games / XCOM2 War of the Chosen / XComGame / Config and Delete all Config files.
+
+ 6. Start the game with ONLY the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 4. When on the title screen, it should say new game. Exit the game completely, and relaunch. If it now says Long War 2 instead of _New Game_ then Congratulations! Your good to go.
+
+======**Extra Steps**======
 
     Avoid these mods as they may cause crashes when launching some missions in LWOTC:
 
@@ -57,13 +61,13 @@ To get up and running, just follow these instructions:
     * LW2 Information Display
     * Show Infiltration percentage in Squad Select
 
- 5. Start a fresh campaign with alpha 5 and disable Lost and Abandoned. Do not try iron man!
+ 7. Start a fresh campaign and disable Lost and Abandoned. Do not try iron man!
 
- 6. If you want to test play with the Chosen active, change the value of `ACTIVATE_CHOSEN` in the mod's _Config/XComLW_Overhaul.ini_ file to `true`.
+ 8. If you want to test play with the Chosen active, change the value of `ACTIVATE_CHOSEN` in the mod's _Config/XComLW_Overhaul.ini_ file to `true`.
 
     If you already have a campaign running without the Chosen activated *and* you have already completed your first Liberation 2 mission, then you can activate the Chosen with the console command `ActivateChosen`. This won't work unless you also enable the config var just mentioned.
 
- 7. Make sure auto saving is enabled. It will make it easier to get a save file that you can attach to a bug report.
+ 9. Make sure auto saving is enabled. It will make it easier to get a save file that you can attach to a bug report.
 
 
 Finally, have fun!
