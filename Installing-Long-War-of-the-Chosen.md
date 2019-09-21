@@ -41,16 +41,11 @@ For a full list of mods and information, we have a HUGE [[community-maintained l
  1.  These mods are already integrated into LW2 [WOTC]:
 
     * [Detailed Soldier Lists](https://steamcommunity.com/sharedfiles/filedetails/?id=1128263618&searchtext=Detailed+soldier)
-
     * [New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091&searchtext=New+Promotion+Screen+By+Default)
-
     * [LW2: View Infiltrating Squad](https://steamcommunity.com/sharedfiles/filedetails/?id=897020660&searchtext=View+Infiltrating+Squad)
-
     * [LW2 Information Display](https://steamcommunity.com/sharedfiles/filedetails/?id=925598042&searchtext=LW2+Information+Display)
-
     * [Show Infiltration percentage in Squad Select](https://steamcommunity.com/sharedfiles/filedetails/?id=888102133&searchtext=Show+Infiltration+percentage+in+Squad+Select)
-
-    * [\[WOTC\] New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091) 
+    * [WOTC New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091) 
 
 
  2. These mods (and arguably any mods that require these) may cause crashes when launching some missions in LWOTC. That said, we welcome anyone giving them a try, since it's been a while since we tested them.
