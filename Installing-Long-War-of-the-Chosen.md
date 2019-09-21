@@ -36,7 +36,7 @@ To get up and running, just follow these instructions:
 
 For a full list of mods and information, we have a HUGE [[community-maintained list of mods and their compatibility|Mod-compatibility-(community-maintained)]]. However, there are a few mods the LWOTC team would like to explicitly talk about.
 
-    1. Do not use these mods. These mods are already integrated into LW2 [WOTC]:
+ 1. Do not use these mods. These mods are already integrated into LW2 [WOTC]:
 
     * [Detailed Soldier Lists] (https://steamcommunity.com/sharedfiles/filedetails/?id=1128263618&searchtext=Detailed+soldier)
     * [New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091&searchtext=New+Promotion+Screen+By+Default)
@@ -46,7 +46,7 @@ For a full list of mods and information, we have a HUGE [[community-maintained l
     * [\[WOTC\] New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091) 
 
 
-    2. Do not use these mods (or any mods that require these). They may cause crashes when launching some missions in LWOTC. That said, we welcome anyone giving them a try, since it's been a while since we tested them.
+ 2. Do not use these mods (or any mods that require these). They may cause crashes when launching some missions in LWOTC. That said, we welcome anyone giving them a try, since it's been a while since we tested them.
 
     * [Missing Packages Fix + Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=1124064427&searchtext=missing+packages+)
     * [Missing Packages Fix - Parcels and Maps Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1140305914&searchtext=missing+packages+)
@@ -54,13 +54,13 @@ For a full list of mods and information, we have a HUGE [[community-maintained l
     
 
     
-    3. List of mods we strongly recommend:
+ 3. List of mods we strongly recommend:
 
     * [\[WOTC\] Stats on New Promotion Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=1716973380)
     * [\[WotC\] Mod Config Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=667104300) - provides a "Mod Settings" button on the XCOM 2 options menu that gives you access to configuration settings for various mods, including robojumper's Squad Select. Additionally, many mods use it to allow the player to configure them.
 
   
-    4. List of Quality of Life mods that work OK with LWOTC, and we recommend.
+ 4. List of Quality of Life mods that work OK with LWOTC, and we recommend.
     
     * [\[WOTC\] Additional Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1127409511)
     Lets you see enemy Damage Range, Aim, Movement, and HP on the map.
@@ -82,7 +82,7 @@ For a full list of mods and information, we have a HUGE [[community-maintained l
 
 
 
-    5. You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/filedetails/?id=1183444470) mod, but you will need to follow these steps to do so:
+ 5. You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/filedetails/?id=1183444470) mod, but you will need to follow these steps to do so:
 
     * Edit the LWOTC] config file _XComPerfectInformation.ini_ and change the `ENABLE_PERFECT_INFORMATION` entry to `false`
     * Open the mod settings for Extended Information and *disable* anything related to Aim Assist
