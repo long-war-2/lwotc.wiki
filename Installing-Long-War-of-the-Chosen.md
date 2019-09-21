@@ -20,7 +20,7 @@ To get up and running, just follow these instructions:
 
  4. Go to your `My Documents folder/My Games/XCOM2 War of the Chosen/XComGame/Config` and Delete all Config files.
 
- 5. Start the game with *ONLY* the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 4. After the game launches, it will create config files (So long as they were deleted in step 4. However, they only go into effect when launching the game, not when in game, so right now when on the title screen, it should just say new game. Exit the game completely, and relaunch it again with only those 5 mods selected. If the `New Game` button has now been replaced with a `Long War 2` button then Congratulations, Your good to go! Have fun!
+ 5. Start the game with **ONLY** the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 4. After the game launches, it will create config files (So long as they were deleted in step 4. However, they only go into effect when launching the game, not when in game, so right now when on the title screen, it should just say new game. Exit the game completely, and relaunch it again with only those 5 mods selected. If the `New Game` button has now been replaced with a `Long War 2` button then Congratulations, Your good to go! Have fun!
 
 
 
@@ -34,7 +34,7 @@ To get up and running, just follow these instructions:
 
 ## Mods, Compatibility, and Extra Steps.
 
-    For a full list of mods and information, we have a HUGE [[community-maintained list of mods and their compatibility|Mod-compatibility-(community-maintained)]]. However, there are a few mods the LWOTC team would like to explicitly talk about.
+For a full list of mods and information, we have a HUGE [[community-maintained list of mods and their compatibility|Mod-compatibility-(community-maintained)]]. However, there are a few mods the LWOTC team would like to explicitly talk about.
 
     1. Do not use these mods. These mods are already integrated into LW2 [WOTC]:
 
