@@ -37,6 +37,7 @@ To get up and running, just follow these instructions:
 For a full list of mods and information, we have a HUGE [[community-maintained list of mods and their compatibility|Mod-compatibility-(community-maintained)]]. However, there are a few mods the LWOTC team would like to explicitly talk about.
 
 **Mods you should not be using with LWOTC** 
+
  1.  These mods are already integrated into LW2 [WOTC]:
 
     * [Detailed Soldier Lists](https://steamcommunity.com/sharedfiles/filedetails/?id=1128263618&searchtext=Detailed+soldier)
