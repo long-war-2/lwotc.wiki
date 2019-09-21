@@ -36,10 +36,11 @@ To get up and running, just follow these instructions:
 
 For a full list of mods and information, we have a HUGE [[community-maintained list of mods and their compatibility|Mod-compatibility-(community-maintained)]]. However, there are a few mods the LWOTC team would like to explicitly talk about.
 
-Mods you should not be using with LWOTC
- 1.  These mods are already integrated into LWOTC. 
-   
-    * [Detailed Soldier Lists] (https://steamcommunity.com/sharedfiles/filedetails/?id=1128263618&searchtext=Detailed+soldier) 
+**Mods you should not be using with LWOTC**
+
+ 1. These mods are already integrated into LWOTC. 
+/
+    * [Detailed Soldier Lists](https://steamcommunity.com/sharedfiles/filedetails/?id=1128263618&searchtext=Detailed+soldier) 
     * [New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091&searchtext=New+Promotion+Screen+By+Default)
     * [LW2: View Infiltrating Squad](https://steamcommunity.com/sharedfiles/filedetails/?id=897020660&searchtext=View+Infiltrating+Squad)
     * [LW2 Information Display](https://steamcommunity.com/sharedfiles/filedetails/?id=925598042&searchtext=LW2+Information+Display)
