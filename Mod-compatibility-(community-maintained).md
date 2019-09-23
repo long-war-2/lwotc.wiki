@@ -19,7 +19,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 
 
 
-### Mods integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC:
+### Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
 
 **_Don't install these mods, either vanilla or WotC versions_:**
 
