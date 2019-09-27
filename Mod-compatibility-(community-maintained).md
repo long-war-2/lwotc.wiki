@@ -299,7 +299,7 @@ _(As of 2019/09/27)_
 * [WotC] Strip Weapon Upgrades and Customization
 * ABA - a few people are testing DerBK's mods. They don't seem to immediately crash the game, but it very likely that modifications will need to be made to Spawn lists, etc..
 * Musashis RPG Overhaul - Will most likely need an update to work properly. But, there are people trying to figure it out
-* Shadow Ops LW - unknown testing status
+* Shadow Ops LW2 Class Pack - unknown testing status
 
 
 ### WotC Compatible mods that are not compatible with LWotC:
