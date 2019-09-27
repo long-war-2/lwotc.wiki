@@ -274,7 +274,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 
 ### Mods currently undergoing testing:
 
-_(As of 2019/09/20)_
+_(As of 2019/09/27)_
 
  * More Resistance Ops
  * WOTC Electrical Damage Consistency
