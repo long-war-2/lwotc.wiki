@@ -83,7 +83,7 @@ This is a community-maintained list of mods and how they interact with Long War 
  * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * Allies Unknown - As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably. _Note: This was the case in LW2 as well, it is unlikely to be corrected_
 
-### Compatible Mods (as of 2019/09/20):
+### Compatible Mods (as of 2019/09/27):
 
 *  (AL) APEX LEGENDS: Wraith [WOTC]                                                                 
 *  (AO) ASCENDANT ONE - Hebe's Outfit [WOTC]                                                        
@@ -265,6 +265,9 @@ This is a community-maintained list of mods and how they interact with Long War 
 * SIGINT Soldier Nicknames
 * Skirmisher Cape
 * Stronger Templar Parry
+* [WOTC]EC Map Expansion (added 2019.09.27)
+* Playable XCOM 2 Aliens (added 2019.09.27)
+
 
 
 
@@ -294,7 +297,10 @@ _(As of 2019/09/20)_
 * [WOTC] Robotic Spectre
 * [WOTC] SPARK Repair Fix
 * [WotC] Strip Weapon Upgrades and Customization
+* ABA - a few people are testing DerBK's mods. They don't seem to immediately crash the game, but it very likely that modifications will need to be made to Spawn lists, etc..
+
 
 ### WotC Compatible mods that are not compatible with LWotC:
 *  [WOTC] Perfect Information
+*  Doctor Mandarbs Map-Pack (WotC)
 
