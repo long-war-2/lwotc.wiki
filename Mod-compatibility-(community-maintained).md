@@ -73,7 +73,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 ### Mods that are compatible but can have minor issues:
 
  * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank. _Note: LW2 includes a similar functionality that conflicts with this mod. It is usable and you may be able to do some tweaking to get them to play well together but YMMV._
- * Grimy's loot mod (WOTC) - item spawn rate not working as intended. _Note: spawn rate can be adjusted in config file_
+ * Grimy's loot mod (WOTC) - item spawn rate not working as intended. Only will drop conventional-grade weapons by default right now. _Note: spawn rate can be adjusted in config file_
  * Quicker Start - Correctly skips Gatecrasher, but soldiers will not be awarded XP
  * Commander's Choice WOTC - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
  * Drone Reveal Animation - Activation effects remain suspended in the air after the drone goes through the animation
@@ -299,7 +299,7 @@ _(As of 2019/09/27)_
 * [WotC] Strip Weapon Upgrades and Customization
 * ABA - a few people are testing DerBK's mods. They don't seem to immediately crash the game, but it very likely that modifications will need to be made to Spawn lists, etc..
 * Musashis RPG Overhaul - Will most likely need an update to work properly. But, there are people trying to figure it out
-* Shadow Ops LW2 Class Pack - unknown testing status
+* Shadow Ops LW2 Class Pack - unknown testing status; shouldn't work based on it being a Vanilla LW2 mod
 
 
 ### WotC Compatible mods that are not compatible with LWotC:
