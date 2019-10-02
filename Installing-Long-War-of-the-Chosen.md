@@ -12,11 +12,7 @@ To get up and running, just follow these instructions:
 
     **Note on updating** If your updating, or if the `Mods` folder already exists, Completely nuke / Remove any `LongWarOfTheChosen` or `X2WOTCCommunityHighlander` folders from the Mods folder before unpacking the new ones. The community highlander that comes in the LWOTC beta is required. Do not the steam workshop version. This version is compatible with the published 1.18.2 highlander version and the current beta highlander, but not other custom/patched versions of it.
 
- 3. Subscribe to these steam workshop required mods:
-
-    * [Better Second Wave Mod Support](https://steamcommunity.com/sharedfiles/filedetails/?id=1149493976)​ by -bg-
-    * [[WOTC] Revert Overwatch Rules Change](https://steamcommunity.com/sharedfiles/filedetails/?id=1127539414)​ by Charmed
-    * [WotC: robojumper's Squad Select](https://steamcommunity.com/sharedfiles/filedetails/?id=1122974240)​ by robojumper 
+ 3. Subscribe to all the mods in the [LWOTC Required Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1878521924) collection on the Steam Workshop.
 
  4. Go to your `My Documents folder/My Games/XCOM2 War of the Chosen/XComGame/Config` and Delete all Config files.
 
