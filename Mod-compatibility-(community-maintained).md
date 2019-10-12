@@ -303,6 +303,45 @@ _(As of 2019/09/27)_
 * Musashis RPG Overhaul - Will most likely need an update to work properly. But, there are people trying to figure it out
 * Shadow Ops LW2 Class Pack - unknown testing status; shouldn't work based on it being a Vanilla LW2 mod
 
+### Additional mods currently tested by p51Douglas (Paradex on Discord):
+_(as of 10/11/19)_
+* Additional Mission Types Redux
+* Advent General Revamped
+* Advent Priest Revamped
+* Advent Psi Ops
+* Armored Viper
+* Berserker Omega
+* Berserker Revamped
+* Bio Division 2.0 (by extension all of the Bio* mods from MrShadow)
+* Bio Events
+* Cannon Animation Redux
+* Chosen Dark Events Fix
+* Creative Xenos Archons
+* Creative Xenos Community Pose Pack
+* Disable Edge Scrolling (highly recommended with 2+ screens!)
+* Diverse Alien Pods WOTC
+* EU Berserker
+* Flame Viper WOTC
+* Golden Path Missions Revamp
+* Hero Pool v4
+* Make Heals Persist (vanilla mod compatible with WOTC)
+* Map Expansion UPk
+* Missing Packages Fix & Resource
+* Pathfinders
+* Reliable Wounds
+* Rend The Lost
+* Resistance Weapon Upgrades WOTC
+* Scientist Staff Slots WOTC
+* Sectiod Abductor
+* Simple True Concealment
+* Skirmisher Rebalance
+* SPARKS with AWC Abilities
+* Spectre Revamped
+* Subsonic Grenade
+* Upgraded Rulers
+* Weapon Upgrades Expanded WOTC
+* WOTC Increase Combat Intelligence for Everyone
+### Observant users will notice many mods from CreativeXenos and MrShadow listed but not all. I will likely not test everything they have produced. However, I feel its a safe bet if the ones listed here work fine, then the rest will too. 
 
 ### WotC Compatible mods that are not compatible with LWotC:
 *  [WOTC] Perfect Information
