@@ -303,7 +303,7 @@ _(As of 2019/09/27)_
 * Musashis RPG Overhaul - Will most likely need an update to work properly. But, there are people trying to figure it out
 * Shadow Ops LW2 Class Pack - unknown testing status; shouldn't work based on it being a Vanilla LW2 mod
 
-### Additional mods currently tested by p51Douglas (Paradex on Discord):
+### Additional mods currently tested by p51douglas (Paradex on Discord):
 _(as of 10/11/19)_
 * Additional Mission Types Redux
 * Advent General Revamped
