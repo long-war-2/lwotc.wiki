@@ -304,11 +304,15 @@ _(As of 2019/09/27)_
 
 ### Additional mods currently tested by p51douglas (Paradex on Discord):
 _(10/12/19)_ edit: moved mods confirmed working
+_(10/13/19)_ edit: added several mods for testing
 
+* A Better Arsenal for WOTC (Lite)
+* A Better Start for WOTC (Lite)
 * Additional Mission Types Redux
 * Advent General Revamped
 * Advent Priest Revamped
 * Advent Psi Ops
+* Aeronautic various outfit mods
 * Armored Viper
 * Berserker Omega
 * Berserker Revamped
