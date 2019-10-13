@@ -166,6 +166,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 *  Black Market Usage
 *  Bondmates with More Benefits
 *  Buildable Geths
+*  Cannon Animation Redux
 *  Capnbubs Accessories Pack WOTC
 *  Clean Camera Angles Fix      
 *  COD Advanced Warfare Lennox/Ash Voice Pack - WTR
@@ -287,7 +288,6 @@ _(As of 2019/09/27)_
  * [WOTC] Disposable Rocket Launchers
  * [WOTC] Soldier Development
  * Mod Achievement System
- * WOTC Flawless
  * More Cities WotC
  * New Countries
  * WotC Mod Everything Reloaded
@@ -296,7 +296,6 @@ _(As of 2019/09/27)_
  * No rank up throttling
 * Show More Buff Details
 * [WOTC] Passive Icons
-* [WOTC] Robotic Spectre
 * [WOTC] SPARK Repair Fix
 * [WotC] Strip Weapon Upgrades and Customization
 * ABA - a few people are testing DerBK's mods. They don't seem to immediately crash the game, but it very likely that modifications will need to be made to Spawn lists, etc..
@@ -304,7 +303,8 @@ _(As of 2019/09/27)_
 * Shadow Ops LW2 Class Pack - unknown testing status; shouldn't work based on it being a Vanilla LW2 mod
 
 ### Additional mods currently tested by p51douglas (Paradex on Discord):
-_(as of 10/11/19)_
+_(10/12/19)_ edit: moved mods confirmed working
+
 * Additional Mission Types Redux
 * Advent General Revamped
 * Advent Priest Revamped
@@ -314,7 +314,6 @@ _(as of 10/11/19)_
 * Berserker Revamped
 * Bio Division 2.0 (by extension all of the Bio* mods from MrShadow)
 * Bio Events
-* Cannon Animation Redux
 * Chosen Dark Events Fix
 * Creative Xenos Archons
 * Creative Xenos Community Pose Pack
@@ -324,12 +323,11 @@ _(as of 10/11/19)_
 * Flame Viper WOTC
 * Golden Path Missions Revamp
 * Hero Pool v4
-* Make Heals Persist (vanilla mod compatible with WOTC)
 * Map Expansion UPk
 * Missing Packages Fix & Resource
 * Pathfinders
 * Reliable Wounds
-* Rend The Lost
+* Rend The Lost (*with loss of Headshot in the dev release, as of 10/12/19, this is not really useful anymore*)
 * Resistance Weapon Upgrades WOTC
 * Scientist Staff Slots WOTC
 * Sectiod Abductor
