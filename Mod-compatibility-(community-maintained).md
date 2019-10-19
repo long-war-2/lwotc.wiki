@@ -192,7 +192,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 *  Faces of XCOM
 *  Flamer mod 2
 *  Flawless
-*  Free Camera Rotation
+*  Free Camera Rotation - Note: Edit this mod's XComInput.ini and remove or comment out the line for the Alt key (since it overrides the default Target Preview key binding)
 *  Free The Hood
 *  Gravely Wounded Scars
 *  Grim Style Armor
