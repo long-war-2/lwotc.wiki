@@ -18,7 +18,7 @@ This is a community-maintained list of mods and how they interact with Long War 
 * Better Second Wave Mod Support
 * wotc: robojumper's Squad Select
 * [WOTC] Revert Overwatch Rules Change
-
+* Revival Protocol Fixes is required in the dev-0007 release. Good idea to use mod anyway if not on the dev one
 
 
 ### Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
