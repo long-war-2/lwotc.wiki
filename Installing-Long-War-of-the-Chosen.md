@@ -4,19 +4,19 @@ The game needs a lot of play testing to discover issues that appear later in a c
 
 To get up and running, just follow these instructions:
 
- 0. Unsubscribe from [X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495) if you're subscribed to it. Also, If your worried about having any FPS problems, previous mod compatibility problems, or anything else. Completely uninstall the game, and delete EVERYTHING in your `My Documents folder/My Games/XCOM2 War of the Chosen` and your (wherever steam is installed to) `Steam\steamapps\common\XCOM 2` Folders. Then, Reinstall, and launch war of the chosen. If your not worried, Skip this step.
+ 0. Unsubscribe from [X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495) if you're subscribed to it. Also, if you're worried about having any FPS problems, previous mod compatibility problems, or anything else. Completely uninstall the game, and delete EVERYTHING in your `My Documents folder/My Games/XCOM2 War of the Chosen` and your (wherever steam is installed to) `Steam\steamapps\common\XCOM 2` Folders. Then, Reinstall, and launch war of the chosen. If you're not worried, skip this step.
 
  1. Download the [mod package](https://github.com/long-war-2/lwotc/releases/tag/v1.0-beta-1) for the current version. This includes Long War of the chosen, and a custom version of Community Highlander. (The download zip is at the bottom of the page)
 
  2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory. Some people mistake this, make sure it's correct! Normally, the 'Mods' folder won't exist inside XComGame so just create it, and place the unzipped LongWarOfTheChosen and X2WOTCCommunityHighlander folders inside.
 
-    **Note on updating** If your updating, or if the `Mods` folder already exists, Completely nuke / Remove any `LongWarOfTheChosen` or `X2WOTCCommunityHighlander` folders from the Mods folder before unpacking the new ones. The community highlander that comes in the LWOTC beta is required. Do not the steam workshop version. This version is compatible with the published 1.18.2 highlander version and the current beta highlander, but not other custom/patched versions of it.
+    **Note on updating** If you're updating, or if the `Mods` folder already exists, Completely nuke / Remove any `LongWarOfTheChosen` or `X2WOTCCommunityHighlander` folders from the Mods folder before unpacking the new ones. The community highlander that comes in the LWOTC beta is required. Do not the steam workshop version. This version is compatible with the published 1.18.2 highlander version and the current beta highlander, but not other custom/patched versions of it.
 
  3. Subscribe to all the mods in the [LWOTC Required Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1878521924) collection on the Steam Workshop.
 
  4. Go to your `My Documents folder/My Games/XCOM2 War of the Chosen/XComGame/Config` and Delete all Config files.
 
- 5. Start the game with **ONLY** the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 4. After the game launches, it will create config files (So long as they were deleted in step 4. However, they only go into effect when launching the game, not when in game, so right now when on the title screen, it should just say new game. Exit the game completely, and relaunch it again with only those 5 mods selected. If the `New Game` button has now been replaced with a `Long War 2` button then Congratulations, Your good to go! Have fun!
+ 5. Start the game with **ONLY** the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 4. After the game launches, it will create config files (So long as they were deleted in step 4. However, they only go into effect when launching the game, not when in game, so right now when on the title screen, it should just say new game. Exit the game completely, and relaunch it again with only those 5 mods selected. If the `New Game` button has now been replaced with a `Long War 2` button then Congratulations, you're good to go! Have fun!
 
 
 
@@ -72,7 +72,7 @@ For a full list of mods and information, we have a HUGE [[community-maintained l
     Adds a command to Evac all units in the Evac zone.
 
     * [Gotcha Again](https://steamcommunity.com/sharedfiles/filedetails/?id=1124288875)
-    Adds various Icons and Indicators to let you know things like who your flanking, line of sight to allies, triggering enemy overwatch, and more.
+    Adds various Icons and Indicators to let you know things like who you're flanking, line of sight to allies, triggering enemy overwatch, and more.
 
     * [TacticalUI Kill Counter](https://steamcommunity.com/sharedfiles/filedetails/?id=749138678)
     Lets you see how many enemies are still active so you don't have to remember them all. After you build a shadow chamber, also lets you know how many are inactive.
