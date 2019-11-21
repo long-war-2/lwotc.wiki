@@ -10,7 +10,7 @@ To get up and running, just follow these instructions:
 
  2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory. Some people mistake this, make sure it's correct! Normally, the 'Mods' folder won't exist inside XComGame so just create it, and place the unzipped LongWarOfTheChosen and X2WOTCCommunityHighlander folders inside.
 
-    **Note on updating** If you're updating, or if the `Mods` folder already exists, Completely nuke / Remove any `LongWarOfTheChosen` or `X2WOTCCommunityHighlander` folders from the Mods folder before unpacking the new ones. The community highlander that comes in the LWOTC beta is required. Do not the steam workshop version. This version is compatible with the published 1.18.2 highlander version and the current beta highlander, but not other custom/patched versions of it.
+    **Note on updating** If you're updating, or if the `Mods` folder already exists, Completely nuke / Remove any `LongWarOfTheChosen` or `X2WOTCCommunityHighlander` folders from the Mods folder before unpacking the new ones. The community highlander that comes in the LWOTC beta is required. Do not use the steam workshop version. This version is compatible with the published 1.18.2 highlander version and the current beta highlander, but not other custom/patched versions of it.
 
  3. Subscribe to all the mods in the [LWOTC Required Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1878521924) collection on the Steam Workshop.
 
