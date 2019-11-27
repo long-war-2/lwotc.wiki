@@ -1,31 +1,41 @@
 If you would like to play test Long War of the Chosen, first: thank you! It's much appreciated.
 
-The game needs a lot of play testing to discover issues that appear later in a campaign than just within the first month. We also need to find out how it interacts with the new WOTC features, like the Chosen. We're particularly interested in game-breaking bugs or major balance issues.
+To get going with the mod, just follow the installation steps below. If you run into issues, check out the [Troubleshooting Guide](https://docs.google.com/document/d/1EEZqmzCQQoprh3sDFZQZyiuyRE8I_lsA7Z8pHTSRuzU/edit?usp=sharing).
 
-To get up and running, just follow these instructions:
+# Installation steps
 
- 0. Unsubscribe from [X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495) if you're subscribed to it. Also, if you're worried about having any FPS problems, previous mod compatibility problems, or anything else. Completely uninstall the game, and delete EVERYTHING in your `My Documents folder/My Games/XCOM2 War of the Chosen` and your (wherever steam is installed to) `Steam\steamapps\common\XCOM 2` Folders. Then, Reinstall, and launch war of the chosen. If you're not worried, skip this step.
+ 1. Unsubscribe from the [X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495) mod if you're subscribed to it. Don't worry, the version that comes with LWOTC (and is required by LWOTC) is backwards compatible with the version on the Workshop.
 
- 1. Download the [mod package](https://github.com/long-war-2/lwotc/releases/tag/v1.0-beta-1) for the current version. This includes Long War of the chosen, and a custom version of Community Highlander. (The download zip is at the bottom of the page)
+ 2. Download the [LWOTC beta 2 zip file](https://www.dropbox.com/s/lj9iui1q1om0jf1/LongWarOfTheChosen-1.0-beta-2.zip?dl=0). This includes Long War of the Chosen and a custom version of the Community Highlander.
 
- 2. Unpack the Zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory. Some people mistake this, make sure it's correct! Normally, the 'Mods' folder won't exist inside XComGame so just create it, and place the unzipped LongWarOfTheChosen and X2WOTCCommunityHighlander folders inside.
+ 3. Unpack the zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory (on Windows). If the 'Mods' directory doesn't exist, create it first.
 
-    **Note on updating** If you're updating, or if the `Mods` folder already exists, Completely nuke / Remove any `LongWarOfTheChosen` or `X2WOTCCommunityHighlander` folders from the Mods folder before unpacking the new ones. The community highlander that comes in the LWOTC beta is required. Do not use the steam workshop version. This version is compatible with the published 1.18.2 highlander version and the current beta highlander, but not other custom/patched versions of it.
+    You should end up with the directories `...\XCom2-WarOfTheChosen\XComGame\Mods\LongWarOfTheChosen` and `...\XCom2-WarOfTheChosen\XComGame\Mods\X2WOTCCommunityHighlander`.
 
- 3. Subscribe to all the mods in the [LWOTC Required Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1878521924) collection on the Steam Workshop.
+    **Upgrading from an earlier version of LWOTC** Remove any existing `LongWarOfTheChosen` and `X2WOTCCommunityHighlander` folders from the 'Mods' directory before unpacking the new ones.
 
- 4. Go to your `My Documents folder/My Games/XCOM2 War of the Chosen/XComGame/Config` and Delete all Config files.
+    **Mac users** See Feral Interactive's instructions on ["installing mods that you have downloaded"](https://support.feralinteractive.com/en/mac-linux-games/xcom2/faqs/modding_steam_full/) for Mac OS X
 
- 5. Start the game with **ONLY** the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 4. After the game launches, it will create config files (So long as they were deleted in step 4. However, they only go into effect when launching the game, not when in game, so right now when on the title screen, it should just say new game. Exit the game completely, and relaunch it again with only those 5 mods selected. If the `New Game` button has now been replaced with a `Long War 2` button then Congratulations, you're good to go! Have fun!
+    **Linux users** See Feral Interactive's instructions on ["installing mods that you have downloaded"](https://support.feralinteractive.com/en/mac-linux-games/xcom2/faqs/modding_linux/) for Linux
 
+ 4. Subscribe to all the mods in the [[LWOTC] Required Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1921971985) collection on the Steam Workshop.
 
+ 5. Delete all the files in `Documents\My Games\XCOM2 War of the Chosen\XComGame\Config` (don't worry, these will be regenerated when you start the game).
 
-**Take Note**
- You can now start a fresh campaign. However, Read the following.
- 1. When starting a new Campaign, disable Lost and Abandoned. 
- 2. Do not try iron man! (This is still in development, and LWOTC may be incompatible with other mods and crash. 
- 3. Make sure auto saving is enabled. Besides Mod compatibility and crashing, It will make it easier to get a save file that you can attach to a bug report.
- 4. Note that Playing with the chosen has to be turned on as a Advanced option (AKA Second Wave options) when starting a campaign.  Also, the chosen when turned on, will not be active at the very beginning, but after a certain mission is completed. 
+ 6. Start the game with **only** the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 4.
+
+    If you see a "Long War 2" button on the main menu, you're good to go!
+
+    If you see a "New Game" button instead, exit the game completely and launch it again. The "New Game" button should now be replaced by "Long War 2". If that's not the case, see the [Troubleshooting Guide](https://docs.google.com/document/d/1EEZqmzCQQoprh3sDFZQZyiuyRE8I_lsA7Z8pHTSRuzU/edit?usp=sharing).
+
+ 7. Consider subscribing to the [recommended list of LWOTC mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1878558598) for a better experience.
+
+ 8. When starting a new campaign, be sure to select the Enable Chosen second wave option (available via the Advanced Options button) if you want to play with the Chosen enabled. When enabled, they won't appear in the game until you complete your first Network Tower mission (Liberation 4) successfully.
+
+**Note**
+
+ 1. Please do not with Iron Man enabled! LWOTC is still in development and needs reproducible examples to help fix bugs. Iron Man makes it much harder to get a save file that reproduces a specific problem (plus the developers have to play with Iron Man enabled too).
+ 2. Enable auto saving, so you almost always have easy access to a save file that reproduces any bug you encounter.
 
 
 ## Mods, Compatibility, and Extra Steps.
