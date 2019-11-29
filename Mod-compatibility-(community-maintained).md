@@ -15,11 +15,24 @@ This is a community-maintained list of mods and how they interact with Long War 
 * War of the Chosen was released on August 29th, 2017 if a mod has not been updated since that date, and it is not specifically identified in the description or comments as “works with WotC” it is a safe bet that that mod will not be compatible.
 ### Mods Required by LWotC: 
 **_Install these prior to starting your first campaign_**
-* Better Second Wave Mod Support
-* wotc: robojumper's Squad Select
-* [WOTC] Revert Overwatch Rules Change
-* Revival Protocol Fixes is required in the dev-0007 release. Good idea to use mod anyway if not on the dev one
 
+* Better Second Wave Mod Support
+* Wotc: robojumper's Squad Select
+* [WotC] Mod Config Menu
+* [WOTC] Revert Overwatch Rules Change
+* [WOTC] Dedicated Pistol Slot (Supports LW2 Secondary Weapons, Autopistols Overhaul and Primary Secondaries)
+* [WOTC] Revival Protocol Fixes 
+
+You can easily install these mods by subscribing to [this Steam Collection]( https://steamcommunity.com/sharedfiles/filedetails/?id=1921971985)
+
+### Suggested Mods from the LWOTC Team ###
+
+* [WOTC] Stats on New Promotion Screen
+* [WOTC] Additional Icons 
+* Evac All - WOTC 
+* Gotcha Again
+* TacticalUI Kill Counter
+* Yet Another F1
 
 ### Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
 
