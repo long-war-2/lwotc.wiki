@@ -34,6 +34,15 @@ You can easily install these mods by subscribing to [this Steam Collection]( htt
 * TacticalUI Kill Counter
 * Yet Another F1
 
+### Extended Information! ###
+
+You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/filedetails/?id=1183444470) mod, but you will need to follow these steps to do so:
+
+* Edit the LWOTC] config file _XComPerfectInformation.ini_ and change the `ENABLE_PERFECT_INFORMATION` entry to `false`
+
+* Open the mod settings for Extended Information and *disable* anything related to Aim Assist
+
+
 ### Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
 
 **_Don't install these mods, either vanilla or WotC versions_:**
