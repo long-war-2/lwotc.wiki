@@ -370,4 +370,6 @@ _(10/13/19)_ edit: added several mods for testing
 ### WotC Compatible mods that are not compatible with LWotC:
 *  [WOTC] Perfect Information
 *  Doctor Mandarbs Map-Pack (WotC)
+*  Missing Packages Fix - Parcels and Maps Edition
 
+Under no circumstances use a map pack that requires Missing Packages Fix - Parcels and Maps Edition or Doctor Mandarbs Map Pack for the time being, they will cause you to generate a mission that will cause a hard crash in the game 100% of the time as long as you are trying to run the game with those map packs enabled.
