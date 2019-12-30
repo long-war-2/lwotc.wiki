@@ -48,7 +48,7 @@ You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/f
 
 **_Under no circumstances use a map pack that requires Missing Packages Fix - Parcels and Maps Edition or Doctor Mandarb's Map Pack for the time being, they will cause you to generate a mission that will cause a hard crash in the game 100% of the time as long as you are trying to run the game with those map packs enabled._**
 
-** Not Compatible **
+**Not Compatible**
 * Doctor Mandarbs Map-Pack (WotC)
 * Missing Packages Fix - Parcels and Maps Edition
 * Even More Maps! [WOTC]
@@ -57,7 +57,7 @@ You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/f
 **Compatible**
 * Maps by Vozati [WotC Edition]
 
-** Need Testing **
+**Need Testing**
 _Map mods that don't require the MPF mod but haven't been fully tested._
 
 * Eclipsezr Map Expansion
