@@ -107,6 +107,7 @@ You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/f
 * Yet Another F1 - _Note: It works but it is suggested hat you run Show More Buff Details with it_
  * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * Allies Unknown - As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably. _Note: This was the case in LW2 as well, it is unlikely to be corrected_
+* Shadow Ops LW2 Class Pack - Requires a patch provided by Favis which is located in the Shadowops Discord channel https://discord.gg/MtzptKH
 
 ### Compatible Mods (as of 2019/09/27):
 
@@ -323,7 +324,7 @@ _(As of 2019/09/27)_
 * [WotC] Strip Weapon Upgrades and Customization
 * ABA - a few people are testing DerBK's mods. They don't seem to immediately crash the game, but it very likely that modifications will need to be made to Spawn lists, etc..
 * Musashis RPG Overhaul - Will most likely need an update to work properly. But, there are people trying to figure it out
-* Shadow Ops LW2 Class Pack - unknown testing status; shouldn't work based on it being a Vanilla LW2 mod
+
 
 ### Additional mods currently tested by p51douglas (Paradex on Discord):
 _(10/12/19)_ edit: moved mods confirmed working
