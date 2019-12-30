@@ -9,10 +9,11 @@ This is a community-maintained list of mods and how they interact with Long War 
 ### Testing Tips:
 * Only mods compatible with WotC can possibly be compatible. If it isn't compatible with WotC it will not work with LWotC.
 * Install [Remove Missing Mods for WotC](https://steamcommunity.com/sharedfiles/filedetails/?id=1127050498) and use it if you need to remove a conflicting mod. There is no 100% guarantee that it will prevent save corruption, but it should allow you to continue testing.
-* Nearly all cosmetic mods and voice packs will work out-of-the-box. 
-* Map mods compatible with WotC should all work as well, but they probably should be tested to be safe
+* Nearly all cosmetic mods and voice packs will work out-of-the-box
 * Read each mod’s descriptions and comment section thoroughly, there are quite a few abandoned mods and it is worth a few minutes to avoid hours of frustration when you are twenty hours into your campaign and you get an unsolvable CTD.
 * War of the Chosen was released on August 29th, 2017 if a mod has not been updated since that date, and it is not specifically identified in the description or comments as “works with WotC” it is a safe bet that that mod will not be compatible.
+* See the note below about incompatible map mods
+
 ### Mods Required by LWotC: 
 **_Install these prior to starting your first campaign_**
 
