@@ -35,6 +35,8 @@ You can easily install these mods by subscribing to [this Steam Collection]( htt
 * TacticalUI Kill Counter
 * Yet Another F1
 
+You can easily install these mods by subscribing to [this Steam Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=1878558598)
+
 ### Extended Information! ###
 
 You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/filedetails/?id=1183444470) mod, but you will need to follow these steps to do so:
@@ -447,7 +449,7 @@ _(10/13/19)_ edit: added several mods for testing
 * WOTC Increase Combat Intelligence for Everyone
 ### Observant users will notice many mods from CreativeXenos and MrShadow listed but not all. I will likely not test everything they have produced. However, I feel its a safe bet if the ones listed here work fine, then the rest will too. 
 
-### LWOTC Testing - Deacon Ivory (12/30/2019)
+### [LWOTC Testing Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=1928399590) - Deacon Ivory (12/30/2019)
 
 * [WOTC] Automated Loadout Manager
 * [WOTC] Carry Unit Fix                                                                                       
