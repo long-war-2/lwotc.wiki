@@ -128,7 +128,7 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
 * Templar Reflect on Parry
 * Working Scientists
 
-### Mods that are compatible but can have minor issues:
+### Mods that are mostly compatible but might require some ini edits, or patches to function properly. Or mods that work but have minor issues that would need to be fixed by the original mod author (or caretaker):
 
  * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank. _Note: LW2 includes a similar functionality that conflicts with this mod. It is usable and you may be able to do some tweaking to get them to play well together but YMMV._
  * Grimy's loot mod (WOTC) - item spawn rate not working as intended. Only will drop conventional-grade weapons by default right now. _Note: spawn rate can be adjusted in config file_
