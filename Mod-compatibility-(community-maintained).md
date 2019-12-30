@@ -493,7 +493,9 @@ _(10/13/19)_ edit: added several mods for testing
 
 [Suggested Mods for Beta 2.0 Collection on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1928380085)
 
-My current Master list as a [Google Sheet](https://docs.google.com/spreadsheets/d/10XPHN7VK3tuBEQeGH0N5zxolUr-q1sZEtqvNj0gQuzI/edit?usp=sharing). Definately make a copy of this for yourself. I don't leave these up for very long, Google Drive is not particularly secure and I get tired of the hundreds of spam messages asking for permission to edit it.
+My current Master list as a [Google Sheet](https://docs.google.com/spreadsheets/d/10XPHN7VK3tuBEQeGH0N5zxolUr-q1sZEtqvNj0gQuzI/edit?usp=sharing). 
+
+_Definitely make a copy of this sheet to use for yourselves. I don't leave these up for very long because Google Drive is not particularly secure and I get tired of the hundreds of spam messages asking for permission to edit it. I am trying to migrate fully over to the Steam Collections and should be complete by the time LWotC hits the Steam Workshop._
 
 Current On Deck untested mods:
 
