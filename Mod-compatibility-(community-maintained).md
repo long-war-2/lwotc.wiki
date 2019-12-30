@@ -117,7 +117,9 @@ You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/f
  * Allies Unknown - As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably. _Note: This was the case in LW2 as well, it is unlikely to be corrected_
 * Shadow Ops LW2 Class Pack - Requires a patch provided by Favid which is located in the Shadowops Discord channel https://discord.gg/MtzptKH
 
-### Compatible Mods (as of 2019/12/30 - Deacon Ivory):
+### Mods that are probably Compatible with LWotC: 
+
+(updated 2019/12/30 - Deacon Ivory)
 
 * (AL) APEX LEGENDS: Wraith [WOTC]                                                                 
 * (AO) ASCENDANT ONE - Hebe's Outfit [WOTC]                                                        
