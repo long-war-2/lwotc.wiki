@@ -399,7 +399,6 @@ _(As of 2019/09/27)_
  * WotC: Show GTS Class Counts - Doesn't show up on GTS screen, however shows up on soldier list. 
  * No rank up throttling
 * Show More Buff Details
-* [WOTC] Passive Icons
 * [WOTC] SPARK Repair Fix
 * [WotC] Strip Weapon Upgrades and Customization
 * ABA - a few people are testing DerBK's mods. They don't seem to immediately crash the game, but it very likely that modifications will need to be made to Spawn lists, etc..
