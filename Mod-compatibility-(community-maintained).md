@@ -1,4 +1,4 @@
-This is a community-maintained list of mods and how they interact with Long War 2 [WOTC].
+**This is a community-maintained list of mods and how they interact with Long War of the Chosen.**
 
 ### General Note:
 
