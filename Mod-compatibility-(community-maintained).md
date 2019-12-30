@@ -497,7 +497,7 @@ My current Master list as a [Google Sheet](https://docs.google.com/spreadsheets/
 
 _Definitely make a copy of this sheet to use for yourselves. I don't leave these up for very long because Google Drive is not particularly secure and I get tired of the hundreds of spam messages asking for permission to edit it. I am trying to migrate fully over to the Steam Collections and should be complete by the time LWotC hits the Steam Workshop._
 
-Current On Deck untested mods:
+My recently installed and on deck (untested) mods:
 
 * [WOTC] Automated Loadout Manager
 * [WOTC] Carry Unit Fix                                                                                       
