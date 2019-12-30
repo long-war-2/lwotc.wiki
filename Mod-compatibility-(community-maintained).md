@@ -12,7 +12,6 @@
 * Nearly all cosmetic mods and voice packs will work out-of-the-box
 * Read each mod’s descriptions and comment section thoroughly, there are quite a few abandoned mods and it is worth a few minutes to avoid hours of frustration when you are twenty hours into your campaign and you get an unsolvable CTD.
 * War of the Chosen was released on August 29th, 2017 if a mod has not been updated since that date, and it is not specifically identified in the description or comments as “works with WotC” it is a safe bet that that mod will not be compatible.
-* See the note below about incompatible map mods
 
 ### Mods Required by LWotC: 
 **_Install these prior to starting your first campaign_**
@@ -45,17 +44,42 @@ You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/f
 
 * Open the mod settings for Extended Information and *disable* anything related to Aim Assist
 
-### WotC Compatible mods that are not compatible with LWotC:
-*  [WOTC] Perfect Information
-*  Doctor Mandarbs Map-Pack (WotC)
-*  Missing Packages Fix - Parcels and Maps Edition
+### Map Mod Compatibility:
 
 **_Under no circumstances use a map pack that requires Missing Packages Fix - Parcels and Maps Edition or Doctor Mandarb's Map Pack for the time being, they will cause you to generate a mission that will cause a hard crash in the game 100% of the time as long as you are trying to run the game with those map packs enabled._**
+
+** Not Compatible **
+* Doctor Mandarbs Map-Pack (WotC)
+* Missing Packages Fix - Parcels and Maps Edition
+* Even More Maps! [WOTC]
+* MGee's WOTC Highways
+
+**Compatible**
+* Maps by Vozati [WotC Edition]
+
+** Need Testing **
+_Map mods that don't require the MPF mod but haven't been fully tested._
+
+* Eclipsezr Map Expansion
+* Doctor Mandarbs Map-Pack (TLE)
+* Map Expansion UPk
+* [WOTC] Waterfowl's Map Pack
+* MGee's Maps
+* More Environmental Lighting Maps
+* Darker Night Sky Tweak
+* Even More PCPs!
+* Dragon's Wilderness PCPs
+
+
+
+
+
 
 ### Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
 
 **_Don't install these mods, either vanilla or WotC versions_:**
 
+*  [WOTC] Perfect Information
 * 30 Ability Icons
 * Advanced Modular Weapons
 * Berserker Shaky Camera Fix
