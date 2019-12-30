@@ -107,7 +107,7 @@ You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/f
 * Yet Another F1 - _Note: It works but it is suggested hat you run Show More Buff Details with it_
  * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * Allies Unknown - As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably. _Note: This was the case in LW2 as well, it is unlikely to be corrected_
-* Shadow Ops LW2 Class Pack - Requires a patch provided by Favis which is located in the Shadowops Discord channel https://discord.gg/MtzptKH
+* Shadow Ops LW2 Class Pack - Requires a patch provided by Favid which is located in the Shadowops Discord channel https://discord.gg/MtzptKH
 
 ### Compatible Mods (as of 2019/09/27):
 
