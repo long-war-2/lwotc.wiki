@@ -414,7 +414,9 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
 * XXL Tattoo War of the Chosen
 * Yet Another F1
 
-### Mods currently undergoing testing (Note: Does anyone want to take ownership of this list and verify?):
+### Mods currently undergoing testing
+
+_Note: Does anyone want to take ownership of this list and verify?_
 
 _(As of 2019/09/27)_
 
@@ -440,7 +442,11 @@ _(As of 2019/09/27)_
 * Musashis RPG Overhaul - Will most likely need an update to work properly. But, there are people trying to figure it out
 
 ### Additional mods currently tested by p51douglas (Paradex on Discord):
+
+_Observant users will notice many mods from CreativeXenos and MrShadow listed but not all. I will likely not test everything they have produced. However, I feel its a safe bet if the ones listed here work fine, then the rest will too._
+
 _(10/12/19)_ edit: moved mods confirmed working
+
 _(10/13/19)_ edit: added several mods for testing
 
 * A Better Arsenal for WOTC (Lite)
@@ -480,7 +486,6 @@ _(10/13/19)_ edit: added several mods for testing
 * Upgraded Rulers
 * Weapon Upgrades Expanded WOTC
 * WOTC Increase Combat Intelligence for Everyone
-### Observant users will notice many mods from CreativeXenos and MrShadow listed but not all. I will likely not test everything they have produced. However, I feel its a safe bet if the ones listed here work fine, then the rest will too. 
 
 ### LWOTC Testing and Suggested Mods - Deacon Ivory (12/30/2019)
 
@@ -488,7 +493,9 @@ _(10/13/19)_ edit: added several mods for testing
 
 [Suggested Mods for Beta 2.0 Collection on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1928380085)
 
-Current On Deck mods:
+My current Master list as a [Google Sheet](https://docs.google.com/spreadsheets/d/10XPHN7VK3tuBEQeGH0N5zxolUr-q1sZEtqvNj0gQuzI/edit?usp=sharing). Definately make a copy of this for yourself. I don't leave these up for very long, Google Drive is not particularly secure and I get tired of the hundreds of spam messages asking for permission to edit it.
+
+Current On Deck untested mods:
 
 * [WOTC] Automated Loadout Manager
 * [WOTC] Carry Unit Fix                                                                                       
