@@ -144,7 +144,9 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
  * Allies Unknown - As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably. _Note: This was the case in LW2 as well, it is unlikely to be corrected_
 * Shadow Ops LW2 Class Pack - Requires a patch provided by Favid which is located in the Shadowops Discord channel https://discord.gg/MtzptKH
 
-### Mods that are probably Compatible with LWotC: 
+### LWotC Compatible Mods: 
+
+_Some testing running these mods with LWotC and someone is confident enough to claim that they are compatible. Nothing in modding can ever be 100% accurate for every circumstance and load order, but installing these mods is probably a safe bet._
 
 (updated 2019/12/30 - Deacon Ivory)
 
