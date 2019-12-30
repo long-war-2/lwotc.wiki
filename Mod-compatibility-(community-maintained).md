@@ -45,6 +45,12 @@ You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/f
 
 * Open the mod settings for Extended Information and *disable* anything related to Aim Assist
 
+### WotC Compatible mods that are not compatible with LWotC:
+*  [WOTC] Perfect Information
+*  Doctor Mandarbs Map-Pack (WotC)
+*  Missing Packages Fix - Parcels and Maps Edition
+
+**_Under no circumstances use a map pack that requires Missing Packages Fix - Parcels and Maps Edition or Doctor Mandarb's Map Pack for the time being, they will cause you to generate a mission that will cause a hard crash in the game 100% of the time as long as you are trying to run the game with those map packs enabled._**
 
 ### Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
 
@@ -487,9 +493,3 @@ _(10/13/19)_ edit: added several mods for testing
 * WOTC Use My Class
 
 
-### WotC Compatible mods that are not compatible with LWotC:
-*  [WOTC] Perfect Information
-*  Doctor Mandarbs Map-Pack (WotC)
-*  Missing Packages Fix - Parcels and Maps Edition
-
-**_Under no circumstances use a map pack that requires Missing Packages Fix - Parcels and Maps Edition or Doctor Mandarb's Map Pack for the time being, they will cause you to generate a mission that will cause a hard crash in the game 100% of the time as long as you are trying to run the game with those map packs enabled._**
