@@ -482,7 +482,13 @@ _(10/13/19)_ edit: added several mods for testing
 * WOTC Increase Combat Intelligence for Everyone
 ### Observant users will notice many mods from CreativeXenos and MrShadow listed but not all. I will likely not test everything they have produced. However, I feel its a safe bet if the ones listed here work fine, then the rest will too. 
 
-### [LWOTC Testing Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=1928399590) - Deacon Ivory (12/30/2019)
+### LWOTC Testing and Suggested Mods - Deacon Ivory (12/30/2019)
+
+[Testing Collection on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1928399590) 
+
+[Suggested Mods for Beta 2.0 Collection on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1928380085)
+
+Current On Deck mods:
 
 * [WOTC] Automated Loadout Manager
 * [WOTC] Carry Unit Fix                                                                                       
