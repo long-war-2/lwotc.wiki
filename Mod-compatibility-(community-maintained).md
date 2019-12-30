@@ -13,6 +13,7 @@
 * Read each mod’s descriptions and comment section thoroughly, there are quite a few abandoned mods and it is worth a few minutes to avoid hours of frustration when you are twenty hours into your campaign and you get an unsolvable CTD.
 * War of the Chosen was released on August 29th, 2017 if a mod has not been updated since that date, and it is not specifically identified in the description or comments as “works with WotC” it is a safe bet that that mod will not be compatible.
 * Remember that even mods compatible with LWotC can, and do, conflict with each other. So don't assume that just because you are having issues with a mod that LWotC is to blame.
+* Check out the [Alternative Mod Launcher](https://www.reddit.com/r/xcom2mods/comments/7joq13/alternative_mod_launcher/) and stay updated by joining the [discord](https://discord.gg/tBcQ97j). It is a much better resource than the default launcher.
 
 ### Mods Required by LWotC: 
 **_Install these prior to starting your first campaign_**
