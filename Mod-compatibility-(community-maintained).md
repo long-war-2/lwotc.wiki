@@ -414,7 +414,7 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
 * XXL Tattoo War of the Chosen
 * Yet Another F1
 
-### Mods currently undergoing testing:
+### Mods currently undergoing testing (Note: Does anyone want to take ownership of this list and verify?):
 
 _(As of 2019/09/27)_
 
