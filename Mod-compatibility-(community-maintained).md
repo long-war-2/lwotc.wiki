@@ -146,7 +146,7 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
 
 ### LWotC Compatible Mods: 
 
-_Some testing running these mods with LWotC and someone is confident enough to claim that they are compatible. Nothing in modding can ever be 100% accurate for every circumstance and load order, but installing these mods is probably a safe bet._
+_If a mod is on this list someone has tested it with LWotC and is confident enough to claim that they are compatible. Nothing in modding can ever be 100% accurate for every circumstance and load order, but installing these mods is probably a safe bet if you bear in mind that LWotC is still in Beta._
 
 (updated 2019/12/30 - Deacon Ivory)
 
