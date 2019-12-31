@@ -74,7 +74,7 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
 
 **_Don't install these mods, either vanilla or WotC versions_:**
 
-*  [WOTC] Perfect Information
+* [WOTC] Perfect Information
 * 30 Ability Icons
 * Advanced Modular Weapons
 * Berserker Shaky Camera Fix
@@ -85,7 +85,6 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
 * Dragonpunk: Second Wave Plus
 * EU Aim Rolls
 * Explosions Destroy Corpses
-* Hero Class Rebalnce
 * Long War 2
 * Long War Alien Pack
 * Long War Hero Perk Pack
@@ -97,19 +96,11 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
 * LW Promotion Screen For Vanilla
 * LW2 Information Display
 * LW2: View Infiltrating Squad
-* Make Neutralize All Enemies Objective Optional
-* Mission Penalty Rebalance
-* New Promotion Screen by Default
-* Not Enough Skirmishing
 * Panic Mod
 * Permanent Dark Events
 * Realistic Panic Behavior
 * Reinforcement Missions
-* Reliable Smoke
-* Remove Rage Shaking Cam
 * Remove Unconsciousness Tests
-* Revival Protocol and Restoration Fix
-* Reward Decks Refresher
 * Show Defense in Armory
 * Show Infiltration percentage in Squad Select
 * Simple Red Fog
@@ -119,7 +110,6 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
 * SWR Hidden Potential 
 * SWR Not Created Equal
 * Tempest Combat
-* Templar Reflect on Parry
 * Working Scientists
 
 ### Mods that are mostly compatible but might require some ini edits, or patches to function properly. Or mods that work but have minor issues that would need to be fixed by the original mod author (or caretaker):
