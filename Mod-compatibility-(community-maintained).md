@@ -514,6 +514,6 @@ My recently installed and on deck (untested) mods:
 * WOTC New Heads Pack
 * WOTC Use My Class
 * [WotC] Better Grappling!
-
+* WotC: Show GTS Class Counts
 
 
