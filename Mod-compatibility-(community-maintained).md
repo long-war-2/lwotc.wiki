@@ -38,14 +38,6 @@ You can easily install these mods by subscribing to [this Steam Collection]( htt
 
 You can easily install these mods by subscribing to [this Steam Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=1878558598)
 
-### Extended Information! ###
-
-You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/filedetails/?id=1183444470) mod, but you will need to follow these steps to do so:
-
-* Edit the LWOTC] config file _XComPerfectInformation.ini_ and change the `ENABLE_PERFECT_INFORMATION` entry to `false`
-
-* Open the mod settings for Extended Information and *disable* anything related to Aim Assist
-
 ### Map Mod Compatibility:
 
 **_Under no circumstances use a map pack that requires Missing Packages Fix - Parcels and Maps Edition or Doctor Mandarb's Map Pack for the time being, they will cause you to generate a mission that will cause a hard crash in the game 100% of the time as long as you are trying to run the game with those map packs enabled._**
@@ -144,6 +136,7 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
  * Allies Unknown - As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably. _Note: This was the case in LW2 as well, it is unlikely to be corrected_
 * Shadow Ops LW2 Class Pack - Requires a patch provided by Favid which is located in the Shadowops Discord channel https://discord.gg/MtzptKH
 * Chimera Perk Pack and Classes - _"(May work if you actively splice CPP abilities and/or disable CPP Long War scripts)"_
+* Extended Information - Open the mod config menu settings for Extended Information and *disable* anything related to Aim Assist
 
 ### LWotC Compatible Mods: 
 
