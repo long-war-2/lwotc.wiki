@@ -105,8 +105,8 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
 
 ### Mods that are mostly compatible but might require some ini edits, or patches to function properly. Or mods that work but have minor issues that would need to be fixed by the original mod author (or caretaker):
 
- * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank. _Note: LW2 includes a similar functionality that conflicts with this mod. Open the Options > Abilities menu and check the "Use Base-Game Tactical Ability HUD" box, so that this mod's icons can work. Also note that this mod is often sited as the cause of the "Geoscape Lag" bug. So use at your own risk
-* [WOTC] Unlimited Ability Icons - Ditto. The same info and warnings apply to this mod as well. It might be usable but you need to text it with yoru load order
+ * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank. Note: LW2 includes a similar functionality that conflicts with this mod. Open the Options > Abilities menu and check the "Use Base-Game Tactical Ability HUD" box, so that this mod's icons can work. Also note that this mod is often sited as the cause of the "Geoscape Lag" bug. So use at your own risk
+* [WOTC] Unlimited Ability Icons - Ditto. The same info and warnings apply to this mod as well. It might be usable but you need to test it with your load order
  * Grimy's loot mod (WOTC) - item spawn rate not working as intended. Only will drop conventional-grade weapons by default right now. _Note: spawn rate can be adjusted in config file_
  * Quicker Start - Correctly skips Gatecrasher, but soldiers will not be awarded XP
  * Commander's Choice WOTC - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6. Otherwise this mod works as designed, it will also work if you add more classes.
