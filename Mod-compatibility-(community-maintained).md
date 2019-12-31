@@ -75,9 +75,6 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
 **_Don't install these mods, either vanilla or WotC versions_:**
 
 * [WOTC] Perfect Information
-* 30 Ability Icons
-* Advanced Modular Weapons
-* Berserker Shaky Camera Fix
 * Better Laboratory
 * BleedOutMod
 * CutContentAmmo
@@ -93,14 +90,8 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
 * Long War Perk Pack
 * Long War SMG Pack
 * Long War Toolbox
-* LW Promotion Screen For Vanilla
 * LW2 Information Display
 * LW2: View Infiltrating Squad
-* Panic Mod
-* Permanent Dark Events
-* Realistic Panic Behavior
-* Reinforcement Missions
-* Remove Unconsciousness Tests
 * Show Defense in Armory
 * Show Infiltration percentage in Squad Select
 * Simple Red Fog
@@ -114,10 +105,11 @@ _Map mods that don't require the MPF mod but haven't been fully tested._
 
 ### Mods that are mostly compatible but might require some ini edits, or patches to function properly. Or mods that work but have minor issues that would need to be fixed by the original mod author (or caretaker):
 
- * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank. _Note: LW2 includes a similar functionality that conflicts with this mod. It is usable and you may be able to do some tweaking to get them to play well together but YMMV._
+ * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank. _Note: LW2 includes a similar functionality that conflicts with this mod. Open the Options > Abilities menu and check the "Use Base-Game Tactical Ability HUD" box, so that this mod's icons can work. Also note that this mod is often sited as the cause of the "Geoscape Lag" bug. So use at your own risk
+* [WOTC] Unlimited Ability Icons - Ditto. The same info and warnings apply to this mod as well. It might be usable but you need to text it with yoru load order
  * Grimy's loot mod (WOTC) - item spawn rate not working as intended. Only will drop conventional-grade weapons by default right now. _Note: spawn rate can be adjusted in config file_
  * Quicker Start - Correctly skips Gatecrasher, but soldiers will not be awarded XP
- * Commander's Choice WOTC - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6
+ * Commander's Choice WOTC - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6. Otherwise this mod works as designed, it will also work if you add more classes.
  * Drone Reveal Animation - Activation effects remain suspended in the air after the drone goes through the animation
  * Don't unequip - It seems to work sometime, but soldiers still unequip in a few occasions.
  * [WotC] I am the commander here - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
@@ -521,5 +513,7 @@ My recently installed and on deck (untested) mods:
 * Rookie's Choice (WotC)
 * WOTC New Heads Pack
 * WOTC Use My Class
+* [WotC] Better Grappling!
+
 
 
