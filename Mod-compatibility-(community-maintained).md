@@ -255,7 +255,7 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * CoDG: The Ghosts' Balaclavas + Headgear
 * Commander's Choice [WOTC & Vanilla]
 * Cosmetic Katana Pack
-* Cost Based Ability Colors
+* Cost Based Ability Colors - Requires editing LWotC's XComLW_Overhaul.ini. Set USE_ACTION_ICON_COLORS=FALSE
 * Covert Action Missions
 * Custom Bandanas - Armour Colours/Pattern
 * Custom Face Paints
