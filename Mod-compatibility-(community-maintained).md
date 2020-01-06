@@ -47,9 +47,10 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 * Missing Packages Fix - Parcels and Maps Edition
 * Even More Maps! [WOTC]
 * MGee's WOTC Highways
+* Maps by Vozati [WotC Edition]
 
 **Compatible**
-* Maps by Vozati [WotC Edition]
+
 
 **Need Testing**
 
