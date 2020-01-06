@@ -94,10 +94,7 @@ For a full list of mods and information, we have a HUGE [[community-maintained l
 
 
 
- 5. You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/filedetails/?id=1183444470) mod, but you will need to follow these steps to do so:
-
-    * Edit the LWOTC] config file _XComPerfectInformation.ini_ and change the `ENABLE_PERFECT_INFORMATION` entry to `false`
-    * Open the mod settings for Extended Information and *disable* anything related to Aim Assist
+ 5. You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/filedetails/?id=1183444470) mod, but you will need to open the mod settings for Extended Information and *disable* anything related to Aim Assist.
 
 
 
