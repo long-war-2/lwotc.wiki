@@ -34,6 +34,11 @@ To get going with the mod, just follow the installation steps below. If you run 
 
  8. When starting a new campaign, be sure to select the Enable Chosen second wave option (available via the Advanced Options button) if you want to play with the Chosen enabled. When enabled, they won't appear in the game until you complete your first Network Tower mission (Liberation 4) successfully.
 
+ 9. If you get a "Enable Tutorial?" pop-up, click "Disable Tutorial". **Doing otherwise will enable the Tutorial, which will brick your campaign**.
+
+ 10. If you get a "Disable War of The Chosen Introduction?" pop-up then click "Disable Introduction" **Doing otherwise will enable Lost and Abandoned, which will brick your campaign**.
+
+
 **Note**
 
  1. Please do not with Iron Man enabled! LWOTC is still in development and needs reproducible examples to help fix bugs. Iron Man makes it much harder to get a save file that reproduces a specific problem (plus the developers have to play with Iron Man enabled too).
