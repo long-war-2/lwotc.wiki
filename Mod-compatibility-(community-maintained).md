@@ -101,7 +101,15 @@ _There has been no definitive answer as to whether these mods work 100% of the t
 * Tempest Combat
 * Working Scientists
 
-### Mods that are mostly compatible but might require some ini edits, or patches to function properly. Or mods that work but have minor issues that would need to be fixed by the original mod author (or caretaker):
+### Mods that are undergoing some testing and/or require some manual changes to work with LWotC
+
+_Stay updated on progress by checking the #modcompatibility and #lwotc-modding channels of the [LWotC Discord](https://discord.gg/7Q7YkB9)_
+
+_There are three types of mods listed below:_
+
+_1. Mods that are mostly compatible but might require some ini edits, or patches to function properly_
+_2. Mods that work but have minor issues that would need to be fixed by the original mod author (or caretaker) but are playable in their current state._
+_3. Mods that are not compatible yet or are actively being tested and tweaked by the community_
 
  * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank. Note: LW2 includes a similar functionality that conflicts with this mod. Open the Options > Abilities menu and check the "Use Base-Game Tactical Ability HUD" box, so that this mod's icons can work. Also note that this mod is often sited as the cause of the "Geoscape Lag" bug. So use at your own risk (Clibanarius edit: Changed XcomLW_Overhaul.ini's USE_ACTION_ICON_COLORS to FALSE and now black icons are gone and CBAC looks fine.)
 * [WOTC] Unlimited Ability Icons - Ditto. The same info and warnings apply to this mod as well. It might be usable but you need to test it with your load order
