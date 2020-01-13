@@ -106,7 +106,7 @@ _There has been no definitive answer as to whether these mods work 100% of the t
 * [WOTC] Unlimited Ability Icons - Ditto. The same info and warnings apply to this mod as well. It might be usable but you need to test it with your load order
  * Grimy's loot mod (WOTC) - item spawn rate not working as intended. Only will drop conventional-grade weapons by default right now. _Note: spawn rate can be adjusted in config file_
  * Quicker Start - Correctly skips Gatecrasher, but soldiers will not be awarded XP
- * Commander's Choice WOTC - Works, but the post-mission promotion buttons are not disabled for any soldiers past the first 6. Otherwise this mod works as designed, it will also work if you add more classes.
+ * Commander's Choice WOTC - Don't promote Rookies from the Mission screen, go to the armory instead.
  * Drone Reveal Animation - Activation effects remain suspended in the air after the drone goes through the animation
  * Don't unequip - It seems to work sometime, but soldiers still unequip in a few occasions.
  * [WotC] I am the commander here - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
@@ -116,6 +116,8 @@ _There has been no definitive answer as to whether these mods work 100% of the t
 * Shadow Ops LW2 Class Pack - Requires a patch provided by Favid which is located in the Shadowops Discord channel https://discord.gg/MtzptKH. Also: "The juggernaut class won't be able to use the gauntlet out of the box, so check XComClassData.ini in the lwotc_shadowopsperkpack and under the juggernaut class there's a note saying that "gauntlet" may become "gauntlet_lw" in a future version - that version appears to be now so just change "gauntlet" to "lw_gauntlet" (seems to be how its referred to in lwotc files anyway) and all should be good."_@Nayrz_
 * Chimera Perk Pack and Classes - _"(May work if you actively splice CPP abilities and/or disable CPP Long War scripts)"_ 
 * Extended Information - Open the mod config menu settings for Extended Information and *disable* anything related to Aim Assist
+* Musashi's RPG Overhaul - Undergoing testing, but it appears that you can make it compatible by removing the New Promotion Screen by Default (NPSBD) section of LWotC and so that RPGO can run. _A check for this may be included in a futur eupdate of LWotC which would eliminate the need to remove anything_.
+* There is considerable work being done to make Raider Factions work with LWotC, curently they wil lfunciton in your game but require some edits for full playability. See the [#lowtc-modding](https://discord.gg/M9bryfU) channel in the LWotC Discord.
 
 ### LWotC Compatible Mods: 
 
