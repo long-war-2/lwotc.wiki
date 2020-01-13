@@ -390,33 +390,31 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * XXL Tattoo Pack - War of the Chosen
 * XXL Tattoo War of the Chosen
 * Yet Another F1
+* More Cities WotC
+* WOTC Mechatronic Warfare: Spark Overhaul
+* [WOTC] Civilians Revamped
+* WotC Mod Everything Reloaded
+* Show More Buff Details
+* WotC: Show GTS Class Counts 
 
 ### Mods currently undergoing testing
 
-_Note: Does anyone want to take ownership of this list and verify?_
+_Note: Does anyone want to take ownership of this list and verify? I just moved the mods I've tested up to compatible DeaconIvory_
 
 _(As of 2019/09/27)_
 
  * More Resistance Ops
  * WOTC Electrical Damage Consistency
- * WOTC Mechatronic Warfare: Spark Overhaul
- * [WOTC] Civilians Revamped
  * Cross Weapon Training
  * [WOTC][WIP] Rocket Launchers by Iridar
  * [WOTC] Disposable Rocket Launchers
  * [WOTC] Soldier Development
  * Mod Achievement System
- * More Cities WotC
  * New Countries
- * WotC Mod Everything Reloaded
  * [WOTC] Spart's Standalone Multipurpose Combat Rifles_ - Note: visual changes only, damages are the same as default weapons of same type.
- * WotC: Show GTS Class Counts - Doesn't show up on GTS screen, however shows up on soldier list. 
  * No rank up throttling
-* Show More Buff Details
 * [WOTC] SPARK Repair Fix
 * [WotC] Strip Weapon Upgrades and Customization
-* ABA - a few people are testing DerBK's mods. They don't seem to immediately crash the game, but it very likely that modifications will need to be made to Spawn lists, etc..
-* Musashis RPG Overhaul - Will most likely need an update to work properly. But, there are people trying to figure it out
 
 ### Additional mods currently tested by p51douglas (Paradex on Discord):
 
