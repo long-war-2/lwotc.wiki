@@ -51,7 +51,7 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 * Missing Packages Fix - Parcels and Maps Edition
 * Even More Maps! [WOTC]
 * MGee's WOTC Highways
-* Maps by Vozati [WotC Edition]
+
 
 **Need Testing**
 
@@ -66,6 +66,7 @@ _There has been no definitive answer as to whether these mods work 100% of the t
 * Darker Night Sky Tweak
 * Even More PCPs!
 * Dragon's Wilderness PCPs
+* Maps by Vozati [WotC Edition]
 
 ### Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
 
