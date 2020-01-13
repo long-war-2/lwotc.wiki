@@ -401,16 +401,16 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 ### User Requests (a.k.a. Community Wish-list)
 _Mods that are commonly requested. Feel free to subscribe to them and test them out. Report back with your findings._
 
- * More Resistance Ops
- * WOTC Electrical Damage Consistency
- * Cross Weapon Training
- * [WOTC][WIP] Rocket Launchers by Iridar
- * [WOTC] Disposable Rocket Launchers
- * [WOTC] Soldier Development
- * Mod Achievement System
- * New Countries
- * [WOTC] Spart's Standalone Multipurpose Combat Rifles_ - Note: visual changes only, damages are the same as default weapons of same type.
- * No rank up throttling
+* More Resistance Ops
+* WOTC Electrical Damage Consistency
+* Cross Weapon Training
+* [WOTC][WIP] Rocket Launchers by Iridar
+* [WOTC] Disposable Rocket Launchers
+* [WOTC] Soldier Development
+* Mod Achievement System
+* New Countries
+* [WOTC] Spart's Standalone Multipurpose Combat Rifles_ - Note: visual changes only, damages are the same as default weapons of same type.
+* No rank up throttling
 * [WOTC] SPARK Repair Fix
 * [WotC] Strip Weapon Upgrades and Customization
 * A Better ADVENT: War of the Chosen
@@ -424,9 +424,7 @@ _Mods that are commonly requested. Feel free to subscribe to them and test them 
 * [WotC] Mission Overhaul: Core
 * [WotC] Mission Overhaul: Mercury
 * [WOTC] The Hive
-* [WotC] World War L
-
-* 
+* [WotC] World War L 
 
 ### Additional mods currently tested by p51douglas (Paradex on Discord):
 
