@@ -54,6 +54,7 @@ _There are currently no map mods that have been shown to be 100% compatible. If 
 * Maps by Vozati [WotC Edition]
 
 **Need Testing**
+
 _There has been no definitive answer as to whether these mods work 100% of the time. Since they don't appear to require the Missing Packages Fix - Parcels and Maps mod they are the most likely candidates for compatibility_
 
 * Eclipsezr Map Expansion
@@ -65,11 +66,6 @@ _There has been no definitive answer as to whether these mods work 100% of the t
 * Darker Night Sky Tweak
 * Even More PCPs!
 * Dragon's Wilderness PCPs
-
-
-
-
-
 
 ### Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
 
