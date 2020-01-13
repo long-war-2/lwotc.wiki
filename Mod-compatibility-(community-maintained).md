@@ -398,11 +398,8 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * Show More Buff Details
 * WotC: Show GTS Class Counts 
 
-### Mods currently undergoing testing
-
-_Note: Does anyone want to take ownership of this list and verify? I just moved the mods I've tested up to the compatible section Deacon Ivory (2020/01/13)_
-
-_(As of 2019/09/27)_
+### User Requests (a.k.a. Community Wish-list)
+_Mods that are commonly requested. Feel free to subscribe to them and test them out. Report back with your findings._
 
  * More Resistance Ops
  * WOTC Electrical Damage Consistency
@@ -416,6 +413,20 @@ _(As of 2019/09/27)_
  * No rank up throttling
 * [WOTC] SPARK Repair Fix
 * [WotC] Strip Weapon Upgrades and Customization
+* A Better ADVENT: War of the Chosen
+* A Better Chosen
+* A Better Militia
+* ABA: Better Missions PLUS
+* Facilities+
+* Metal Over Flesh: Redux
+* Primary Secondaries
+* [WOTC] Iridar's Akimbo Class
+* [WotC] Mission Overhaul: Core
+* [WotC] Mission Overhaul: Mercury
+* [WOTC] The Hive
+* [WotC] World War L
+
+* 
 
 ### Additional mods currently tested by p51douglas (Paradex on Discord):
 
