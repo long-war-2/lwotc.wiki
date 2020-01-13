@@ -399,7 +399,7 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 
 ### Mods currently undergoing testing
 
-_Note: Does anyone want to take ownership of this list and verify? I just moved the mods I've tested up to compatible DeaconIvory_
+_Note: Does anyone want to take ownership of this list and verify? I just moved the mods I've tested up to the compatible section Deacon Ivory (2020/01/13)_
 
 _(As of 2019/09/27)_
 
