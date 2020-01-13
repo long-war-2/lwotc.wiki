@@ -468,7 +468,7 @@ _(10/13/19)_ edit: added several mods for testing
 * Weapon Upgrades Expanded WOTC
 * WOTC Increase Combat Intelligence for Everyone
 
-### LWOTC Testing and Suggested Mods - Deacon Ivory (12/30/2019)
+### LWOTC Testing and Suggested Mods - Deacon Ivory (Update 01/13/2020)
 
 [Testing Collection on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1928399590) 
 
@@ -476,45 +476,7 @@ _(10/13/19)_ edit: added several mods for testing
 
 My current Master list as a [Google Sheet](https://docs.google.com/spreadsheets/d/10XPHN7VK3tuBEQeGH0N5zxolUr-q1sZEtqvNj0gQuzI/edit?usp=sharing). 
 
-_Definitely make a copy of this sheet to use for yourselves. I don't leave these up for very long because Google Drive is not particularly secure and I get tired of the hundreds of spam messages asking for permission to edit it. I am trying to migrate fully over to the Steam Collections and should be complete by the time LWotC hits the Steam Workshop._
+_Definitely make a copy of this Google Sheet to use for yourselves. I don't leave these up for very long because Google Drive is not particularly secure and I get tired of the hundreds of spam messages asking for permission to edit it. I've begun migrating fully over to my Steam Collections, so start there when you are looking for my current mod lists._
 
-My recently installed and on deck (untested) mods:
-
-* [WOTC] Automated Loadout Manager
-* [WOTC] Carry Unit Fix                                                                                       
-* [WOTC] Choose My Class
-* [WOTC] Mechatronic Warfare: Total SPARK Overhaul                                                 
-* [WOTC] Mercenary Plasma Hero Weapons
-* [WOTC] Mercenary Plasma Weapons
-* [WOTC] Rocket Launchers 2.0
-* [WOTC] Stabilize Me
-* [WOTC] The Hive
-* [WOTC] The Hive More
-* [WOTC] The MOCX Initiative
-* [WOTC] Unlimited Recruits
-* Avenger Defense Bondmates Fix
-* Chimera Classes
-* Chimera Perk Pack
-* Extended Hacking Effects WOTC
-* Facilities+
-* Get Back to Work
-* Improved Smoke Defense WOTC
-* Landed UFOs on Day 1
-* Primary Secondaries
-* Raider Faction Bases
-* Raider Faction: Bandits
-* Raider Faction: Chaos Insurgancy
-* Raider Faction: Cult of Jariah
-* Raider Faction: Global Occult Coalition
-* Raider Faction: Marauders
-* Raider Faction: Phantoms
-* Raider Faction: Rogue XCOM Operatives
-* Raider Faction: SCP Foundation Operatives (Amost) Standalone
-* Remove Weapon Upgrades
-* Rookie's Choice (WotC)
-* WOTC New Heads Pack
-* WOTC Use My Class
-* [WotC] Better Grappling!
-* WotC: Show GTS Class Counts
 
 
