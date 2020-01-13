@@ -291,7 +291,6 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * Long War Voices
 * LOS Preview Ability
 * Make Heals Persist
-* Maps by Vozati
 * Missing FX Packages Fix + Resource
 * Moddable DLC Weapons
 * More Breakthroughs
@@ -336,9 +335,8 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * Still Stop Wasting My Time
 * Stop Wasting My Time - WotC
 * Stronger Templar Parry
-* Stronger Templar Parry
 * SWR Full Crew Avenger WotC
-* TacticalUI KillCounter
+* [WOTC+Classic] TacticalUI KillCounter
 * TITANFALL 2: Blisk's Gear [WOTC]                                                                 
 * TITANFALL 2: BT-7274/Monarch Gear [WOTC]                                                         
 * TITANFALL 2: Cooper/Lastimosa Gear [WOTC]                                                        
