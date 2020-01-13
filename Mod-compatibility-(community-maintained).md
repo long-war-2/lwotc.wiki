@@ -42,6 +42,9 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 
 **_Under no circumstances use a map pack that requires Missing Packages Fix - Parcels and Maps Edition or Doctor Mandarb's Map Pack for the time being, they will cause you to generate a mission that will cause a hard crash in the game 100% of the time as long as you are trying to run the game with those map packs enabled._**
 
+**Compatible**
+_There are currently no map mods that have been shown to be 100% compatible. If you are running some please not that here_
+
 **Not Compatible**
 * Doctor Mandarbs Map-Pack (WotC)
 * Missing Packages Fix - Parcels and Maps Edition
@@ -49,12 +52,8 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 * MGee's WOTC Highways
 * Maps by Vozati [WotC Edition]
 
-**Compatible**
-
-
 **Need Testing**
-
-_Map mods that don't require the MPF mod but haven't been fully tested._
+_There has been no definitive answer as to whether these mods work 100% of the time. Since they don't appear to require the Missing Packages Fix - Parcels and Maps mod they are the most likely candidates for compatibility_
 
 * Eclipsezr Map Expansion
 * Doctor Mandarbs Map-Pack (TLE)
