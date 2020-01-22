@@ -486,7 +486,7 @@ _(10/13/19)_ edit: added several mods for testing
 
 Mods that I'm currently running in a test campaign are located here: [Testing Collection on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1928399590).  
 
-Mods that I'm comfortable running and haven't noticed anything gamebreaking (yet):[Suggested Mods for Beta 2.0 Collection on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1928380085). Bear in mind that I don't do balance testing only functionality testing. If it works consistantly then I'll include it.
+Mods that I'm comfortable running and haven't noticed anything game-breaking (yet): [Suggested Mods for Beta 2.0 Collection on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1928380085). Bear in mind that I don't do balance testing only functionality testing. If it works consistently then I'll include it.
 
 My current LWOTC Master list as a [Google Sheet](https://docs.google.com/spreadsheets/d/10XPHN7VK3tuBEQeGH0N5zxolUr-q1sZEtqvNj0gQuzI/edit?usp=sharing). 
 
