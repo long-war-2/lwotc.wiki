@@ -1,8 +1,8 @@
 _I'll be filling this out with useful links and documents eventually but for now here are some quick links to get you started_
 
-### LW2 Resources
+### Long War 2 Resources
 
-_Still mostly correct, although as the mod progresses many things will likely be rebalanced/changed. It is still the best place to start_
+_Still mostly applicable, although as the mod progresses many things will likely be re-balanced/changed. It is still the best place to start_
 
 * [Pavonis Long War 201 Forum](http://www.pavonisinteractive.com/phpBB3/viewforum.php?f=20)
 
@@ -10,13 +10,17 @@ _Still mostly correct, although as the mod progresses many things will likely be
 
 * [How to Detect Missions](https://www.youtube.com/watch?v=l7QeArG2xXI&list=PLesIE_v8rF22m9iNgvHVFCOQh3oHLZJ67)
 
-* [Long War of the Chosen 101](https://www.reddit.com/r/LongWar101/comments/e6k8bw/long_war_of_the_chosen_101/)
-
 * [UFOpaedia - Long War 2 ](https://www.ufopaedia.org/index.php/Long_War_2)
 
 * [Introduction to Long War 2 - Infiltration Guide, Gameplay Tips, Legend Let's Play for the XCOM 2 Mod](https://www.youtube.com/watch?v=Mn78E_7ZJes&feature=youtu.be)
 
 * [LW2 Haven Managment](https://www.youtube.com/watch?v=4XSLjOd6WIs)
+
+### Long War of the Chosen Resources
+
+_The early stages of documentation specific to LWotC_
+
+* [Long War of the Chosen 101](https://www.reddit.com/r/LongWar101/comments/e6k8bw/long_war_of_the_chosen_101/) 
 
 ### Discord
 
