@@ -26,6 +26,6 @@ _The early stages of documentation specific to LWotC_
 
 * [LWOTC Discord](https://discord.gg/Rj5SJtx)
 
-* [XCOM Discord](https://discord.gg/DZ6Wbx6)
+* [XCOM Discord - #longwar2-and-lwotc](https://discord.gg/DZ6Wbx6)
 
 * [XCOM 2 Modding - #lwotc](https://discord.gg/amKVKsM)
