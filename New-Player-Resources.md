@@ -10,11 +10,19 @@ _Still mostly applicable, although as the mod progresses many things will likely
 
 * [How to Detect Missions](https://www.youtube.com/watch?v=l7QeArG2xXI&list=PLesIE_v8rF22m9iNgvHVFCOQh3oHLZJ67)
 
-* [UFOpaedia - Long War 2 ](https://www.ufopaedia.org/index.php/Long_War_2)
+
 
 * [Introduction to Long War 2 - Infiltration Guide, Gameplay Tips, Legend Let's Play for the XCOM 2 Mod](https://www.youtube.com/watch?v=Mn78E_7ZJes&feature=youtu.be)
 
 * [LW2 Haven Managment](https://www.youtube.com/watch?v=4XSLjOd6WIs)
+
+### [UFOpaedia - Long War 2 ](https://www.ufopaedia.org/index.php/Long_War_2)
+
+* [Haven Management](https://www.ufopaedia.org/index.php/Haven_Management_(LW2))
+
+* [Missions](https://www.ufopaedia.org/index.php/Missions_(LW2))
+
+
 
 ### Long War of the Chosen Resources
 
