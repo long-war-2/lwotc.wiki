@@ -10,8 +10,6 @@ _Still mostly applicable, although as the mod progresses many things will likely
 
 * [How to Detect Missions](https://www.youtube.com/watch?v=l7QeArG2xXI&list=PLesIE_v8rF22m9iNgvHVFCOQh3oHLZJ67)
 
-
-
 * [Introduction to Long War 2 - Infiltration Guide, Gameplay Tips, Legend Let's Play for the XCOM 2 Mod](https://www.youtube.com/watch?v=Mn78E_7ZJes&feature=youtu.be)
 
 * [LW2 Haven Managment](https://www.youtube.com/watch?v=4XSLjOd6WIs)
@@ -21,6 +19,14 @@ _Still mostly applicable, although as the mod progresses many things will likely
 * [Haven Management](https://www.ufopaedia.org/index.php/Haven_Management_(LW2))
 
 * [Missions](https://www.ufopaedia.org/index.php/Missions_(LW2))
+
+* [Infiltration](https://www.ufopaedia.org/index.php/Infiltration_(LW2))
+
+* [Dark Events](https://www.ufopaedia.org/index.php/Dark_Events_(LW2))
+
+* [Advent's Agenda](https://www.ufopaedia.org/index.php/ADVENT%27s_Agenda_(LW2))
+
+* [Reinforcements](https://www.ufopaedia.org/index.php/Reinforcements_(LW2))
 
 
 
