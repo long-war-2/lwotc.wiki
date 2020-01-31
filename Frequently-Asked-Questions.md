@@ -28,6 +28,17 @@ Long War of the Chosen depends on a modified version of the Community Highlander
 
 As soon as a LWOTC-compatible version of the Community Highlander is available on the Steam Workshop, we will publish LWOTC. We don’t yet have a time frame for when that will happen, but we will work to get it done as soon as we can.
 
+## What WOTC features are in/not in LWOTC?
+
+Most of the new WOTC features, like covert actions and the Chosen themselves, are in Long War of the Chosen too. Some are better integrated than others.
+
+The main features that are missing are:
+
+* Research breakthroughs
+* Sit reps
+* Many of the resistance orders (although the mechanic itself is in the game)
+
+Note that missing features _will_ be added if we can find ways to make them interesting and work well within the Long War system.
 
 ## Is Long War of the Chosen balanced and as challenging as the original Long War 2?
 
