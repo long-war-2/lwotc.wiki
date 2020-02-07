@@ -8,6 +8,8 @@ _I'll be filling this out with useful links and documents eventually but for now
 
 * [XCOM 2: War of the Chosen – All New Mission Types Explained](https://gameranx.com/features/id/118053/article/xcom-2-war-of-the-chosen-all-new-mission-types-explained/)
 
+* [Meet The Chosen](https://xcom.fandom.com/wiki/The_Chosen)
+
 ### Long War 2 Resources
 
 _Still mostly applicable, although as the mod progresses many things will likely be re-balanced/changed. It is still the best place to start_
