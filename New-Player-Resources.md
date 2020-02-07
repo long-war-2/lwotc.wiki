@@ -6,10 +6,6 @@ _I'll be filling this out with useful links and documents eventually but for now
 
 * [Storyline Missions (XCOM2)](https://www.ufopaedia.org/index.php/Storyline_Missions_(XCOM2))
 
-* 
-
-
-
 ### Long War 2 Resources
 
 _Still mostly applicable, although as the mod progresses many things will likely be re-balanced/changed. It is still the best place to start_
