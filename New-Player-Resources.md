@@ -22,7 +22,7 @@ _Still mostly applicable, although as the mod progresses many things will likely
 
 * [The Graze Band Explained](http://www.pavonisinteractive.com/phpBB3/viewtopic.php?f=20&t=23695)
 
-### [UFOpaedia - Long War 2 ](https://www.ufopaedia.org/index.php/Long_War_2)
+### Long War 2 UFOpaedia
 
 * [Console Commands](https://www.ufopaedia.org/index.php/Console_Commands_(LW2))
 
