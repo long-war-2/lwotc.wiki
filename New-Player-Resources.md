@@ -1,5 +1,15 @@
 _I'll be filling this out with useful links and documents eventually but for now here are some quick links to get you started_
 
+### General XCOM Resources
+
+* [Murphy's Laws (X-COM)](https://www.ufopaedia.org/index.php/Murphy's_Laws_(X-COM))
+
+* [Storyline Missions (XCOM2)](https://www.ufopaedia.org/index.php/Storyline_Missions_(XCOM2))
+
+* 
+
+
+
 ### Long War 2 Resources
 
 _Still mostly applicable, although as the mod progresses many things will likely be re-balanced/changed. It is still the best place to start_
@@ -18,6 +28,8 @@ _Still mostly applicable, although as the mod progresses many things will likely
 
 ### [UFOpaedia - Long War 2 ](https://www.ufopaedia.org/index.php/Long_War_2)
 
+* [Console Commands](https://www.ufopaedia.org/index.php/Console_Commands_(LW2))
+
 * [Haven Management](https://www.ufopaedia.org/index.php/Haven_Management_(LW2))
 
 * [Missions](https://www.ufopaedia.org/index.php/Missions_(LW2))
@@ -35,6 +47,8 @@ _Still mostly applicable, although as the mod progresses many things will likely
 * [Beginners guide to modding LW2 ini files](https://www.ufopaedia.org/index.php/Customizing_LW2)
 
 * [Storyline Missions (LW2)](https://www.ufopaedia.org/index.php/Storyline_Missions_(LW2))
+
+* [LW2 Troubleshooting](https://www.ufopaedia.org/index.php/Troubleshooting)
 
 
 
