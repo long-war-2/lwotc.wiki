@@ -65,3 +65,11 @@ _The early stages of documentation specific to LWotC_
 * [XCOM Discord - #longwar2-and-lwotc](https://discord.gg/DZ6Wbx6)
 
 * [XCOM 2 Modding - #lwotc](https://discord.gg/amKVKsM)
+
+### Reddit
+
+* [/r/LWotC](https://www.reddit.com/r/LWotC/)
+
+* [/r/xcom](https://www.reddit.com/r/Xcom/)
+
+* [/r/xcom2mods](https://www.reddit.com/r/xcom2mods/)
