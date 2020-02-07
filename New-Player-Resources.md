@@ -60,7 +60,7 @@ _The early stages of documentation specific to LWotC_
 
 ### Applications
  
-* [Winmerge](https://winmerge.org/) _Use this to compare two INI files. So save your edits to an INI and then when you update just open the new IN I file and your old file to compare the changes. This is also great to see what changed after an LWotC update._
+* [Winmerge](https://winmerge.org/) _PROTIP: Use this to compare two INI files. So you can save your edits to an existing INI file and when you update just open the new IN I file and your old file to compare the changes. This is also great to see what changed after an LWotC update._
 
 * [Notepad++](https://notepad-plus-plus.org/) _the de facto leader in text editors for non-programmers.
 
