@@ -6,6 +6,8 @@ _I'll be filling this out with useful links and documents eventually but for now
 
 * [Storyline Missions (XCOM2)](https://www.ufopaedia.org/index.php/Storyline_Missions_(XCOM2))
 
+* [XCOM2 Vanilla Missions](https://xcom.fandom.com/wiki/Missions_(XCOM_2))
+
 * [XCOM 2: War of the Chosen – All New Mission Types Explained](https://gameranx.com/features/id/118053/article/xcom-2-war-of-the-chosen-all-new-mission-types-explained/)
 
 * [Meet The Chosen](https://xcom.fandom.com/wiki/The_Chosen)
