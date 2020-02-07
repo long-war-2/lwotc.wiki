@@ -1,5 +1,3 @@
-_I'll be filling this out with useful links and documents eventually but for now here are some quick links to get you started_
-
 ### General XCOM Resources
 
 * [Murphy's Laws (X-COM)](https://www.ufopaedia.org/index.php/Murphy's_Laws_(X-COM))
