@@ -30,6 +30,12 @@ _Still mostly applicable, although as the mod progresses many things will likely
 
 * [Reinforcements](https://www.ufopaedia.org/index.php/Reinforcements_(LW2))
 
+* [LW2 Mechanics](https://www.ufopaedia.org/index.php/Mechanics_(LW2))
+
+* [Beginners guide to modding LW2 ini files](https://www.ufopaedia.org/index.php/Customizing_LW2)
+
+* [Storyline Missions (LW2)](https://www.ufopaedia.org/index.php/Storyline_Missions_(LW2))
+
 
 
 ### Long War of the Chosen Resources
