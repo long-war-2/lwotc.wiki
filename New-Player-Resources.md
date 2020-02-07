@@ -14,6 +14,8 @@ _Still mostly applicable, although as the mod progresses many things will likely
 
 * [LW2 Haven Managment](https://www.youtube.com/watch?v=4XSLjOd6WIs)
 
+* [The Graze Band Explained](http://www.pavonisinteractive.com/phpBB3/viewtopic.php?f=20&t=23695)
+
 ### [UFOpaedia - Long War 2 ](https://www.ufopaedia.org/index.php/Long_War_2)
 
 * [Haven Management](https://www.ufopaedia.org/index.php/Haven_Management_(LW2))
