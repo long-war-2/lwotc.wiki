@@ -6,7 +6,7 @@ _The information below is based on vanilla XCOM2 WotC and Long War 2. It is stil
 
 * [Storyline Missions (XCOM2)](https://www.ufopaedia.org/index.php/Storyline_Missions_(XCOM2))
 
-* [XCOM2 Vanilla Missions](https://xcom.fandom.com/wiki/Missions_(XCOM_2))
+* [XCOM 2 Vanilla Missions](https://xcom.fandom.com/wiki/Missions_(XCOM_2))
 
 * [XCOM 2: War of the Chosen – All New Mission Types Explained](https://gameranx.com/features/id/118053/article/xcom-2-war-of-the-chosen-all-new-mission-types-explained/)
 
