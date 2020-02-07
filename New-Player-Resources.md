@@ -2,7 +2,7 @@ _The information below is based on vanilla XCOM2 WotC and Long War 2. It is stil
 
 ### General XCOM Resources
 
-* [Murphy's Laws (X-COM)](https://www.ufopaedia.org/index.php/Murphy's_Laws_(X-COM))
+* [Murphy's Laws (X-COM)](https://www.ufopaedia.org/index.php/Murphy's_Laws_(X-COM)) (_This is a running joke and is not not meant to be serious_)
 
 * [Storyline Missions (XCOM2)](https://www.ufopaedia.org/index.php/Storyline_Missions_(XCOM2))
 
