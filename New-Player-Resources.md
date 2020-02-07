@@ -1,3 +1,5 @@
+_The information below is based on vanilla XCOM2 WotC and Long War 2. It is still mostly applicable, although as the mod progresses many things will likely be re-balanced/changed. Clearly there will be some info that is not applicable but it should still a good place to start._
+
 ### General XCOM Resources
 
 * [Murphy's Laws (X-COM)](https://www.ufopaedia.org/index.php/Murphy's_Laws_(X-COM))
@@ -11,8 +13,6 @@
 * [Meet The Chosen](https://xcom.fandom.com/wiki/The_Chosen)
 
 ### Long War 2 Resources
-
-_Still mostly applicable, although as the mod progresses many things will likely be re-balanced/changed. It is still the best place to start_
 
 * [Pavonis Long War 201 Forum](http://www.pavonisinteractive.com/phpBB3/viewforum.php?f=20)
 
