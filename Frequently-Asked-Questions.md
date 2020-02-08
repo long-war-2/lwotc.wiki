@@ -86,11 +86,6 @@ We are still working on our own wiki. In the meantime, you can get more informat
 
 Except maybe [Kaen](https://www.youtube.com/c/Kaen_SG), who gets paid in Likes. And for the 7 “Likes” he got from the 1000+ hours spent working on the project, he is now sailing around the Mediterranean on his $150M Luxury Yacht streaming LWOTC from his private satellite. Thanks guys! 
 
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/Copy-of0.jpg). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/Copy-of0.jpg "image_tooltip")
-
 ## How can I contribute to the Project?
 
 The project needs work in multiple areas and would benefit from others:
@@ -112,8 +107,6 @@ If you would like to do some serious testing, then get in touch on Discord. Othe
 Lastly, documentation can be contributed via the GitHub wiki. But you are also more than welcome and encourage to use your own channels for your own content, be that YouTube videos, blog posts, or whatever.
 
 
-
-
 ## How do I report bugs to the developers?
 
 You can [submit bugs](https://github.com/long-war-2/lwotc/issues) (create a new issue) on [Github](https://github.com/long-war-2/lwotc). **Please** first <span style="text-decoration:underline;">search existing issues</span> to ensure that it is something no one else has already reported. If the problem/bug has already been reported, please add your own experiences to the existing issue thread.
@@ -127,42 +120,15 @@ Screenshots, console logs, video clips are** **also helpful for confirming that 
 
 On a standard Windows 10 Machine, you can find them in your My Games directory here:
 
-
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/Copy-of1.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/Copy-of1.png "image_tooltip")
-
+_~\My Documents\My Games\XCOM2 War of the Chosen\XComGame\SaveData_
 
 Linux saves are stored in ~/.local/share/feral-interactive/xcom2/vfs/local/my games/xcom2/xcomgame/savedata
-
-
-## Where can I find my screenshots?
-
-If you took a screenshot while in-game using F12 on a Windows 10 Machine, you can find them in the Steam directory here: 
-
-
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/Copy-of2.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/Copy-of2.png "image_tooltip")
-
-
-Alternatively, use the Prt Scr button on your keyboard, which will put the screenshot on the clipboard from where you can paste it anywhere.
-
 
 ## Where can I find my console log files?
 
 The log files for LWOTC are in a directory alongside your save directory. On a Standard Window 10 machine, that’s here:
 
-
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/Copy-of3.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/Copy-of3.png "image_tooltip")
+_~\My Documents\My Games\XCOM2 War of the Chosen\XComGame\Logs_
 
 ## Acknowledgements
 
