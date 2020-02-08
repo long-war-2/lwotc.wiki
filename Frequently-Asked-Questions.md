@@ -113,7 +113,7 @@ You can [submit bugs](https://github.com/long-war-2/lwotc/issues) (create a new 
 
 If you have a save file that makes it easy for us to reproduce the problem, please zip it up and attach it to the issue. They make it so much easier to diagnose and fix issues. Alternatively, detailing the steps needed to reproduce the issue can help if you don’t have a save. However, don’t assume that it’s easy or quick to reproduce issues this way. Remember, there may be a lot of issues that the developers need to get through, so even things that take “just” five minutes to set up will be time consuming.
 
-Screenshots, console logs, video clips are** **also helpful for confirming that there actually is an issue and where it might lie in the mod. A picture is worth a thousand words and all that.
+Screenshots, console logs, video clips are also helpful for confirming that there actually is an issue and where it might lie in the mod. A picture is worth a thousand words and all that.
 
 
 ## Where do I find my save files?
@@ -122,7 +122,9 @@ On a standard Windows 10 Machine, you can find them in your My Games directory h
 
 _~\My Documents\My Games\XCOM2 War of the Chosen\XComGame\SaveData_
 
-Linux saves are stored in ~/.local/share/feral-interactive/xcom2/vfs/local/my games/xcom2/xcomgame/savedata
+Linux saves are stored here:
+
+_~/.local/share/feral-interactive/xcom2/vfs/local/my games/xcom2/xcomgame/savedata_
 
 ## Where can I find my console log files?
 
