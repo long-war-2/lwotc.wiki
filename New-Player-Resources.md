@@ -26,6 +26,9 @@ _The information below is based on vanilla XCOM2 WotC and Long War 2. It is stil
 
 * [The Graze Band Explained](http://www.pavonisinteractive.com/phpBB3/viewtopic.php?f=20&t=23695)
 
+* [LW2 Tech Tree - Detailed (Download)](https://www.dropbox.com/s/bbgyx7907vsd5x8/XCOM%202%20Long%20War%20Tech%20Tree.png?dl=0)
+
+* [LW2 Tech Tree - Simplified (Download)](https://www.dropbox.com/s/7lvi5ewn9m3wabm/XCOM%202%20Long%20War%20Tech%20Tree%20no%20stats.png?dl=0)
 ### Long War 2 UFOpaedia
 
 * [Console Commands](https://www.ufopaedia.org/index.php/Console_Commands_(LW2))
