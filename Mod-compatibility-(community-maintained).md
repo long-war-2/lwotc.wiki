@@ -93,13 +93,20 @@ _There has been no definitive answer as to whether these mods work 100% of the t
 * Show Defense in Armory
 * Show Infiltration percentage in Squad Select
 * Simple Red Fog
-* Skillful Skirmishing
 * Skulljack Feedback Fix
 * Supreme Focus
 * SWR Hidden Potential 
 * SWR Not Created Equal
 * Tempest Combat
 * Working Scientists
+* [WOTC] New Promotion Screen By Default
+* [WOTC] Tempest Combat by Udaya
+* [WOTC] Supreme Focus by Udaya
+* [WOTC] Skillful Skirmishing by Udaya
+* [WOTC] Not Enough Skirmishing by NotSoLoneWolf
+* Templar Reflect on Parry by AngelRane
+* [WOTC] Hero Classes Rebalance by Grobobobo
+* [WoTC]Long war Hero Perk pack by Alterd-Rushnano
 
 ### Mods that are undergoing some testing and/or require some manual changes to work with LWotC
 
