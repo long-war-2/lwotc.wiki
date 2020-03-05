@@ -75,7 +75,6 @@ _There has been no definitive answer as to whether these mods work 100% of the t
 * [WOTC] Perfect Information
 * Better Laboratory
 * BleedOutMod
-* CutContentAmmo
 * Detailed Soldier Lists
 * Dragonpunk: Second Wave Plus
 * EU Aim Rolls
@@ -94,10 +93,8 @@ _There has been no definitive answer as to whether these mods work 100% of the t
 * Show Infiltration percentage in Squad Select
 * Simple Red Fog
 * Skulljack Feedback Fix
-* Supreme Focus
 * SWR Hidden Potential 
 * SWR Not Created Equal
-* Tempest Combat
 * Working Scientists
 * [WOTC] New Promotion Screen By Default
 * [WOTC] Tempest Combat
@@ -106,7 +103,7 @@ _There has been no definitive answer as to whether these mods work 100% of the t
 * [WOTC] Not Enough Skirmishing 
 * Templar Reflect on Parry 
 * [WOTC] Hero Classes Rebalance 
-* [WoTC]Long war Hero Perk pack 
+* [WoTC] Long war Hero Perk pack 
 
 ### Mods that are undergoing some testing and/or require some manual changes to work with LWotC
 
