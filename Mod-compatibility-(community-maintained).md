@@ -100,13 +100,13 @@ _There has been no definitive answer as to whether these mods work 100% of the t
 * Tempest Combat
 * Working Scientists
 * [WOTC] New Promotion Screen By Default
-* [WOTC] Tempest Combat by Udaya
-* [WOTC] Supreme Focus by Udaya
-* [WOTC] Skillful Skirmishing by Udaya
-* [WOTC] Not Enough Skirmishing by NotSoLoneWolf
-* Templar Reflect on Parry by AngelRane
-* [WOTC] Hero Classes Rebalance by Grobobobo
-* [WoTC]Long war Hero Perk pack by Alterd-Rushnano
+* [WOTC] Tempest Combat
+* [WOTC] Supreme Focus 
+* [WOTC] Skillful Skirmishing 
+* [WOTC] Not Enough Skirmishing 
+* Templar Reflect on Parry 
+* [WOTC] Hero Classes Rebalance 
+* [WoTC]Long war Hero Perk pack 
 
 ### Mods that are undergoing some testing and/or require some manual changes to work with LWotC
 
