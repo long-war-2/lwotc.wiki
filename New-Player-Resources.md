@@ -6,7 +6,7 @@ _The information below is based on vanilla XCOM2 WotC and Long War 2. It is stil
 
 * **\My Documents\My Games\XCOM2 War of the Chosen\XComGame** - this is the folder where XCOM 2 pulls all of its configuration to run the game, it also saves your configuration profile, savegame data, photobooth, and character pools
 
-* **\Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods\LongWarOfTheChosen\Config\** - this is the folder for LWoTC.
+* **\Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods\LongWarOfTheChosen\Config\ ** - this is the folder for LWoTC.
 
 * **SteamApps\workshop\content\268500\xxxxxxx** - Mods that you subscribe to on Steam are located here. The mod's folder is the last number in the Steam link to the mod, for example: https://steamcommunity.com/sharedfiles/filedetails/?id=**1293725945**
 
