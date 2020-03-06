@@ -47,6 +47,14 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 
 * **Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods**
 
+**Some AML Tips**
+
+* Check the "unhide mods" option if you are missing mods from your list
+
+* You can create separate AML profiles based on how/what you are playing, i.e. a basic LWotC profile, a heavily modded LWotC profile, a vanilla XCOM WotC profile, etc..
+
+* Create a profile with just LWotC and the required mods, then load it whenever the mod is updated and you need to restart.
+
 
 ### Long War 2 Resources
 
