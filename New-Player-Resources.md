@@ -1,3 +1,5 @@
+
+***
 _The information below is based on vanilla XCOM2 WotC and Long War 2. It is still mostly applicable, although as the mod progresses many things will likely be re-balanced/changed. Clearly there will be some info that is not applicable but it should still a good place to start._
 
 ### XCOM 2 Folder Paths
@@ -96,3 +98,4 @@ _The early stages of documentation specific to LWotC_
 * [/r/xcom](https://www.reddit.com/r/Xcom/)
 
 * [/r/xcom2mods](https://www.reddit.com/r/xcom2mods/)
+***
