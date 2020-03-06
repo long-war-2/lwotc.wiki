@@ -8,6 +8,8 @@ _The information below is based on vanilla XCOM2 WotC and Long War 2. It is stil
 
 * **SteamApps\workshop\content\268500\xxxxxxx** - Mods that you subscribe to on Steam are located here. The mod's folder is the last number in the Steam link to the mod, for example: https://steamcommunity.com/sharedfiles/filedetails/?id=1293725945
 
+* **\Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods\LongWarOfTheChosen\Config\**
+
 ### General XCOM Resources
 
 * [Murphy's Laws (X-COM)](https://www.ufopaedia.org/index.php/Murphy's_Laws_(X-COM)) (_This is a running joke and is not not meant to be serious_)
