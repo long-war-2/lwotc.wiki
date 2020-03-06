@@ -12,6 +12,20 @@ _The information below is based on vanilla XCOM2 WotC and Long War 2. It is stil
 
 * **Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods\LongWarOfTheChosen\Config** - is the location for LWotC files. Some other mods may asked to be installed here. Make sure that you add this path to the AML (See Below)
 
+### Launch Arguments
+
+These are some useful modifications to the launch parameters of XCOM2:
+
+* -allowconsole - allows the use of console commands
+* -log - generates a log
+* -autodebug - seems to help reduce crashes in some cases, not 100% what it actually does in this instance 
+* -nostartupmovies - no start up movies
+* -noRedScreens - stops the game from throwing Red Screen errors (these are errors that do not necessarily break the game, and can mostly be ignored by the player. They are really for mod authors and testers.
+* -review - allows you to run the game log in a separate monitor screen while the game is running. It can help with troubleshooting
+* -Regenrateinis - This is meant to refresh your config folder when you launch the game, but I'm not 100% sure that it doesn't also mess up your modded ini files. use at your own risk.
+
+
+
 ### General XCOM Resources
 
 * [Murphy's Laws (X-COM)](https://www.ufopaedia.org/index.php/Murphy's_Laws_(X-COM)) (_This is a running joke and is not not meant to be serious_)
