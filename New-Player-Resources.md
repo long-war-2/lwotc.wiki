@@ -70,7 +70,7 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 
 * [Introduction to Long War 2 - Infiltration Guide, Gameplay Tips, Legend Let's Play for the XCOM 2 Mod](https://www.youtube.com/watch?v=Mn78E_7ZJes&feature=youtu.be)
 
-* [LW2 Haven Managment](https://www.youtube.com/watch?v=4XSLjOd6WIs)
+* [Haven Management Tutorial for LW2 / Long War of the Chosen](https://www.youtube.com/watch?v=4XSLjOd6WIs)
 
 * [The Graze Band Explained](http://www.pavonisinteractive.com/phpBB3/viewtopic.php?f=20&t=23695)
 
