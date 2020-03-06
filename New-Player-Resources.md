@@ -53,14 +53,16 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 
 * You can create separate AML profiles based on how/what you are playing, i.e. a basic LWotC profile, a heavily modded LWotC profile, a vanilla XCOM WotC profile, etc..
 
-* Create a profile with just LWotC and the required mods, then load it whenever the mod is updated and you need to restart.
+* Create a profile with just LWotC, the included Beta Highlander, and the required mods, then load it whenever you are instructed to launch the mod with only required mods installed.
+
+* Verfiy that you only ever have one Community Highlander activated. There are several versions and you only want to use the one that comes with LWotC (at least until the HL on the Steam Workshop is updated).
 
 
 ### Long War 2 Resources
 
 * [Pavonis Long War 201 Forum](http://www.pavonisinteractive.com/phpBB3/viewforum.php?f=20)
 
-* [Long War 2 Unoffical Compendium of Tips and Observations](https://drive.google.com/file/d/1P2hFqVSEZ1VrUgTytFoBWr_jhtXkQt8v/view)
+* [Long War 2 Unofficial Compendium of Tips and Observations](https://drive.google.com/file/d/1P2hFqVSEZ1VrUgTytFoBWr_jhtXkQt8v/view)
 
 * [How to Detect Missions](https://www.youtube.com/watch?v=l7QeArG2xXI&list=PLesIE_v8rF22m9iNgvHVFCOQh3oHLZJ67)
 
