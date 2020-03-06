@@ -1,5 +1,15 @@
 _The information below is based on vanilla XCOM2 WotC and Long War 2. It is still mostly applicable, although as the mod progresses many things will likely be re-balanced/changed. Clearly there will be some info that is not applicable but it should still a good place to start._
 
+### XCOM 2 Folder Paths
+
+* **\Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame** - this is the Default game folder, unless you know what you are doing don't touch this.
+
+* **\My Documents\My Games\XCOM2 War of the Chosen\XComGame** - this is the folder where XCOM 2 pulls all of its configuration to run the game, it also saves your configuration profile, savegame data, photobooth, and character pools
+
+* **\Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods\LongWarOfTheChosen\Config\** - this is the folder for LWoTC.
+
+* **SteamApps\workshop\content\268500\xxxxxxx** - Mods that you subscribe to on Steam are located here. The mod's folder is the last number in the Steam link to the mod, for example: https://steamcommunity.com/sharedfiles/filedetails/?id=**1293725945**
+
 ### General XCOM Resources
 
 * [Murphy's Laws (X-COM)](https://www.ufopaedia.org/index.php/Murphy's_Laws_(X-COM)) (_This is a running joke and is not not meant to be serious_)
