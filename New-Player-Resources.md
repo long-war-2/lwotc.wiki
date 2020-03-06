@@ -2,7 +2,7 @@
 ***
 _The information below is based on vanilla XCOM2 WotC and Long War 2. It is still mostly applicable, although as the mod progresses many things will likely be re-balanced/changed. Clearly there will be some info that is not applicable but it should still a good place to start._
 
-### XCOM 2 WotC and LWotC Folder Paths
+### XCOM 2, WotC, and LWotC Folder Paths
 
 * **Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame** - this is the Default game folder, unless you know what you are doing don't touch this.
 
