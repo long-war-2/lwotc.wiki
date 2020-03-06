@@ -24,7 +24,15 @@ _The information below is based on vanilla XCOM2 WotC and Long War 2. It is stil
 
 * [Meet The Chosen](https://xcom.fandom.com/wiki/The_Chosen)
 
-* [Alternative Mod Launcher](https://github.com/X2CommunityCore/xcom2-launcher/releases) is almost required, there is really no reason not to use it. Their discord is [here](https://discord.gg/tBcQ97j). The key to using the AML is to understand the file folder paths where everything XCOM2 related lives on your computer. 99% of all problems can be traced back to incorrect file paths.
+### Alternative Mod Launcher
+The [AML](https://github.com/X2CommunityCore/xcom2-launcher/releases) is almost required for playing modded XCOM2, there is really no reason not to use it. Their discord is [here](https://discord.gg/tBcQ97j). The key to using the AML is to understand the file folder paths where everything XCOM2 related lives on your computer. 99% of all problems can be traced back to incorrect file paths.
+
+These are the two most basic paths to include: https://imgur.com/6KnOyeC
+
+* **SteamApps\workshop\content\268500**
+
+* **Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods**
+
 
 ### Long War 2 Resources
 
