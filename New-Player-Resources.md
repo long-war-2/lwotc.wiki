@@ -57,6 +57,8 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 
 * Verfiy that you only ever have one Community Highlander activated. There are several versions and you only want to use the one that comes with LWotC (at least until the HL on the Steam Workshop is updated).
 
+* You can easily modify the config files for any mod within AML using the built in text editor.
+
 
 ### Long War 2 Resources
 
