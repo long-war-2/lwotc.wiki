@@ -42,33 +42,9 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 
 ### Map Mod Compatibility:
 
-**_Under no circumstances use a map pack that requires Missing Packages Fix - Parcels and Maps Edition or Doctor Mandarb's Map Pack for the time being, they will cause you to generate a mission that will cause a hard crash in the game 100% of the time as long as you are trying to run the game with those map packs enabled._**
+**_Map mods are just not compatible at the moment. It appears that most if not all have been abandoned or are no longer under development. So it is unlikely that they will ever be made compatible. Under no circumstances use a map pack that requires Missing Packages Fix - Parcels and Maps Edition or Doctor Mandarb's Map Pack they will cause you to generate a mission that will cause a hard crash in the game 100% of the time as long as you are trying to run the game with those map packs enabled._**
 
-**Compatible**
-
-* None - _There are currently no map mods that have been shown to be 100% compatible. If you are successfully running map mods  please note that here (with your user name so we can follow up)._
-
-**Not Compatible**
-* Doctor Mandarbs Map-Pack (WotC)
-* Missing Packages Fix - Parcels and Maps Edition
-* Even More Maps! [WOTC]
-* MGee's WOTC Highways
-
-
-**Need Testing**
-
-_There has been no definitive answer as to whether these mods work 100% of the time. Since they don't appear to require the Missing Packages Fix - Parcels and Maps mod they are the most likely candidates for compatibility_
-
-* Eclipsezr Map Expansion
-* Doctor Mandarbs Map-Pack (TLE)
-* Map Expansion UPk
-* [WOTC] Waterfowl's Map Pack
-* MGee's Maps
-* More Environmental Lighting Maps
-* Darker Night Sky Tweak
-* Even More PCPs!
-* Dragon's Wilderness PCPs
-* Maps by Vozati [WotC Edition]
+TL;DR Don't run map mods with LWotC
 
 ### Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
 
