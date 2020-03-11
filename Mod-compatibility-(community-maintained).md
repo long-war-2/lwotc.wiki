@@ -109,8 +109,11 @@ _3. Mods that are not compatible yet or are actively being tested and tweaked by
 * Shadow Ops LW2 Class Pack - Requires a patch provided by Favid which is located in the Shadowops Discord channel https://discord.gg/MtzptKH. Also: "The juggernaut class won't be able to use the gauntlet out of the box, so check XComClassData.ini in the lwotc_shadowopsperkpack and under the juggernaut class there's a note saying that "gauntlet" may become "gauntlet_lw" in a future version - that version appears to be now so just change "gauntlet" to "lw_gauntlet" (seems to be how its referred to in lwotc files anyway) and all should be good."_@Nayrz_
 * Chimera Perk Pack and Classes - _"(May work if you actively splice CPP abilities and/or disable CPP Long War scripts)"_ 
 * Extended Information - Open the mod config menu settings for Extended Information and *disable* anything related to Aim Assist
-* Musashi's RPG Overhaul - Undergoing testing, but it appears that you can make it compatible by removing the New Promotion Screen by Default (NPSBD) section of LWotC and so that RPGO can run. _A check for this may be included in a futur eupdate of LWotC which would eliminate the need to remove anything_. **This change has been implemented in Dev Test 10 - (updated  2020.03.05)**
 * There is considerable work being done to make Raider Factions work with LWotC, curently they wil lfunciton in your game but require some edits for full playability. See the [#lowtc-modding](https://discord.gg/M9bryfU) channel in the LWotC Discord.
+
+### Musashi's RPG Overhaul (Updated 2020.03.11)
+
+There is a fair amount of playtesting underway. However, there are incompatibilities with New Promotion Screen By Default (NPSBD) and [WOTC] Detailed Soldier Lists (DSL). A switch has been added to prevent the conflict with NPSBD but it doesn't address the GeoScape lag issue. There are some conversations occuring about potential fixes on the modding Discords. Be patient.
 
 ### LWotC Compatible Mods: 
 
