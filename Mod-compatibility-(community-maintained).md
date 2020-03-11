@@ -113,7 +113,7 @@ _3. Mods that are not compatible yet or are actively being tested and tweaked by
 
 ### Musashi's RPG Overhaul (Updated 2020.03.11)
 
-There is a fair amount of playtesting underway. However, there are incompatibilities with New Promotion Screen By Default (NPSBD) and [WOTC] Detailed Soldier Lists (DSL). A switch has been added to prevent the conflict with NPSBD but it doesn't address the GeoScape lag issue. There are some conversations occuring about potential fixes on the modding Discords. Be patient.
+There is a fair amount of playtesting underway. However, there are incompatibilities due to the integration of New Promotion Screen By Default (NPSBD) and [WOTC] Detailed Soldier Lists (DSL) into both mods. A switch has been added to prevent the conflict with NPSBD but it doesn't address the GeoScape lag issue. There are some conversations occurring about potential fixes on the modding Discords. Be patient.
 
 ### LWotC Compatible Mods: 
 
