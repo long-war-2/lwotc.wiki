@@ -22,7 +22,7 @@ These are some useful modifications to the launch parameters of XCOM2:
 * -nostartupmovies - no start up movies
 * -noRedScreens - stops the game from throwing Red Screen errors (these are errors that do not necessarily break the game, and can mostly be ignored by the player. They are really for mod authors and testers.
 * -review - allows you to run the game log in a separate monitor screen while the game is running. It can help with troubleshooting
-* -Regenrateinis - This is meant to refresh your config folder when you launch the game, but I'm not 100% sure that it doesn't also mess up your modded ini files. use at your own risk. *I'd skip this unless you know what you are doing.*
+* -regenrateinis - This is meant to refresh your config folder when you launch the game, it seems to not completely reset your config files so I'd skip it unless you know of a specific reason to use it
 
 
 
