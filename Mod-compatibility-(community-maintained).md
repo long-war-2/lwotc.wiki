@@ -421,13 +421,15 @@ _Mods that are commonly requested. Feel free to subscribe to them and test them 
 * [WOTC] The Hive
 * [WotC] World War L 
 
-### Additional mods currently tested by p51douglas (Paradex on Discord):
+### Additional mods currently tested by p51douglas:
 
 _Observant users will notice many mods from CreativeXenos and MrShadow listed but not all. I will likely not test everything they have produced. However, I feel its a safe bet if the ones listed here work fine, then the rest will too._
 
 _(10/12/19)_ edit: moved mods confirmed working
 
 _(10/13/19)_ edit: added several mods for testing
+
+_(4/11/20)_ edit: removed mappack, Missing Packages Fix, and Rend the Lost. *For those seeking a harder game, MrShadow's and CreativeXenos' mods will do that for you. I do not recommend playing Commander or Legendary with their mods unless you are experienced or seeking a lot of pain in your play through.*
 
 * A Better Arsenal for WOTC (Lite)
 * A Better Start for WOTC (Lite)
@@ -450,11 +452,8 @@ _(10/13/19)_ edit: added several mods for testing
 * Flame Viper WOTC
 * Golden Path Missions Revamp
 * Hero Pool v4
-* Map Expansion UPk
-* Missing Packages Fix & Resource
 * Pathfinders
 * Reliable Wounds
-* Rend The Lost (*with loss of Headshot in the dev release, as of 10/12/19, this is not really useful anymore*)
 * Resistance Weapon Upgrades WOTC
 * Scientist Staff Slots WOTC
 * Sectiod Abductor
