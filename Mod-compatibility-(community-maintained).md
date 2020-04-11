@@ -423,48 +423,7 @@ _Mods that are commonly requested. Feel free to subscribe to them and test them 
 
 ### Additional mods currently tested by p51douglas:
 
-_Observant users will notice many mods from CreativeXenos and MrShadow listed but not all. I will likely not test everything they have produced. However, I feel its a safe bet if the ones listed here work fine, then the rest will too._
-
-_(10/12/19)_ edit: moved mods confirmed working
-
-_(10/13/19)_ edit: added several mods for testing
-
-_(4/11/20)_ edit: removed mappack, Missing Packages Fix, and Rend the Lost. *For those seeking a harder game, MrShadow's and CreativeXenos' mods will do that for you. I do not recommend playing Commander or Legendary with their mods unless you are experienced or seeking a lot of pain in your play through.*
-
-* A Better Arsenal for WOTC (Lite)
-* A Better Start for WOTC (Lite)
-* Additional Mission Types Redux
-* Advent General Revamped
-* Advent Priest Revamped
-* Advent Psi Ops
-* Aeronautic various outfit mods
-* Armored Viper
-* Berserker Omega
-* Berserker Revamped
-* Bio Division 2.0 (by extension all of the Bio* mods from MrShadow)
-* Bio Events
-* Chosen Dark Events Fix
-* Creative Xenos Archons
-* Creative Xenos Community Pose Pack
-* Disable Edge Scrolling (highly recommended with 2+ screens!)
-* Diverse Alien Pods WOTC
-* EU Berserker
-* Flame Viper WOTC
-* Golden Path Missions Revamp
-* Hero Pool v4
-* Pathfinders
-* Reliable Wounds
-* Resistance Weapon Upgrades WOTC
-* Scientist Staff Slots WOTC
-* Sectiod Abductor
-* Simple True Concealment
-* Skirmisher Rebalance
-* SPARKS with AWC Abilities
-* Spectre Revamped
-* Subsonic Grenade
-* Upgraded Rulers
-* Weapon Upgrades Expanded WOTC
-* WOTC Increase Combat Intelligence for Everyone
+_(4/11/20)_  *I have returned to LWOTC to play test more with the latest developer update. The mods I have in my list are here: [p51douglas' LWOTC Modlist](https://steamcommunity.com/workshop/filedetails/?id=2057088483). Please note that this list WILL make your game harder. Not recommended for inexperienced WOTC/LWOTC players and suggested difficulty is Veteran/Commander. Please contact me on Discord with mod ideas and feedback.
 
 ### LWOTC Testing and Suggested Mods - Deacon Ivory (Update 01/22/2020)
 
