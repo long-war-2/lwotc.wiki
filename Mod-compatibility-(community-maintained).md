@@ -436,4 +436,6 @@ My current LWOTC Master list as a [Google Sheet](https://docs.google.com/spreads
 _Definitely make a copy of this Google Sheet to use for yourselves. I don't leave these up for very long because Google Drive is not particularly secure and I get tired of the hundreds of spam messages asking for permission to edit it. I've begun migrating fully over to my Steam Collections, so start there when you are looking for my current mod lists._
 
 
+### Four collections of currently in use, compatible but not in use, incompatible and in-need-of-more-testing, by Kaeso Venator:
 
+_(4/12/20)_  The following link should take you to my collections: [Kaeso Venator's LWOTC mods collections](https://steamcommunity.com/profiles/76561198003846807/myworkshopfiles/?section=collections). I'll try to expand the descriptions as needed. The currently in use mods will make your game easier, and I am planning to remove several of them for the next campaign. If you have any questions, contact me on Steam or on Discord (Venator#8754)
