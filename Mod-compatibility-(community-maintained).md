@@ -424,8 +424,9 @@ _Mods that are commonly requested. Feel free to subscribe to them and test them 
 
 ### Additional mods currently tested by p51douglas:
 
-_(4/11/20)_  *I have returned to LWOTC to play test more with the latest developer update. The mods I have in my list are here: [p51douglas' LWOTC Modlist](https://steamcommunity.com/workshop/filedetails/?id=2057088483). Please note that this list WILL make your game harder. Not recommended for inexperienced WOTC/LWOTC players and suggested difficulty is Veteran/Commander. Please contact me on Discord with mod ideas and feedback.
-_(4/13/20)_ *Confirmed as currently NOT compatible or NOT working 100% with LWOTC or redundant:
+_(4/11/20)_  I have returned to LWOTC to play test more with the latest developer update. The mods I have in my list are here: [p51douglas' LWOTC Modlist](https://steamcommunity.com/workshop/filedetails/?id=2057088483). Please note that this list WILL make your game harder. Not recommended for inexperienced WOTC/LWOTC players and suggested difficulty is Veteran/Commander. Please contact me on Discord with mod ideas and feedback.
+
+_(4/13/20)_ Confirmed as currently NOT compatible or NOT working 100% with LWOTC or redundant:
 * Ammo and Vest [WOTC]- conflicts with Dedicated Pistol Slots & built in to LWOTC now
 * Even More Maps! [WOTC]
 * Fair Lost Targetting
