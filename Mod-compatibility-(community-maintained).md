@@ -17,17 +17,9 @@
 * The Alternative Mod Laucher sometimes shows "Conflict found for 'X2Action_MoveClimbWall'" and this ClimbWall override is a method that several mods (ABA, MOCX, WWL, ...) use to enable wall climbing animations for units that previously didn't have any. All those mods do exactly the same thing here, so it's not a conflict, it's just redundancy. You can safely ignore it. [From DerBK's Super FAQ](https://steamcommunity.com/sharedfiles/filedetails/?id=1126623381).
 
 
-### Mods Required by LWotC: 
-**_Install these prior to starting your first campaign_**
+### Mods Required by LWotC:
 
-* Better Second Wave Mod Support
-* Wotc: robojumper's Squad Select
-* [WotC] Mod Config Menu
-* [WOTC] Revert Overwatch Rules Change
-* [WOTC] Dedicated Pistol Slot (Supports LW2 Secondary Weapons, Autopistols Overhaul and Primary Secondaries)
-* [WOTC] Revival Protocol Fixes 
-
-You can easily install these mods by subscribing to [this Steam Collection]( https://steamcommunity.com/sharedfiles/filedetails/?id=1921971985)
+Subscribe to all the mods in [this Steam Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=1921971985) of required mods before starting your first campaign.
 
 ### Suggested Mods from the LWOTC Team ###
 
