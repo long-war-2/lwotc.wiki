@@ -6,7 +6,7 @@ To get going with the mod, just follow the installation steps below. If you run 
 
  1. Unsubscribe from the [X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495) mod if you're subscribed to it. Don't worry, the version that comes with LWOTC (and is required by LWOTC) is backwards compatible with the version on the Workshop.
 
- 2. Download the [LWOTC beta 2 zip file](https://www.dropbox.com/s/lj9iui1q1om0jf1/LongWarOfTheChosen-1.0-beta-2.zip?dl=0). This includes Long War of the Chosen and a custom version of the Community Highlander.
+ 2. Download the [LWOTC beta 3 zip file](https://www.dropbox.com/s/joysj8r5n6j8bnm/LongWarOfTheChosen-1.0-beta-3.zip?dl=0). This includes Long War of the Chosen and a custom version of the Community Highlander.
 
  3. Unpack the zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory (on Windows). If the 'Mods' directory doesn't exist, create it first.
 
@@ -26,22 +26,22 @@ To get going with the mod, just follow the installation steps below. If you run 
 
  6. Start the game with **only** the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 4.
 
-    If you see a "Long War 2" button on the main menu, you're good to go!
+    If you see a "Long War (LWOTC)" button on the main menu, you're good to go!
 
-    If you see a "New Game" button instead, exit the game completely and launch it again. The "New Game" button should now be replaced by "Long War 2". If that's not the case, see the [Troubleshooting Guide](https://docs.google.com/document/d/1EEZqmzCQQoprh3sDFZQZyiuyRE8I_lsA7Z8pHTSRuzU/edit?usp=sharing).
+    If you see a "New Game" button instead, exit the game completely and launch it again. The "New Game" button should now be replaced by "Long War (LWOTC)". If that's not the case, see the [Troubleshooting Guide](https://docs.google.com/document/d/1EEZqmzCQQoprh3sDFZQZyiuyRE8I_lsA7Z8pHTSRuzU/edit?usp=sharing).
 
  7. Consider subscribing to the [recommended list of LWOTC mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1878558598) for a better experience.
 
- 8. When starting a new campaign, be sure to select the Enable Chosen second wave option (available via the Advanced Options button) if you want to play with the Chosen enabled. When enabled, they won't appear in the game until you complete your first Network Tower mission (Liberation 4) successfully.
+ 8. When starting a new campaign, be sure to select the Enable Chosen second wave option (available via the Advanced Options button) if you want to play with the Chosen enabled. When enabled, they won't appear in the game until you reach force level 5 (very end of April/beginning of May typically).
 
- 9. If you get a "Enable Tutorial?" pop-up, click "Disable Tutorial". **Doing otherwise will enable the Tutorial, which will brick your campaign**.
+ 9. If you get an "Enable Tutorial?" pop-up, click "Disable Tutorial". **Doing otherwise will enable the Tutorial, which will brick your campaign**.
 
  10. If you get a "Disable War of The Chosen Introduction?" pop-up then click "Disable Introduction" **Doing otherwise will enable Lost and Abandoned, which will brick your campaign**.
 
 
 **Note**
 
- 1. Please do not with Iron Man enabled! LWOTC is still in development and needs reproducible examples to help fix bugs. Iron Man makes it much harder to get a save file that reproduces a specific problem (plus the developers have to play with Iron Man enabled too).
+ 1. Please do not play with Iron Man enabled! LWOTC is still in development and needs reproducible examples to help fix bugs. Iron Man makes it much harder to get a save file that reproduces a specific problem (plus the developers have to play with Iron Man enabled too).
  2. Enable auto saving, so you almost always have easy access to a save file that reproduces any bug you encounter.
 
 
@@ -53,17 +53,19 @@ For a full list of mods and information, we have a HUGE [[community-maintained l
 
  1. These mods are already integrated into LWOTC. 
 
-    * [Detailed Soldier Lists](https://steamcommunity.com/sharedfiles/filedetails/?id=1128263618&searchtext=Detailed+soldier) 
-    * [New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091&searchtext=New+Promotion+Screen+By+Default)
+    * [Detailed Soldier Lists](https://steamcommunity.com/sharedfiles/filedetails/?id=1128263618&searchtext=Detailed+soldier)
+    * [WOTC New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091)
+    * [Revival Protocol Fixes](https://steamcommunity.com/sharedfiles/filedetails/?id=1123037187)
+    * [Dedicated Pistol Slot](https://steamcommunity.com/sharedfiles/filedetails/?id=1705464884)
     * [LW2: View Infiltrating Squad](https://steamcommunity.com/sharedfiles/filedetails/?id=897020660&searchtext=View+Infiltrating+Squad)
     * [LW2 Information Display](https://steamcommunity.com/sharedfiles/filedetails/?id=925598042&searchtext=LW2+Information+Display)
     * [Show Infiltration percentage in Squad Select](https://steamcommunity.com/sharedfiles/filedetails/?id=888102133&searchtext=Show+Infiltration+percentage+in+Squad+Select)
-    * [WOTC New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091) 
+    * [LW2: Better Squad Icon Selector](https://steamcommunity.com/sharedfiles/filedetails/?id=848382778)
 
 
  2. These mods (and arguably any mods that require these) may cause crashes when launching some missions in LWOTC. That said, we welcome anyone giving them a try, since it's been a while since we tested them.
 
-    * [Missing Packages Fix + Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=1124064427&searchtext=missing+packages+)
+    * ~~[Missing Packages Fix + Resources](https://steamcommunity.com/sharedfiles/filedetails/?id=1124064427&searchtext=missing+packages+)~~ This seems to be OK.
     * [Missing Packages Fix - Parcels and Maps Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1140305914&searchtext=missing+packages+)
 
     
@@ -82,8 +84,8 @@ For a full list of mods and information, we have a HUGE [[community-maintained l
     * [\[WOTC\] Additional Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1127409511)
     Lets you see enemy Damage Range, Aim, Movement, and HP on the map.
 
-    * [Improved Camera Rotation Updated WotC](https://steamcommunity.com/sharedfiles/filedetails/?id=1138296118)
-    Lets you move the camera at 45 Degree intervals instead of 90 Degree ones. 
+    * [Free Camera Rotation](https://steamcommunity.com/sharedfiles/filedetails/?id=616359783)
+    Lets you move the camera at 30 or 45 Degree intervals instead of 90 Degree ones. Note that it overrides the Target Preview key by default, so we recommend you edit the mod's *XComInput.ini* file and disable or rebind the entry for "LeftAlt" (just put a `;` at the start of the line to disable it).
 
     * [Evac All - WOTC](https://steamcommunity.com/sharedfiles/filedetails/?id=1126395106)
     Adds a command to Evac all units in the Evac zone.
