@@ -16,6 +16,14 @@ To get going with the mod, just follow the installation steps below. If you run 
 
     **Mac users** See Feral Interactive's instructions on ["installing mods that you have downloaded"](https://support.feralinteractive.com/en/mac-linux-games/xcom2/faqs/modding_steam_full/) for Mac OS X
 
+    Mac Note: do NOT unpack to the wotc directory, follow these instructions literally. `defaultmodoptions.ini` should look like this: 
+
+    `[Engine.XComModOptions]`
+
+    `ActiveMods="X2WOTCCommunityHighlander"`
+
+    `ActiveMods="LongWarOfTheChosen"`
+
     **Linux users** See Feral Interactive's instructions on ["installing mods that you have downloaded"](https://support.feralinteractive.com/en/mac-linux-games/xcom2/faqs/modding_linux/) for Linux
 
  4. Subscribe to all the mods in the [[LWOTC] Required Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1921971985) collection on the Steam Workshop.
