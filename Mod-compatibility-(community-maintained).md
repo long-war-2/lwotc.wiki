@@ -432,10 +432,6 @@ Mods that I'm currently running in a test campaign are located here: [Testing Co
 
 Mods that I'm comfortable running and haven't noticed anything game-breaking (yet): [Suggested Mods for Beta 2.0 Collection on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1928380085). Bear in mind that I don't do balance testing only functionality testing. If it works consistently then I'll include it.
 
-My current LWOTC Master list as a [Google Sheet](https://docs.google.com/spreadsheets/d/10XPHN7VK3tuBEQeGH0N5zxolUr-q1sZEtqvNj0gQuzI/edit?usp=sharing). 
-
-_Definitely make a copy of this Google Sheet to use for yourselves. I don't leave these up for very long because Google Drive is not particularly secure and I get tired of the hundreds of spam messages asking for permission to edit it. I've begun migrating fully over to my Steam Collections, so start there when you are looking for my current mod lists._
-
 
 ### Four collections of currently in use, compatible but not in use, incompatible and in-need-of-more-testing, by Kaeso Venator:
 
