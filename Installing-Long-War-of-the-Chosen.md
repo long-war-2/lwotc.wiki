@@ -26,25 +26,27 @@ To get going with the mod, just follow the installation steps below. If you run 
 
     **Linux users** See Feral Interactive's instructions on ["installing mods that you have downloaded"](https://support.feralinteractive.com/en/mac-linux-games/xcom2/faqs/modding_linux/) for Linux
 
- 4. Subscribe to all the mods in the [[LWOTC] Required Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1921971985) collection on the Steam Workshop.
+ 4. Download and install the latest release of the [Alternative Mod Launcher](https://github.com/X2CommunityCore/xcom2-launcher/releases). In AML's settings, [make sure there are at least two paths to mod directories - one for the workshop mods, the other for local mods.](https://i.imgur.com/Wb9Dy9w.png)
 
- 5. Delete all the files in `Documents\My Games\XCOM2 War of the Chosen\XComGame\Config` (don't worry, these will be regenerated when you start the game).
+ 5. Subscribe to all the mods in the [[LWOTC] Required Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1921971985) collection on the Steam Workshop.
+
+ 6. Delete all the files in `Documents\My Games\XCOM2 War of the Chosen\XComGame\Config` (don't worry, these will be regenerated when you start the game).
 
     **Important** Do _not_ delete the config files in the game directory, i.e. `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Config` - the game will fail to start if you do.
 
- 6. Start the game with **only** the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 4.
+ 7. Start the game with **only** the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 6.
 
     If you see a "Long War (LWOTC)" button on the main menu, you're good to go!
 
     If you see a "New Game" button instead, exit the game completely and launch it again. The "New Game" button should now be replaced by "Long War (LWOTC)". If that's not the case, see the [Troubleshooting Guide](https://docs.google.com/document/d/1EEZqmzCQQoprh3sDFZQZyiuyRE8I_lsA7Z8pHTSRuzU/edit?usp=sharing).
 
- 7. Consider subscribing to the [recommended list of LWOTC mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1878558598) for a better experience.
+ 8. Consider subscribing to the [recommended list of LWOTC mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1878558598) for a better experience.
 
- 8. When starting a new campaign, be sure to select the Enable Chosen second wave option (available via the Advanced Options button) if you want to play with the Chosen enabled. When enabled, they won't appear in the game until you reach force level 5 (very end of April/beginning of May typically).
+ 9. When starting a new campaign, be sure to select the Enable Chosen second wave option (available via the Advanced Options button) if you want to play with the Chosen enabled. When enabled, they won't appear in the game until you reach force level 5 (very end of April/beginning of May typically).
 
- 9. If you get an "Enable Tutorial?" pop-up, click "Disable Tutorial". **Doing otherwise will enable the Tutorial, which will brick your campaign**.
+ 10. If you get an "Enable Tutorial?" pop-up, click "Disable Tutorial". **Doing otherwise will enable the Tutorial, which will brick your campaign**.
 
- 10. If you get a "Disable War of The Chosen Introduction?" pop-up then click "Disable Introduction" **Doing otherwise will enable Lost and Abandoned, which will brick your campaign**.
+ 11. If you get a "Disable War of The Chosen Introduction?" pop-up then click "Disable Introduction" **Doing otherwise will enable Lost and Abandoned, which will brick your campaign**.
 
 
 **Note**
