@@ -6,7 +6,7 @@ To get going with the mod, just follow the installation steps below. If you run 
 
  1. Unsubscribe from the [X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495) mod if you're subscribed to it. Don't worry, the version that comes with LWOTC (and is required by LWOTC) is backwards compatible with the version on the Workshop.
 
- 2. Download the [LWOTC beta 3 zip file](https://www.dropbox.com/s/joysj8r5n6j8bnm/LongWarOfTheChosen-1.0-beta-3.zip?dl=0). This includes Long War of the Chosen and a custom version of the Community Highlander.
+ 2. Download the [LWOTC beta 3.1 zip file from Nexus Mods](https://www.nexusmods.com/xcom2/mods/757/?tab=files). This includes Long War of the Chosen and a custom version of the Community Highlander.
 
  3. Unpack the zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory (on Windows). If the 'Mods' directory doesn't exist, create it first.
 
