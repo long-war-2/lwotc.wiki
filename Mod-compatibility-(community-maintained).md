@@ -75,6 +75,7 @@ TL;DR Don't run map mods with LWotC
 * [WOTC] Hero Classes Rebalance 
 * [WoTC] Long war Hero Perk pack 
 * Ammo and Vest Slots [WOTC]
+* [WotC] Revival Protocol Fixes
 
 ### Mods that are undergoing some testing and/or require some manual changes to work with LWotC
 
@@ -122,7 +123,6 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * (B:R) BLACKLIGHT: RETRIBUTION - Female Soldier Customization Pack [WOTC]                         
 * (B:R) BLACKLIGHT: RETRIBUTION - Sniper's Gear [WOTC]                                             
 * (BF4) BATTLEFIELD 4: Hannah's Gear [WOTC]                                                        
-* (WOTC) Revival Protocol Fixes
 * (WOTC) Zip Mode Combat Protocol Camera Fix
 * (WOTC+TLP) Plasma Fan Fire Fix
 * [WOTC] Additional Icons
@@ -154,7 +154,7 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * [WOTC] Gotcha Again
 * [WOTC] Hand to Hand Abilities
 * [WOTC] Helmet Glass Fix Complete Edition                                                         
-* [WOTC] Hours Insetad of Days
+* [WOTC] Hours Instead of Days
 * [WOTC] Instant Loot
 * [WotC] Insurgency: Sandstorm :: Weapon Pack - Assets                                             
 * [WotC] Insurgency: Sandstorm :: Weapon Pack - Main Module                                        
@@ -188,7 +188,6 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * [WotC] Resistance Firearms - Attachments                                                         
 * [WotC] Resistance Firearms - Main Module                                                         
 * [WOTC] Revert Overwatch Rules Change
-* [WOTC] Revival Protocol Fixes
 * [WOTC] Robotic Spectre
 * [WOTC] SECTION 9: CUSTOMIZATION PACK #1                                                          
 * [WOTC] Shadow Ops Perk Pack
@@ -364,7 +363,6 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * WOTC New Heads Pack
 * WOTC New Target Icons
 * WOTC Nice Mission Debriefing
-* WotC Revival Protocol Fixes
 * WOTC Robotic Spectre
 * WOTC Save Games Delete All Option
 * WOTC Show Health Values
