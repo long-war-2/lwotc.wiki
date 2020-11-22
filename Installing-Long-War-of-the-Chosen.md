@@ -34,13 +34,13 @@ To get going with the mod, just follow the installation steps below. If you run 
 
     **Important** Do _not_ delete the config files in the game directory, i.e. `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Config` - the game will fail to start if you do.
 
- 7. Start the game with **only** the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 6.
+ 7. Start the game with **only** the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 5.
 
     If you see a "Long War (LWOTC)" button on the main menu, you're good to go!
 
     If you see a "New Game" button instead, exit the game completely and launch it again. The "New Game" button should now be replaced by "Long War (LWOTC)". If that's not the case, see the [Troubleshooting Guide](https://docs.google.com/document/d/1EEZqmzCQQoprh3sDFZQZyiuyRE8I_lsA7Z8pHTSRuzU/edit?usp=sharing).
 
- 8. Consider subscribing to the [recommended list of LWOTC mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1878558598) for a better experience.
+ 8. You can now exit and enable all other mods, consider subscribing to the [recommended list of LWOTC mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1878558598) for a better experience.
 
  9. When starting a new campaign, be sure to select the Enable Chosen second wave option (available via the Advanced Options button) if you want to play with the Chosen enabled. When enabled, they won't appear in the game until you reach force level 5 (very end of April/beginning of May typically).
 
