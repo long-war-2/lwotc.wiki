@@ -1,4 +1,4 @@
-Assuming you're here because you're interested in contributing to Long War of the Chosen, that's great news! There are many tasks that folks can help with, not just coding. We'll detail some of them here. If  you have any further questions, please don't hesitate to drop in the [Discord server for LWOTC]() and ask there.
+Assuming you're here because you're interested in contributing to Long War of the Chosen, that's great news! There are many tasks that folks can help with, not just coding. We'll detail some of them here. If  you have any further questions, please don't hesitate to drop in the [Discord server for LWOTC](https://discord.gg/vv5yJF9) and ask there.
 
 ## First steps
 
