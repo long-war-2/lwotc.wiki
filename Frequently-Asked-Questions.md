@@ -17,7 +17,7 @@ There have been several attempts to create a Long War of the Chosen. This is the
 
 ## How do I install Long War of the Chosen?
 
-Follow the installation instructions [here](https://docs.google.com/document/d/1ifQqYiGVJTOtLfS59dau7W4qc2yQcvw3TN67etXMKfk/edit?usp=sharing).
+Follow the installation instructions [on this wiki](Installing-Long-War-of-the-Chosen).
 
 ## Why isn’t it on Steam Workshop?
 
