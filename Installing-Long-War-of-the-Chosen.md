@@ -34,7 +34,7 @@ To get going with the mod, just follow the installation steps below. If you run 
 
     **Important** Do _not_ delete the config files in the game directory, i.e. `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Config` - the game will fail to start if you do.
 
-    **Linux users** Delete ~/.local/feral-interactive/XCOM 2 WotC/VFS/Local/my games/XCOM2 War of the Chosen/XComGame/Config 
+    **Linux users** Delete `~/.local/feral-interactive/XCOM 2 WotC/VFS/Local/my games/XCOM2 War of the Chosen/XComGame/Config`
 
  7. Start the game with **only** the _Long War of the Chosen_ and _X2WOTCCommunityHighlander_ mods selected, as well as the required mods listed in step 5.
 
