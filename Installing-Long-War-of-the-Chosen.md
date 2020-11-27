@@ -124,7 +124,7 @@ For a full list of mods and information, we have a HUGE [[community-maintained l
 
 You will encounter problems in the game. [There are known ones already](https://github.com/long-war-2/lwotc/issues). If you would like to report an issue, please follow these steps:
 
- 1. If you're having problems starting the game, try clearing your config directory (_Documents\My Games\XCOM2 War of the Chosen\XComGame\Config_) and moving your _profile.bin_ file out of the _SaveData_ directory (which is next to the _Config_ folder)
+ 1. If you're having problems starting the game or a mission, try clearing your config directory (_Documents\My Games\XCOM2 War of the Chosen\XComGame\Config_) and moving your _profile.bin_ file out of the _SaveData_ directory (which is next to the _Config_ folder)
 
  2. Check out the [Troubleshooting guide](https://docs.google.com/document/d/1EEZqmzCQQoprh3sDFZQZyiuyRE8I_lsA7Z8pHTSRuzU/edit) for more advice.
 
