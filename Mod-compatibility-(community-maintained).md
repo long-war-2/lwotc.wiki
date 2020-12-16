@@ -49,6 +49,7 @@ TL;DR Don't run map mods with LWotC
 * Dragonpunk: Second Wave Plus
 * EU Aim Rolls
 * Explosions Destroy Corpses
+* Increased Cover Bonus (WotC)
 * Long War 2
 * Long War Alien Pack
 * Long War Hero Perk Pack
