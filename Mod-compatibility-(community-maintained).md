@@ -97,7 +97,7 @@ _3. Mods that are not compatible yet or are actively being tested and tweaked by
  * Commander's Choice WOTC - Don't promote Rookies from the Mission screen, go to the armory instead.
  * Drone Reveal Animation - Activation effects remain suspended in the air after the drone goes through the animation
  * Don't unequip - It seems to work sometime, but soldiers still unequip in a few occasions.
- * [WotC] I am the commander here - Works fine, but there is some display issue in the promotion screen once AWC perks get respec. In particular, once respec, the old AWC perk location (XCOM row) is occupied by the pistol perk in same column, pistol row becomes empty, and new AWC perk goes to the empty row after pistol row. If respec again the same skill, they will swap location further.
+ * [WotC] I am the commander here - You need to turn on the 'xLWOTC' option in *workshop\content\68500\1129770962\Config\XComImTheCommanderHere.ini*.
 * Yet Another F1 - _Note: It works but it is suggested hat you run Show More Buff Details with it_
  * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * Allies Unknown - As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably. _Note: This was the case in LW2 as well, it is unlikely to be corrected_
