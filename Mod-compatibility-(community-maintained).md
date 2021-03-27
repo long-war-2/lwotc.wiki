@@ -348,7 +348,6 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * WOTC - Configurable Headshots
 * WOTC Advent Flashlights
 * WotC Ballistic Shields
-* WOTC Color Coded Bonds
 * WOTC dropship naration blackscreen fix
 * WotC Enhanced AoE Preview
 * WOTC Extended Information
