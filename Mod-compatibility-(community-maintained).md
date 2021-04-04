@@ -4,6 +4,7 @@
 
 * **_Mods created for the original Long War 2 will not be compatible unless they are also compatible with WoTC. There is no point in listing all of them as incompatible so we'll focus on the the ones that work. If an LW2 mod is not listed as compatible it is safe to assume that it will not work._**
 * **_LWOTC is as-is pretty much a stable build (dev 25 at the time of writing). However, modding will nearly always require adjustments on the user end, and that means YOU._**
+* **_YOU DO NOT NEED, AND IN FACT SHOULDN´T, INSTALL THE WORKSHOP VERSION OF THE COMMUNITY HIGHLANDER. ONLY RUN THE VERSION WHICH COMES IN THE LWOTC INSTALL ZIP._**
 * **_Check out the [Alternative Mod Launcher](https://www.reddit.com/r/xcom2mods/comments/7joq13/alternative_mod_launcher/) and stay updated by joining the [discord](https://discord.gg/tBcQ97j). It is a much better resource than the default launcher._**
 * **Rule of thumb for modding LWOTC (and XCOM 2 in general). Read. The. Description.** Read each mod’s descriptions and comment section thoroughly, there are quite a few abandoned mods and it is worth a few minutes to avoid hours of frustration when you are twenty hours into your campaign and you get an unsolvable CTD. Only ask questions related to a mod when you can´t find the info there.
 * ***Join the #modcompatibility conversation on the [LWotC Discord](https://discord.gg/7Q7YkB9 ) to get the latest updates and #lwotc-modding conversation to discuss particular issues with LWOTC-specific mod creation.***
@@ -19,6 +20,17 @@
 * War of the Chosen was released on August 29th, 2017 if a mod has not been updated since that date, and it is not specifically identified in the description or comments as “works with WotC” it is a safe bet that that mod will not be compatible.
 * Remember that even mods compatible with LWotC can, and do, conflict with each other. So don't assume that just because you are having issues with a mod that LWotC is to blame.
 * The Alternative Mod Laucher sometimes shows "Conflict found for 'X2Action_MoveClimbWall'" and this ClimbWall override is a method that several mods (ABA, MOCX, WWL, ...) use to enable wall climbing animations for units that previously didn't have any. All those mods do exactly the same thing here, so it's not a conflict, it's just redundancy. You can safely ignore it. [From DerBK's Super FAQ](https://steamcommunity.com/sharedfiles/filedetails/?id=1126623381).
+* Mods requiring either of the following don´t need them if running LWOTC - just ignore the missing dependency warnings in AML as the LWOTC files (including custom Highlander) will perform exactly the same function.
+* * Community Highlander
+* * Long War Alien Pack
+* * Long War Hero Perk Pack
+* * Long War Laser Pack
+* * Long War Leader Pack
+* * Long War Perk Pack
+* * Long War SMG Pack
+* * Long War Toolbox
+* * LW2 Information Display
+* * LW2: View Infiltrating Squad
 
 
 ## Mods Required by LWotC:
