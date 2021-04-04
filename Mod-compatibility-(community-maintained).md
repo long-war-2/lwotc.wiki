@@ -4,7 +4,7 @@
 
 * **_Mods created for the original Long War 2 will not be compatible unless they are also compatible with WoTC. There is no point in listing all of them as incompatible so we'll focus on the the ones that work. If an LW2 mod is not listed as compatible it is safe to assume that it will not work._**
 * **_LWOTC is as-is pretty much a stable build (dev 25 at the time of writing). However, modding will nearly always require adjustments on the user end, and that means YOU._**
-* **_Rule of thumb for modding LWOTC (and XCOM 2 in general). Read. The. Description. Usually mod authors do bother with explaining the ins and outs of their mods either there or in the Discussions. Only ask questions related to a mod when you can´t find the info there._**
+* **_Rule of thumb for modding LWOTC (and XCOM 2 in general). Read. The. Description. Read each mod’s descriptions and comment section thoroughly, there are quite a few abandoned mods and it is worth a few minutes to avoid hours of frustration when you are twenty hours into your campaign and you get an unsolvable CTD. Only ask questions related to a mod when you can´t find the info there._**
 * ***Join the #modcompatibility conversation on the [LWotC Discord](https://discord.gg/7Q7YkB9 ) to get the latest updates and #lwotc-modding conversation to discuss particular issues with LWOTC-specific mod creation.***
 * For general modding installation and know-how, there is a pretty detailed wiki on Reddit (https://www.reddit.com/r/xcom2mods/wiki/index#wiki_testing_.26amp.3B_debugging.). Reccomended reading: 
 * * https://www.reddit.com//r/xcom2mods/wiki/mod_troubleshooting - your first stop in the case of crashes, things not working, etc.
@@ -15,7 +15,6 @@
 * Only mods compatible with WotC can possibly be compatible. If it isn't compatible with WotC it will not work with LWotC. This doesn't mean that vanilla or LW2 specific mods are automatically incompatible, but you do need to test anything not specifically noted as compatible and many will not be.
 * Install [Remove Missing Mods for WotC](https://steamcommunity.com/sharedfiles/filedetails/?id=1127050498) and use it if you need to remove a conflicting mod. There is no 100% guarantee that it will prevent save corruption, but it should allow you to continue testing.
 * Nearly all cosmetic mods and voice packs will work out-of-the-box
-* Read each mod’s descriptions and comment section thoroughly, there are quite a few abandoned mods and it is worth a few minutes to avoid hours of frustration when you are twenty hours into your campaign and you get an unsolvable CTD.
 * War of the Chosen was released on August 29th, 2017 if a mod has not been updated since that date, and it is not specifically identified in the description or comments as “works with WotC” it is a safe bet that that mod will not be compatible.
 * Remember that even mods compatible with LWotC can, and do, conflict with each other. So don't assume that just because you are having issues with a mod that LWotC is to blame.
 * Check out the [Alternative Mod Launcher](https://www.reddit.com/r/xcom2mods/comments/7joq13/alternative_mod_launcher/) and stay updated by joining the [discord](https://discord.gg/tBcQ97j). It is a much better resource than the default launcher.
