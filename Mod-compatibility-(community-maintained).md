@@ -2,9 +2,9 @@
 
 ## General Note:
 
-**_Mods created for the original Long War 2 will not be compatible unless they are also compatible with WoTC. There is no point in listing all of them as incompatible so we'll focus on the the ones that work. If an LW2 mod is not listed as compatible it is safe to assume that it will not work._**
-**_LWOTC is as-is pretty much a stable build (dev 25 at the time of writing). However, modding will nearly always require adjustments on the user end, and that means YOU._**
-**_Rule of thumb for modding LWOTC (and XCOM 2 in general). Read. The. Description. Usually mod authors do bother with explaining the ins and outs of their mods either there or in the Discussions. Only ask questions related to a mod when you can´t find the info there._**
+* **_Mods created for the original Long War 2 will not be compatible unless they are also compatible with WoTC. There is no point in listing all of them as incompatible so we'll focus on the the ones that work. If an LW2 mod is not listed as compatible it is safe to assume that it will not work._**
+* **_LWOTC is as-is pretty much a stable build (dev 25 at the time of writing). However, modding will nearly always require adjustments on the user end, and that means YOU._**
+* **_Rule of thumb for modding LWOTC (and XCOM 2 in general). Read. The. Description. Usually mod authors do bother with explaining the ins and outs of their mods either there or in the Discussions. Only ask questions related to a mod when you can´t find the info there._**
 ***Join the #modcompatibility conversation on the [LWotC Discord](https://discord.gg/7Q7YkB9 ) to get the latest updates.***
 ***Join the #lwotc-modding conversation to discuss particular issues with LWOTC-specific mod creation.***
 
