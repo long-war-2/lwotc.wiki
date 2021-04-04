@@ -5,8 +5,11 @@
 * **_Mods created for the original Long War 2 will not be compatible unless they are also compatible with WoTC. There is no point in listing all of them as incompatible so we'll focus on the the ones that work. If an LW2 mod is not listed as compatible it is safe to assume that it will not work._**
 * **_LWOTC is as-is pretty much a stable build (dev 25 at the time of writing). However, modding will nearly always require adjustments on the user end, and that means YOU._**
 * **_Rule of thumb for modding LWOTC (and XCOM 2 in general). Read. The. Description. Usually mod authors do bother with explaining the ins and outs of their mods either there or in the Discussions. Only ask questions related to a mod when you can´t find the info there._**
-***Join the #modcompatibility conversation on the [LWotC Discord](https://discord.gg/7Q7YkB9 ) to get the latest updates.***
-***Join the #lwotc-modding conversation to discuss particular issues with LWOTC-specific mod creation.***
+* ***Join the #modcompatibility conversation on the [LWotC Discord](https://discord.gg/7Q7YkB9 ) to get the latest updates and #lwotc-modding conversation to discuss particular issues with LWOTC-specific mod creation.***
+* For general modding installation and know-how, there is a pretty detailed wiki on Reddit (https://www.reddit.com/r/xcom2mods/wiki/index#wiki_testing_.26amp.3B_debugging.). Reccomended reading: 
+* * https://www.reddit.com//r/xcom2mods/wiki/mod_troubleshooting - your first stop in the case of crashes, things not working, etc.
+* * https://www.reddit.com/r/xcom2mods/wiki/index/dlcrunorder How to make a mod´s scripts load before LWOTC
+* * Also reccomended to look at Robojumper´s blog. Particularly the black magic XCOM 2´s Load Order is: https://robojumper.github.io/too-real/load-order/
 
 ## Testing Tips:
 * Only mods compatible with WotC can possibly be compatible. If it isn't compatible with WotC it will not work with LWotC. This doesn't mean that vanilla or LW2 specific mods are automatically incompatible, but you do need to test anything not specifically noted as compatible and many will not be.
@@ -201,7 +204,7 @@ _Stay updated on progress by checking the #modcompatibility and #lwotc-modding c
 
 _There are three types of mods listed below:_
 
-_1. Mods that are mostly compatible but might require some ini edits, or patches to function properly_
+_1. Mods that are mostly compatible but might require some ini edits, or patches to function properly_. Most Voice packs and Cosmetic/Soldier customization mod fall here, barring issues with the models themselves. You might need to add WOTC soldier classes to the Xcom Content.ini files in that mod. 
 
 _2. Mods that work but have minor issues that would need to be fixed by the original mod author (or caretaker) but are playable in their current state._
 
