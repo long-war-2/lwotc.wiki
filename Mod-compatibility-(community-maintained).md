@@ -121,19 +121,16 @@ LWOTC has a particular provision for not overriding mod classes added by other m
 **_Most map mods are just not compatible at the moment. It appears that most if not all have been abandoned or are no longer under development. So it is unlikely that they will ever be made compatible._**
 
 The following however are potentially compatible provided specific steps are taken - but this only covers game stability, no objective spawning, etc. So _**expect bugs.**_ 
-*     Maps by Vozati [WotC Edition]  https://steamcommunity.com/sharedfiles/filedetails/?id=1132904326; no hard crashes as-is    
-*     [WOTC] Waterfowl's Map Pack    https://steamcommunity.com/sharedfiles/filedetails/?id=1136169275; no hard crashes as-is         
-*     Even More Maps! [WOTC]         https://steamcommunity.com/sharedfiles/filedetails/?id=1139192059; no hard crashes as-is     
-*     Missing Packages Fix - Parcels and Maps Edition https://steamcommunity.com/sharedfiles/filedetails/?id=1140305914
-* * For this one, you´ll need to replace some files (thanks to RustyDios for providing the fix):
-* * * https://steamcommunity.com/workshop/filedetails/discussion/1140305914/2641874742501027600/.
-*     Doctor Mandarbs Map-Pack (WotC)  https://steamcommunity.com/sharedfiles/filedetails/?id=1124050097   
-* * For this one, you´ll need to replace some files (again, thanks to RustyDios):
-* * * https://discord.com/channels/590853492084572170/590853874760417302/786723203463774208
-* * * https://steamcommunity.com/workshop/filedetails/discussion/1140305914/2641874742501027600/.  
-*     Doctor Mandarbs Map-Pack (TLE)   https://steamcommunity.com/sharedfiles/filedetails/?id=1536253889     
-*     Operations Unknown: An XCOM 2 Map Mod [WOTC]   https://steamcommunity.com/sharedfiles/filedetails/?id=1602159233 ; no hard crashes as-is    
-
+*     Maps by Vozati [WotC Edition]; no hard crashes as-is    
+*     [WOTC] Waterfowl's Map Pack; no hard crashes as-is         
+*     Even More Maps! [WOTC]; no hard crashes as-is     
+*     Missing Packages Fix - Parcels and Maps Edition; For this one, you´ll need to replace some files (thanks to RustyDios for providing the fix):
+* * https://steamcommunity.com/workshop/filedetails/discussion/1140305914/2641874742501027600/.
+*     Doctor Mandarbs Map-Pack (WotC); For this one, you´ll need to replace some files (again, thanks to RustyDios):
+* *  https://discord.com/channels/590853492084572170/590853874760417302/786723203463774208
+* * https://steamcommunity.com/workshop/filedetails/discussion/1140305914/2641874742501027600/.  
+*     Doctor Mandarbs Map-Pack (TLE); no hard crashes as-is     
+*     Operations Unknown: An XCOM 2 Map Mod [WOTC]; no hard crashes as-is    
 * Eclipsezr's Map Pack runs with LWOTC but the maps themselves are quite buggy - it´s not reccomended to run it with LWOTC due to this. 
 
 TL;DR Don't run map mods with LWotC unless you really know what you are doing **_and_** are willing to deal with bugs coming your way. 
