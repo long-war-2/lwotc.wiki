@@ -138,7 +138,7 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 
 ### Mods that are designed with LWOTC in mind. 
 
-Anything authored by Kiruka in the workshop is made with LWOTC in mind. Keynote examples: 
+**Anything authored by Kiruka in the workshop is made with LWOTC in mind. Keynote examples: **
 
 * Playable Aliens and MEC Troopers ports to LWOTC (these do not require the original versions)
 * Shadow Ops Classes for LWOTC: Full LWOTC integration of Shadow Ops Classes for LW2.
@@ -187,6 +187,13 @@ Anything authored by Kiruka in the workshop is made with LWOTC in mind. Keynote 
 * * Flame Viper - WotC
 * * [WoTC] Muton Harriers (Note: you'll also need Additional Ammo Types for an inventory image.)
 
+**InterventoR has made a metric fuckload of patches for other class and enemy mods to work with LWOTC. The Class changes are reccomended to be run as a whole but the enemy mod and gear patches can run standalone. Overwrite the parent mod folders with those from the BT Mod Collection**
+https://discord.com/channels/590853492084572170/615617695852920845/660948570874052639
+
+The main 3 files are ClassPool Redux (integrates a lot of classes in the LWOTC ecosystem), Expanded Enemies Redux (ditto for enemy mods, mostly fully modular) and Raider Factions Redux (integrates 4th teams like RealityMachina´s Marauders etc.)
+
+* There is considerable work being done to make Raider Factions work with LWotC, currently they will function in your game but require some edits for full playability. See the [#lowtc-modding](https://discord.gg/M9bryfU) channel in the LWotC Discord.Running Faction Anchor and Ai to AI activations is reccomended, but not required. 
+
 ### Mods that are undergoing some testing and/or require some manual changes to work with LWotC
 
 _Stay updated on progress by checking the #modcompatibility and #lwotc-modding channels of the [LWotC Discord](https://discord.gg/7Q7YkB9)_
@@ -210,7 +217,7 @@ _3. Mods that are not compatible yet or are actively being tested and tweaked by
  * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * Allies Unknown - As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably. _Note: This was the case in LW2 as well, it is unlikely to be corrected_
 * Chimera Perk Pack and Classes - _"(May work if you actively splice CPP abilities and/or disable CPP Long War scripts)"_ 
-* There is considerable work being done to make Raider Factions work with LWotC, curently they wil lfunciton in your game but require some edits for full playability. See the [#lowtc-modding](https://discord.gg/M9bryfU) channel in the LWotC Discord.
+
 
 ### Musashi's RPG Overhaul (Updated 2020.03.11)
 
