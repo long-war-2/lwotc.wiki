@@ -1,12 +1,14 @@
 **This is a community-maintained list of mods and how they interact with Long War of the Chosen.**
 
-### General Note:
+## General Note:
 
 **_Mods created for the original Long War 2 will not be compatible unless they are also compatible with WoTC. There is no point in listing all of them as incompatible so we'll focus on the the ones that work. If an LW2 mod is not listed as compatible it is safe to assume that it will not work._**
-
+**_LWOTC is as-is pretty much a stable build (dev 25 at the time of writing). However, modding will nearly always require adjustments on the user end, and that means YOU._**
+**_Rule of thumb for modding LWOTC (and XCOM 2 in general). Read. The. Description. Usually mod authors do bother with explaining the ins and outs of their mods either there or in the Discussions. Only ask questions related to a mod when you can´t find the info there._**
 ***Join the #modcompatibility conversation on the [LWotC Discord](https://discord.gg/7Q7YkB9 ) to get the latest updates.***
+***Join the #lwotc-modding conversation to discuss particular issues with LWOTC-specific mod creation.***
 
-### Testing Tips:
+## Testing Tips:
 * Only mods compatible with WotC can possibly be compatible. If it isn't compatible with WotC it will not work with LWotC. This doesn't mean that vanilla or LW2 specific mods are automatically incompatible, but you do need to test anything not specifically noted as compatible and many will not be.
 * Install [Remove Missing Mods for WotC](https://steamcommunity.com/sharedfiles/filedetails/?id=1127050498) and use it if you need to remove a conflicting mod. There is no 100% guarantee that it will prevent save corruption, but it should allow you to continue testing.
 * Nearly all cosmetic mods and voice packs will work out-of-the-box
@@ -17,44 +19,31 @@
 * The Alternative Mod Laucher sometimes shows "Conflict found for 'X2Action_MoveClimbWall'" and this ClimbWall override is a method that several mods (ABA, MOCX, WWL, ...) use to enable wall climbing animations for units that previously didn't have any. All those mods do exactly the same thing here, so it's not a conflict, it's just redundancy. You can safely ignore it. [From DerBK's Super FAQ](https://steamcommunity.com/sharedfiles/filedetails/?id=1126623381).
 
 
-### Mods Required by LWotC:
+## Mods Required by LWotC:
 
 Subscribe to all the mods in [this Steam Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=1921971985) of required mods before starting your first campaign.
 
-### Suggested Mods from the LWOTC Team ###
+## Suggested Mods from the LWOTC Team
 
 * [WOTC] Stats on New Promotion Screen
-* [WOTC] Additional Icons 
+* [WOTC] Additional Icons (_**Alternatively:**_ [WOTC] Unit Flag Extended)
 * Evac All - WOTC 
 * Gotcha Again
-* TacticalUI Kill Counter
-* Yet Another F1
+* TacticalUI Kill Counter  (_**Alternatively:**_ [WOTC] Tactical UI Kill Counter Redux)
+* Yet Another F1 (and optional addons)
 
 You can easily install these mods by subscribing to [this Steam Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=1878558598)
 
-### Map Mod Compatibility:
-
-**_Most map mods are just not compatible at the moment. It appears that most if not all have been abandoned or are no longer under development. So it is unlikely that they will ever be made compatible._**
-
-The following however are potentially compatible provided specific steps are taken - but this only covers game stability, no objective spawning, etc. So _**expect bugs.**_ 
-*     Maps by Vozati [WotC Edition]  https://steamcommunity.com/sharedfiles/filedetails/?id=1132904326; no hard crashes as-is    
-*     [WOTC] Waterfowl's Map Pack    https://steamcommunity.com/sharedfiles/filedetails/?id=1136169275; no hard crashes as-is         
-*     Even More Maps! [WOTC]         https://steamcommunity.com/sharedfiles/filedetails/?id=1139192059; no hard crashes as-is     
-*     Missing Packages Fix - Parcels and Maps Edition https://steamcommunity.com/sharedfiles/filedetails/?id=1140305914
-* * For this one, you´ll need to replace some files (thanks to RustyDios for providing the fix):
-* * * https://steamcommunity.com/workshop/filedetails/discussion/1140305914/2641874742501027600/.
-*     Doctor Mandarbs Map-Pack (WotC)  https://steamcommunity.com/sharedfiles/filedetails/?id=1124050097   
-* * For this one, you´ll need to replace some files (again, thanks to RustyDios):
-* * * https://discord.com/channels/590853492084572170/590853874760417302/786723203463774208
-* * * https://steamcommunity.com/workshop/filedetails/discussion/1140305914/2641874742501027600/.  
-*     Doctor Mandarbs Map-Pack (TLE)   https://steamcommunity.com/sharedfiles/filedetails/?id=1536253889     
-*     Operations Unknown: An XCOM 2 Map Mod [WOTC]   https://steamcommunity.com/sharedfiles/filedetails/?id=1602159233 ; no hard crashes as-is    
-
-* Eclipsezr's Map Pack runs with LWOTC but the maps themselves are quite buggy - it´s not reccomended to run it with LWOTC due to this. 
-
-TL;DR Don't run map mods with LWotC unless you really know what you are doing **_and_** are willing to deal with bugs coming your way. 
-
-### Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
+### UI addons to the above
+* [WOTC] YAF1 Autopsy Required Extension (Yet Another F1)
+* [WOTC] Core Collection Meta Mod. Adds general bugfixes to the following mods (which do work with LWOTC): 
+* * Overwatch All/Others WotC
+* * (WOTC) UI Mod for Defense/Mobility/Psi
+* * WOTC - Extended Information! - To run this mod, open the mod config menu settings for Extended Information and *disable* anything related to Aim Assist
+* * Turrets Are Cover [WOTC]
+* * [WOTC] Peek From Concealment
+* * [WotC] Peek From Concealment UI Fix
+## Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
 
 **_Don't install these mods, either vanilla or WotC versions_:**
 
@@ -92,11 +81,116 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 * [WOTC] Hero Classes Rebalance 
 * [WoTC] Long war Hero Perk pack 
 * Ammo and Vest Slots [WOTC]
+* Musashi´s Tactical UI mod - Unresolved hard crash when equipping pistol slots in Faction Hero classes. 
 * [WotC] Revival Protocol Fixes
+* Special note on Dedicated Pistol Slot 2.0: partially integrated in LWOTC, but can be made to override LWOTC for the purposes of mod compatibility: 
+Add the following lines to DPS 2.0´s XCOMGame.ini
+`[WOTC_PistolSlot CHDLCRunOrder]`
+`+RunBefore=LongWarOfTheChosen`
+`RunPriorityGroup=RUN_First`
+You should see that only the soldiers with pistol slots templated according to DPS 2.0 have pistol slots. If all of them do and can only equip pistols - LWOTC is still overriding things. 
+
+LWOTC has a particular provision for not overriding mod classes added by other mods from the base game - the above trick can be used to have other mods load instead of LWOTC´s version (e.g. Detailed Soldier Lists), but **_be careful! This is not guaranteed to work without issues._**. Those mods were integrated for a reason rather than just making LWOTC dependent on them. 
+
+
+### Other UI addons which seem compatible (Knight of NSFW, 04.04.21)
+* [WotC] Armory Camera Tweak
+* [WOTC] Better Armory Item Stats
+* [WotC] Better Grappling!
+* [WotC] Bond To Header
+* [WOTC] Color Your Techs
+* [WOTC] Coloured PCS Icon
+* [WOTC] Extended Personnel Info
+* [WOTC] Free Reload Anytime
+* [WOTC] More Target Icons 2020
+* [WOTC] New Target Icons
+* [WotC] No Drop Down Lists With Controller Support
+* [WOTC] Passive Icons Core Collection Edition
+* [WOTC] Show All Class Counts _**or**_ WotC: Show GTS Class Counts
+* [WotC] UI - Colored Ammo Bar
+* [WotC] UI - Colored Weapon Tiers
+* [WotC+Classic] Reliable Smoke
+* Blackmarket Usage
+* Show More Buff Details
+* WotC: Color Coded Bonds
+* [WOTC] Unlimited Ability Icons - Need special handling, check the mod discussions. It might be usable but you need to test it with your load order
+### Map Mod Compatibility:
+
+**_Most map mods are just not compatible at the moment. It appears that most if not all have been abandoned or are no longer under development. So it is unlikely that they will ever be made compatible._**
+
+The following however are potentially compatible provided specific steps are taken - but this only covers game stability, no objective spawning, etc. So _**expect bugs.**_ 
+*     Maps by Vozati [WotC Edition]  https://steamcommunity.com/sharedfiles/filedetails/?id=1132904326; no hard crashes as-is    
+*     [WOTC] Waterfowl's Map Pack    https://steamcommunity.com/sharedfiles/filedetails/?id=1136169275; no hard crashes as-is         
+*     Even More Maps! [WOTC]         https://steamcommunity.com/sharedfiles/filedetails/?id=1139192059; no hard crashes as-is     
+*     Missing Packages Fix - Parcels and Maps Edition https://steamcommunity.com/sharedfiles/filedetails/?id=1140305914
+* * For this one, you´ll need to replace some files (thanks to RustyDios for providing the fix):
+* * * https://steamcommunity.com/workshop/filedetails/discussion/1140305914/2641874742501027600/.
+*     Doctor Mandarbs Map-Pack (WotC)  https://steamcommunity.com/sharedfiles/filedetails/?id=1124050097   
+* * For this one, you´ll need to replace some files (again, thanks to RustyDios):
+* * * https://discord.com/channels/590853492084572170/590853874760417302/786723203463774208
+* * * https://steamcommunity.com/workshop/filedetails/discussion/1140305914/2641874742501027600/.  
+*     Doctor Mandarbs Map-Pack (TLE)   https://steamcommunity.com/sharedfiles/filedetails/?id=1536253889     
+*     Operations Unknown: An XCOM 2 Map Mod [WOTC]   https://steamcommunity.com/sharedfiles/filedetails/?id=1602159233 ; no hard crashes as-is    
+
+* Eclipsezr's Map Pack runs with LWOTC but the maps themselves are quite buggy - it´s not reccomended to run it with LWOTC due to this. 
+
+TL;DR Don't run map mods with LWotC unless you really know what you are doing **_and_** are willing to deal with bugs coming your way. 
+
+### Mods that are designed with LWOTC in mind. 
+
+Anything authored by Kiruka in the workshop is made with LWOTC in mind. Keynote examples: 
+
+* Playable Aliens and MEC Troopers ports to LWOTC (these do not require the original versions)
+* Shadow Ops Classes for LWOTC: Full LWOTC integration of Shadow Ops Classes for LW2.
+* Mod Jam: A pretty intensive compatibility patch for several WOTC mods. Designed to be modular in mind but there is some interplay between the mods it makes compatible. **_READ. THE. DESCRIPTION. AND. DISCUSSIONS_**. Easiest way to run Mod Jam is to subscribe to Sgt. Hobo´s collection (Arubiano in the LWOTC discord) which includes all requirements for Mod Jam (https://steamcommunity.com/sharedfiles/filedetails/?id=2299170518&searchtext=mod+jam). Mod Jam includes integration for the following: (as of 04.04.21)
+* * [WOTC] Bayonets by Iridar
+* * [WOTC] Iridar's SPARK Arsenal 3.0
+* * [WOTC] Iridar's Underbarrel Attachments
+* * [WOTC] Rocket Launchers 2.0 -_**THIS MOD WILL REQUIRE YOU TO DISABLE LWOTC´S ABILITY ICON COSTS OR FLECHE WILL MAKE YOUR GAME CRASH. WARNING ISSUED. **_
+* * * Disable LWOTC´s integrated ability color HUD in LWOverhaul.ini and select "Use Base Game Ability Hud" in the in game options:
+`[LW_Overhaul.LWTemplateMods]`
+`USE_ACTION_ICON_COLORS=FALSE`
+* * [WoTC]ADVENT Sniper
+* * [WoTC]ADVENT Duelist
+* * [WOTC] Advent Psi Ops
+* * [WoTC] Pathfinders
+* * Additional Ammo Types
+* * Immolator + Chemthrower Abilities
+* * [WOTC] Immolator Overhaul
+* * Bitterfrost Protocol (Note: this one's changes in particular are very reliant on Advent Cryo Priest Standalone. Be sure to run them together. A Better DLC can be used instead of Advent Cryo Priest Standalone if you want.)
+* * [WOTC] System Infiltration 2.2
+* * [WOTC] Spart's Standalone Sawed-Off Shotgun
+* * [WOTC] Celatid Alien
+* * [WOTC] Jet Packs
+* * Jump Jets
+* * True Primary Secondaries [BETA]
+* * [WOTC] Dual Wielded Pistols 2.0
+* * Dual Wield Melee
+* * WotC Ballistic Shields
+* * [WOTC] Bio Division 2.0
+* * Ability To Slot Reassignment
+* * Additional Vest Types (Note: you'll also need [WOTC] Bstar's Perk Pack for abilities.)
+* * [WOTC] Corrosive Rounds
+* * Explosives Destroy Corpses
+* * XCOM Psionics Overhaul V3 (Note: you'll also need Mitzruti's Perk Pack, its DLC Extension, [WOTC] More Psi Abilities and [WOTC] Stormrider Class to complete the Psion Tree. The Stormrider's class itself can be disabled if you don't want to use it.)
+* * [WotC] EU Psi Armor
+* * SPARK Launchers Redux
+* * Advent Cryo Priest Standalone (Note: this one's changes in particular are very reliant on Bitterfrost Protocol. Be sure to run them together.)
+* * [WOTC] Iridar's LW2 Laser and Coil Weapons - Assets (Note: you do not need to sub to any of the mentioned requirements in that mod's description that you didn't already have before. Mod Jam handles the creating and editing of the templates.)
+* * [WOTC] Playable Titan Armor
+* * [WoTC] Custodian Pack (Note: you'll also need Mitzruti's Perk Pack, its DLC Extension, [WOTC] Extended Perk Pack and [WOTC] Shadow Ops Perk Pack for abilities. You can disable the Shadow Ops classes if you don't want to use them, or get my LWOTC version if you do want to use them.)
+* * [WOTC] Iridar's Autopistol Overhaul
+* * [WOTC] Gun Raise Animation
+* * [WoTC] Purge Priests (Note: you'll also need [WOTC] Extended Perk Pack and a recent Dev Build of Long War of the Chosen for abilities.)
+* * Scouting Protocol WOTC
+* * ADVENT Warlock - WotC (Note: you'll also need Mitzruti's Perk Pack for abilities.)
+* * Flame Viper - WotC
+* * [WoTC] Muton Harriers (Note: you'll also need Additional Ammo Types for an inventory image.)
 
 ### Mods that are undergoing some testing and/or require some manual changes to work with LWotC
 
 _Stay updated on progress by checking the #modcompatibility and #lwotc-modding channels of the [LWotC Discord](https://discord.gg/7Q7YkB9)_
+
 
 _There are three types of mods listed below:_
 
@@ -107,19 +201,15 @@ _2. Mods that work but have minor issues that would need to be fixed by the orig
 _3. Mods that are not compatible yet or are actively being tested and tweaked by the community_
 
  * WOTC Cost-Based Ability Colours - mod functions, but causes some icons to be blank. Note: LW2 includes a similar functionality that conflicts with this mod. Open the Options > Abilities menu and check the "Use Base-Game Tactical Ability HUD" box, so that this mod's icons can work. Also note that this mod is often sited as the cause of the "Geoscape Lag" bug. So use at your own risk (Clibanarius edit: Changed XcomLW_Overhaul.ini's USE_ACTION_ICON_COLORS to FALSE and now black icons are gone and CBAC looks fine.)
-* [WOTC] Unlimited Ability Icons - Ditto. The same info and warnings apply to this mod as well. It might be usable but you need to test it with your load order
+
  * Grimy's loot mod (WOTC) - item spawn rate not working as intended. Only will drop conventional-grade weapons by default right now. _Note: spawn rate can be adjusted in config file_
  * Quicker Start - Correctly skips Gatecrasher, but soldiers will not be awarded XP
- * Commander's Choice WOTC - Don't promote Rookies from the Mission screen, go to the armory instead.
  * Drone Reveal Animation - Activation effects remain suspended in the air after the drone goes through the animation
  * Don't unequip - It seems to work sometime, but soldiers still unequip in a few occasions.
  * [WotC] I am the commander here - You need to turn on the 'xLWOTC' option in *workshop\content\68500\1129770962\Config\XComImTheCommanderHere.ini*.
-* Yet Another F1 - _Note: It works but it is suggested hat you run Show More Buff Details with it_
  * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * Allies Unknown - As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably. _Note: This was the case in LW2 as well, it is unlikely to be corrected_
-* Shadow Ops LW2 Class Pack - Requires a patch provided by Favid which is located in the Shadowops Discord channel https://discord.gg/MtzptKH. Also: "The juggernaut class won't be able to use the gauntlet out of the box, so check XComClassData.ini in the lwotc_shadowopsperkpack and under the juggernaut class there's a note saying that "gauntlet" may become "gauntlet_lw" in a future version - that version appears to be now so just change "gauntlet" to "lw_gauntlet" (seems to be how its referred to in lwotc files anyway) and all should be good."_@Nayrz_
 * Chimera Perk Pack and Classes - _"(May work if you actively splice CPP abilities and/or disable CPP Long War scripts)"_ 
-* Extended Information - Open the mod config menu settings for Extended Information and *disable* anything related to Aim Assist
 * There is considerable work being done to make Raider Factions work with LWotC, curently they wil lfunciton in your game but require some edits for full playability. See the [#lowtc-modding](https://discord.gg/M9bryfU) channel in the LWotC Discord.
 
 ### Musashi's RPG Overhaul (Updated 2020.03.11)
