@@ -16,7 +16,7 @@
 ## Testing Tips:
 * Only mods compatible with WotC can possibly be compatible. If it isn't compatible with WotC it will not work with LWotC. This doesn't mean that vanilla or LW2 specific mods are automatically incompatible, but you do need to test anything not specifically noted as compatible and many will not be.
 * Install [Remove Missing Mods for WotC](https://steamcommunity.com/sharedfiles/filedetails/?id=1127050498) and use it if you need to remove a conflicting mod. There is no 100% guarantee that it will prevent save corruption, but it should allow you to continue testing.
-* Nearly all cosmetic mods and voice packs will work out-of-the-box
+* Nearly all cosmetic mods and voice packs will work out-of-the-box, unless they also add other content such as missions, characters, etc. A way to check this is in the file contents: if the mod contains only an XComContent.ini besides XcomGame, XCOMEngine, and XComEditor.ini (1kb each), it´s likely safe. 
 * War of the Chosen was released on August 29th, 2017 if a mod has not been updated since that date, and it is not specifically identified in the description or comments as “works with WotC” it is a safe bet that that mod will not be compatible.
 * Remember that even mods compatible with LWotC can, and do, conflict with each other. So don't assume that just because you are having issues with a mod that LWotC is to blame.
 * The Alternative Mod Laucher sometimes shows "Conflict found for 'X2Action_MoveClimbWall'" and this ClimbWall override is a method that several mods (ABA, MOCX, WWL, ...) use to enable wall climbing animations for units that previously didn't have any. All those mods do exactly the same thing here, so it's not a conflict, it's just redundancy. You can safely ignore it. [From DerBK's Super FAQ](https://steamcommunity.com/sharedfiles/filedetails/?id=1126623381).
@@ -83,8 +83,8 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 * Show Infiltration percentage in Squad Select
 * Simple Red Fog
 * Skulljack Feedback Fix
-* SWR Hidden Potential 
-* SWR Not Created Equal
+* SWR Hidden Potential , and ANYTHING ADDING HIDDEN POTENTIAL
+* SWR Not Created Equal, and ANYTHING ADDING NCE
 * Working Scientists
 * [WOTC] New Promotion Screen By Default
 * [WOTC] Tempest Combat
@@ -95,6 +95,7 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 * [WOTC] Hero Classes Rebalance 
 * [WoTC] Long war Hero Perk pack 
 * Ammo and Vest Slots [WOTC]
+* [WOTC] Fair Lost Targeting
 * Musashi´s Tactical UI mod - Unresolved hard crash when equipping pistol slots in Faction Hero classes. 
 * [WotC] Revival Protocol Fixes
 * Special note on Dedicated Pistol Slot 2.0: partially integrated in LWOTC, but can be made to override LWOTC for the purposes of mod compatibility: 
@@ -227,6 +228,15 @@ _3. Mods that are not compatible yet or are actively being tested and tweaked by
  * [WotC] I am the commander here - You need to turn on the 'xLWOTC' option in *workshop\content\68500\1129770962\Config\XComImTheCommanderHere.ini*.
  * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * Allies Unknown - As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably. _Note: This was the case in LW2 as well, it is unlikely to be corrected_
+* * * Allies Unknown Species Mod: Asari
+* * * Allies Unknown Species Mod: Krogans
+* * * Allies Unknown Species Mod: Quarians
+* * * Allies Unknown Species Mod: Rogue ADVENT Hybrids
+* * * Allies Unknown Species Mod: Salarians
+* * * Allies Unknown Species Mod: Turians
+* * * Allies Unknown Species Mod: Twi'leks
+* * * Allies Unknown Species(?) Mod: HK-Series Droids
+* * * Allies Unknown: War or the Chosen Edition
 * Chimera Perk Pack and Classes - _"(May work if you actively splice CPP abilities and/or disable CPP Long War scripts)"_ 
 
 
@@ -234,44 +244,42 @@ _3. Mods that are not compatible yet or are actively being tested and tweaked by
 
 There is a fair amount of playtesting underway. However, there are incompatibilities due to the integration of New Promotion Screen By Default (NPSBD) and [WOTC] Detailed Soldier Lists (DSL) into both mods. A switch has been added to prevent the conflict with NPSBD but it doesn't address the GeoScape lag issue. There are some conversations occurring about potential fixes on the modding Discords. Be patient.
 
+### LWotC Incompatible Mods:
+* Sensor Fences - HARD CRASH AFTER MISSION END IF A FENCE IS BROKEN. USE AT YOUR OWN RISK. 
+* Additional Mission Types Redux: missions are not set up for LWOTC interaction. 
+* [WOTC] Dedicated Pistol Slot: use the 2.0 version and read  the notes above. 
+* [WOTC] LW2 Primary Secondaries - use True Primary Secondaries instead. 
+* Primary Secondaries - idem.
+* ANYTHING involving breakthroughs (they are disabled in LWOTC)
+* After max level advancement - has issues with soldiers at rank 8. 
+* Playable XCOM 2 Aliens (added 2019.09.27) - use Kiruka´s version. 
+* Sabotage Covert Action Rebalance    - LWOTC already does this. 
+* Covert Action Missions - it will cause your soldiers to be stuck in the limbo if you miss the infiltration timer, as they are not set  up for LWOTC. Adding these to the Quick Launch list (XComLW_InfiltrationSettings.ini). Note all these missions can break LWOTC economy hard since they won´t be regulated by the Alien Activity system. Use at own discretion. 
+
+`[LW_Overhaul.XComGameState_LWSquadManager]`
+
+`+NonInfiltrationMissions="missionname"`
+* Any mod adding classes is likely "compatible" but won´t be set up for LWOTC so performance can be inconsistent. Your mileage may vary. 
 ### LWotC Compatible Mods: 
 
 _If a mod is on this list someone has tested it with LWotC and is confident enough to claim that they are compatible. Nothing in modding can ever be 100% accurate for every circumstance and load order, but installing these mods is probably a safe bet if you bear in mind that LWotC is still in Beta._
 
 (updated 2019/12/30 - Deacon Ivory)
 
-* (AL) APEX LEGENDS: Wraith [WOTC]                                                                 
-* (AO) ASCENDANT ONE - Hebe's Outfit [WOTC]                                                        
-* (B:R) BLACKLIGHT: RETRIBUTION -  Artemis's Gear [WOTC]                                           
-* (B:R) BLACKLIGHT: RETRIBUTION -  Heavy Trooper's Gear [WOTC]                                     
-* (B:R) BLACKLIGHT: RETRIBUTION -  Seal's Gear [WOTC]                                              
-* (B:R) BLACKLIGHT: RETRIBUTION - Female Soldier Customization Pack [WOTC]                         
-* (B:R) BLACKLIGHT: RETRIBUTION - Sniper's Gear [WOTC]                                             
-* (BF4) BATTLEFIELD 4: Hannah's Gear [WOTC]                                                        
+* (AL) APEX LEGENDS: Wraith [WOTC]                                                                                              
 * (WOTC) Zip Mode Combat Protocol Camera Fix
 * (WOTC+TLP) Plasma Fan Fire Fix
 * [WOTC] Additional Icons
 * [WOTC] Additional Soldier Console Commands
-* [WOTC] Advent Flashlights
-* [WotC] ADVENT MEC for SPARK                                                                      
+* [WOTC] Advent Flashlights                                                                
 * [WotC] Armory Camera Tweak                                                                       
 * [WOTC] Better Repeater                                                                                      
-* [WotC] Bond To Header
-* [WotC] Call of Duty: Black Ops III :: Helmets + Uniforms                                         
-* [WotC] Call of Duty: Black Ops III :: Weapon Pack - Assets                                       
-* [WotC] Call of Duty: Black Ops III :: Weapon Pack - Main Module                                  
-* [WotC] Call of Duty: Infinite Warfare :: Weapon Pack - Assets                                    
-* [WotC] Call of Duty: Infinite Warfare :: Weapon Pack - Main Module                               
+* [WotC] Bond To Header                          
 * [WOTC] Cinematic Rapid Fire (and other abilities)
 * [WOTC] Civilians Revamped
-* [WotC] CoD: Black Ops III :: Shared Assets                                                       
-* [WOTC] Dedicated Pistol Slot (Supports LW2 Secondary Weapons, Autopistols Overhaul and Primary Secondaries)
-* [WotC] EU Psi Armor                                                                              
-* [WotC] EW MEC Ports                                                                              
 * [WOTC] Extended Perk Pack
 * [WOTC] Extended Personnel Info
-* [WOTC] Facility Clearing UI Indicator Fix                                                        
-* [WOTC] Fair Lost Targeting
+* [WOTC] Facility Clearing UI Indicator Fix                                                    
 * [WOTC] Faster Reload Animations
 * [WOTC] Free Reload Anytime                                                                       
 * [WOTC] Gene Mods
@@ -280,159 +288,91 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * [WOTC] Hand to Hand Abilities
 * [WOTC] Helmet Glass Fix Complete Edition                                                         
 * [WOTC] Hours Instead of Days
-* [WOTC] Instant Loot
-* [WotC] Insurgency: Sandstorm :: Weapon Pack - Assets                                             
-* [WotC] Insurgency: Sandstorm :: Weapon Pack - Main Module                                        
+* [WOTC] Instant Loot                                
 * [WOTC] Invisible Parts For Hero Units                                                            
-* [WOTC] Iridar's Akimbo Class
 * [WOTC] Iridar's Weapon Skin Replacer
 * [WOTC] Less Overwatch Lock Ups!                                                                  
 * [WOTC] LifetimeStats
 * [WOTC] Loot Mind Control
-* [WOTC] LW2 Primary Secondaries
-* [WOTC] Mechatronic Warfare: Total SPARK Overhaul
-* [WotC] Melee Weapon Breakthrough
-* [WotC] MGS4: Guns of the Patriots :: Haven Trooper Armor                                         
-* [WotC] MGSV: TPP / MGO3 :: Scout Uniforms                                                        
-* [WotC] MGSV: TPP :: Diamond Dogs Uniforms                                                        
-* [WotC] MGSV: TPP :: DLC Sneaking Suits + Extras                                                  
-* [WotC] MGSV: TPP :: Enforcer + Battle Armors                                                     
+* [WOTC] Mechatronic Warfare: Total SPARK Overhaul - Note some conflicts with Mod Jam                                            
 * [WOTC] Military Camouflage Patterns
-* [WOTC] Mod Config Menu
 * [WOTC] Modify Continent Bonus                                                                    
 * [WOTC] New Target Icons                                                                          
 * [WOTC] Numeric Health Display
 * [WOTC] Passive Icons
 * [WOTC] Peek From Concealment
-* [WOTC] Peek From Concealment UI Fix
-* [WOTC] Playable Titan Armor                                                                      
+* [WOTC] Peek From Concealment UI Fix                                                              
 * [WOTC] Quick Soldier Info
 * [WOTC] Random Soldier Info Mod                                                                   
 * [WotC] Resident Evil: Hunk's Outfit                                                              
 * [WotC] Resistance Firearms - Assets                                                              
 * [WotC] Resistance Firearms - Attachments                                                         
 * [WotC] Resistance Firearms - Main Module                                                         
-* [WOTC] Revert Overwatch Rules Change
-* [WOTC] Robotic Spectre
-* [WOTC] SECTION 9: CUSTOMIZATION PACK #1                                                          
+* [WOTC] Robotic Spectre                                              
 * [WOTC] Shadow Ops Perk Pack
 * [WOTC] Stats on New Promotion Screen                                                             
-* [WOTC] System Infiltration 2.0
 * [WOTC] Titanfall Sparks                                                                          
-* [WOTC] TLP Conventional Weapons with Vanilla Attachments                                         
-* [WOTC] TLP Magnetic Weapons with Laser Attachments                                               
-* [WOTC] TLP Plasma Weapons with Visual Attachments                                                
-* [WOTC] TLP Tier Replacer with Visual Upgrades                                                    
+* [WOTC] TLP Conventional Weapons with Vanilla Attachments        - note these won´t be balanced for LWOTC!                                  
+* [WOTC] TLP Magnetic Weapons with Laser Attachments  - note these won´t be balanced for LWOTC!                                              
+* [WOTC] TLP Plasma Weapons with Visual Attachments  - note these won´t be balanced for LWOTC!                                               
+* [WOTC] TLP Tier Replacer with Visual Upgrades - note these won´t be balanced for LWOTC!                                                   
 * [WOTC] Weapon Skin Replacer Configuration                                                        
 * [WOTC] XCom Scamper
 * [WotC][LWotC] Global Weapon Stat Changer
-* [WOTC]EC Map Expansion (added 2019.09.27)
 * [WotC+Classic] Reliable Smoke
 * [WOTC+Classic] TacticalUI KillCounter
 * [WOTC+TLP] Remove Rizzo
 * Add Part Names
-* Additional Mission Types Redux
-* After max level advancement
-* Allies Unknown Species Mod: Asari
-* Allies Unknown Species Mod: Krogans
-* Allies Unknown Species Mod: Quarians
-* Allies Unknown Species Mod: Rogue ADVENT Hybrids
-* Allies Unknown Species Mod: Salarians
-* Allies Unknown Species Mod: Turians
-* Allies Unknown Species Mod: Twi'leks
-* Allies Unknown Species(?) Mod: HK-Series Droids
-* Allies Unknown: War or the Chosen Edition
 * Ammo Pocket Fix
-* Annette Voice Pack (French Accent)
-* Arms and Shoulders
-* Arms and Shoulders: Asymmetric Arms
-* Arms and Shoulders: Cross-Tier
-* Ballistic shields
 * Better Debug Camera (Unofficial WOTC Version)
-* Better Second Wave Mod Support
 * Black Market Usage
-* Bondmates with More Benefits
+* Bondmates with More Benefits - note this will cause your Phantom and Shadow soldiers to break concealment if they fire upon enemies attacking bondmates. 
 * Buildable Geths
-* Calmer Colors - Armor
-* Calmer Colors - Eyes
-* Calmer Colors - Hair
 * Cannon Animation Redux
-* Capnbubs Accessories Pack
 * Clean Camera Angles Fix      
 * Clean Cinematic
-* COD Advanced Warfare Lennox/Ash Voice Pack - WTR
-* CoD: MW2 :: Simon 'Ghost' Riley's Balaclava + Headgear
-* CoD4: MWR - 'All Ghillied Up' Uniforms
-* CoD4: MWR SAS Uniforms
-* CoDG: The Ghosts' Balaclavas + Headgear
-* Commander's Choice [WOTC & Vanilla]
+* Commander's Choice [WOTC & Vanilla] - don´t promote soldiers from the post-mission menu. 
 * Cosmetic Katana Pack
 * Cost Based Ability Colors - Requires editing LWotC's XComLW_Overhaul.ini. Set USE_ACTION_ICON_COLORS=FALSE
-* Covert Action Missions
-* Custom Bandanas - Armour Colours/Pattern
-* Custom Face Paints
 * Custom Soldiers Evac Zone Fix
-* Custom Tattoos and Patterns
 * DFHP_WOTC
 * Disable any class
 * Disable More VO
-* DLC Breakthroughs Support
-* Dor's Helmets
-* Drimakus War Gear
 * Drone Reveal Animation
-* Eldritch Facepaints v1.2
-* Empty Names (fixed)
-* Empty Names [WOTC]
-* Empty WOTC Deco Slots for XCOM Soldiers
 * Evac All WotC
-* Extract Corpses WOTC
-* Faces of XCOM
+* Extract Corpses WOTC - This unbalances the game, HARD. 
 * Flamer mod 2
-* Free The Hood - WOTC
 * Gravely Wounded Scars
 * Grey Smoke Grenade
 * Grim Style Armor
-* Grimy's Loot Mod WOTC
+* Grimy's Loot Mod WOTC - Use InterventoR´s patches listed above. 
 * Hack Plus - WOTC
-* Historical Camo Pack
 * Hush Little Chosen
 * Improved Camera Updated WotC       
 * Ink and paint
 * Instant Avenger Menus - WOTC
 * iSky Big LW2 Name Mod
 * Less overwatch lockups
-* Long War Voices
 * LOS Preview Ability
 * Make Heals Persist
 * Missing FX Packages Fix + Resource
 * Moddable DLC Weapons
-* More Breakthroughs
 * More Cities
 * More Mission SitReps
 * More Nations and Names WotC
 * More Points Of Interest (WOTC)
 * More Resistance Order pages
-* Multiple Covert Actions
+* Multiple Covert Actions - Needs new game
 * Narrative Control
-* No Drop-down Lists
+* No Drop-down Lists With Controller Support
 * No Reveal Cinematics
 * Numeric Health Display
-* One Million Colours
-* One Million Colours Plugin For WOTC
-* One Million SPARK Colours
 * Overwatch All/others
 * Peek From Concealment UI Fix (REQUIRES Gotcha Again to function)
-* Perfect Information
-* Playable XCOM 2 Aliens (added 2019.09.27)
-* Primary Secondaries
 * Recruit Multiple Heroes From All
 * Reliable Ever Vigilant
 * Remove Missing Mods for WotC
 * Reward Decks Refresher
-* Sabotage Covert Action Rebalance         
-* SECTION 9: MOTOKO PACK [WOTC]        
-* SECTION 9: SAITO PACK    
-* Sensor Fences
 * Show Health Values
 * Show More Buff Details
 * SIGINT Soldier Nicknames
@@ -447,20 +387,8 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * Spart's ResistanceBashes                                                                         
 * Still Stop Wasting My Time
 * Stop Wasting My Time - WotC
-* Stronger Templar Parry
 * SWR Full Crew Avenger WotC
-* [WOTC+Classic] TacticalUI KillCounter
-* TITANFALL 2: Blisk's Gear [WOTC]                                                                 
-* TITANFALL 2: BT-7274/Monarch Gear [WOTC]                                                         
-* TITANFALL 2: Cooper/Lastimosa Gear [WOTC]                                                        
-* TITANFALL 2: Grapple Pilot Gear [WOTC]                                                           
-* TITANFALL 2: Holographic Decoy Pilot Gear [WOTC]                                                 
-* TITANFALL 2: Northstar Gear [WOTC]                                                               
-* TITANFALL 2: Ronin Gear [WOTC]                                                                   
-* TITANFALL 2: Scorch Gear [WOTC]                                                                  
-* TITANFALL 2: Viper Gear (WotC)
-* Titanfall Gear
-* Titanfall Male to Female Armor Swap
+* [WOTC+Classic] TacticalUI KillCounter - use RustyDios version is reccomended [WOTC] Tactical UI Kill Counter Redux
 * Tower Detection Fix [WOTC]
 * Turrets Are Cover [WOTC]
 * Unrestricted Customization WOTC
@@ -470,42 +398,20 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * Warden Gear [WOTC Now Friednly]
 * Wear Armour On Avenger
 * WOTC - Configurable Headshots
-* WOTC Advent Flashlights
-* WotC Ballistic Shields
 * WOTC dropship naration blackscreen fix
 * WotC Enhanced AoE Preview
-* WOTC Extended Information
-* WOTC Extended Personnel Info
-* WOTC Facility Clearing UI Indicator Fix
-* WOTC Fair Lost Targeting
-* WOTC Female Hair Pack
 * WOTC Flawless
 * WOTC Katana Pack Reloaded
-* WOTC Loot Mind Control
-* WOTC Male Hair Pack
 * WotC Mod Everything Reloaded
 * WOTC New Heads Pack
-* WOTC New Target Icons
-* WOTC Nice Mission Debriefing
-* WOTC Robotic Spectre
 * WOTC Save Games Delete All Option
 * WOTC Show Health Values
 * WotC Stealth Overhaul
 * WotC Tactical Suppressors
 * WotC: Color Coded Bonds
-* wotc: robojumper's Squad Select
-* XCOM EU/EW Ports T1 Armor
-* XCOM EU/EW Ports T2 Armor
-* XCOM EU/EW Ports T3 Armor
-* XCOM Old War Heros Voicepack
-* XXL Tattoo Pack - War of the Chosen
-* XXL Tattoo War of the Chosen
 * Yet Another F1
 * More Cities WotC
-* WOTC Mechatronic Warfare: Spark Overhaul
 * [WOTC] Civilians Revamped
-* WotC Mod Everything Reloaded
-* Show More Buff Details
 * WotC: Show GTS Class Counts 
 
 ### User Requests (a.k.a. Community Wish-list)
@@ -514,7 +420,6 @@ _Mods that are commonly requested. Feel free to subscribe to them and test them 
 * More Resistance Ops
 * WOTC Electrical Damage Consistency
 * Cross Weapon Training
-* [WOTC][WIP] Rocket Launchers by Iridar
 * [WOTC] Disposable Rocket Launchers
 * [WOTC] Soldier Development
 * Mod Achievement System
@@ -522,15 +427,8 @@ _Mods that are commonly requested. Feel free to subscribe to them and test them 
 * [WOTC] Spart's Standalone Multipurpose Combat Rifles_ - Note: visual changes only, damages are the same as default weapons of same type.
 * No rank up throttling
 * [WOTC] SPARK Repair Fix
-* [WotC] Strip Weapon Upgrades and Customization
-* A Better ADVENT: War of the Chosen
-* A Better Chosen
-* A Better Militia
-* ABA: Better Missions PLUS
 * Facilities+
 * Metal Over Flesh: Redux
-* Primary Secondaries
-* [WOTC] Iridar's Akimbo Class
 * [WotC] Mission Overhaul: Core
 * [WotC] Mission Overhaul: Mercury
 * [WOTC] The Hive
