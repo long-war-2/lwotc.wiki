@@ -228,6 +228,7 @@ _3. Mods that are not compatible yet or are actively being tested and tweaked by
  * [WotC] I am the commander here - You need to turn on the 'xLWOTC' option in *workshop\content\68500\1129770962\Config\XComImTheCommanderHere.ini*.
  * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * Allies Unknown - As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably. _Note: This was the case in LW2 as well, it is unlikely to be corrected_
+18.04.2021, Knight of NSFW: I have noticed this happens only with specific Resistance Orders (e.g. Alien Defector, Xenomedicine). Bigger issue is that it offers free resistance operations at no cost (since there is no tied Chosen for an ambush)
 * * * Allies Unknown Species Mod: Asari
 * * * Allies Unknown Species Mod: Krogans
 * * * Allies Unknown Species Mod: Quarians
