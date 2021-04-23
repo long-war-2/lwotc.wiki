@@ -256,6 +256,7 @@ There is a fair amount of playtesting underway. However, there are incompatibili
 * Playable XCOM 2 Aliens (added 2019.09.27) - use Kiruka´s version. 
 * Sabotage Covert Action Rebalance    - LWOTC already does this. 
 * Covert Action Missions - it will cause your soldiers to be stuck in the limbo if you miss the infiltration timer, as they are not set  up for LWOTC. Adding these to the Quick Launch list (XComLW_InfiltrationSettings.ini). Note all these missions can break LWOTC economy hard since they won´t be regulated by the Alien Activity system. Use at own discretion. 
+* Rising Tides: The Program - Seems to cause a CTD when launching a new mission from the globe map.
 
 `[LW_Overhaul.XComGameState_LWSquadManager]`
 
