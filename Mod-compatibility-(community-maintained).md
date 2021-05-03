@@ -67,7 +67,6 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 * Detailed Soldier Lists
 * Dragonpunk: Second Wave Plus
 * EU Aim Rolls
-* Explosions Destroy Corpses
 * Increased Cover Bonus (WotC)
 * Long War 2
 * Long War Alien Pack
