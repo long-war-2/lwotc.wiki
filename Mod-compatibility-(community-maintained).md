@@ -204,9 +204,8 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 **InterventoR has made a metric fuckload of patches for other class and enemy mods to work with LWOTC. The Class changes are reccomended to be run as a whole but the enemy mod and gear patches can run standalone. Overwrite the parent mod folders with those from the BT Mod Collection**
 https://discord.com/channels/590853492084572170/615617695852920845/660948570874052639
 
-The main 3 files are ClassPool Redux (integrates a lot of classes in the LWOTC ecosystem), Expanded Enemies Redux (ditto for enemy mods, mostly fully modular) and Raider Factions Redux (integrates 4th teams like RealityMachina´s Marauders etc.)
-
-* There is considerable work being done to make Raider Factions work with LWotC, currently they will function in your game but require some edits for full playability. See the [#lowtc-modding](https://discord.gg/M9bryfU) channel in the LWotC Discord.Running Faction Anchor and Ai to AI activations is reccomended, but not required. 
+The main 3 files are ClassPool Redux (integrates a lot of classes in the LWOTC ecosystem), Expanded Enemies Redux (ditto for enemy mods, mostly fully modular) and Raider Factions Redux (integrates 4th faction raider teams like RealityMachina´s Marauders, PumaTheGreat´s GOP operatives or SCP MTFs etc.)
+* Running Faction Anchor and Ai to AI activations is reccomended, but not required. 
 
 ### Mods that are undergoing some testing and/or require some manual changes to work with LWotC
 
