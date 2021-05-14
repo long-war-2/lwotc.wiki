@@ -153,6 +153,7 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 
 * Playable Aliens and MEC Troopers ports to LWOTC (these do not require the original versions)
 * Shadow Ops Classes for LWOTC: Full LWOTC integration of Shadow Ops Classes for LW2.
+* Buildable Units for LWOTC - this will be required for some functionality of Mod Jam such as Advent Psiops or Celatid Turret buildable version, but otherwise is not required for the base enemy/item compatibility.  
 * Mod Jam: A pretty intensive compatibility patch for several WOTC mods. Designed to be modular in mind but there is some interplay between the mods it makes compatible. **_READ. THE. DESCRIPTION. AND. DISCUSSIONS_**. Easiest way to run Mod Jam is to subscribe to Sgt. Hobo´s collection (Arubiano in the LWOTC discord) which includes all requirements for Mod Jam (https://steamcommunity.com/sharedfiles/filedetails/?id=2299170518&searchtext=mod+jam). Mod Jam includes integration for the following: (as of 04.04.21)
 * * [WOTC] Bayonets by Iridar
 * * [WOTC] Iridar's SPARK Arsenal 3.0
@@ -197,6 +198,8 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 * * ADVENT Warlock - WotC (Note: you'll also need Mitzruti's Perk Pack for abilities.)
 * * Flame Viper - WotC
 * * [WoTC] Muton Harriers (Note: you'll also need Additional Ammo Types for an inventory image.)
+* * [WOTC] Advent Medic (Note: you'll also need [WOTC] Extended Perk Pack and [WOTC] Shadow Ops Perk Pack for abilities.)
+* * [WotC] Gene Mods (Note: you'll also need Mitzruti's Perk Pack, [WOTC] Shadow Ops Perk Pack, [WOTC]Bstar's Perk Pack, Flame Viper - WotC, [WOTC] Celatid Alien, and [WOTC] Bio Division 2.0 for more Gene Mods, abilities, corpses and autopsies.)
 
 **InterventoR has made a metric fuckload of patches for other class and enemy mods to work with LWOTC. The Class changes are reccomended to be run as a whole but the enemy mod and gear patches can run standalone. Overwrite the parent mod folders with those from the BT Mod Collection**
 https://discord.com/channels/590853492084572170/615617695852920845/660948570874052639
