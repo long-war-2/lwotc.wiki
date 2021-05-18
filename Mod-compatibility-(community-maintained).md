@@ -88,6 +88,7 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 * [WOTC] New Promotion Screen By Default
 * [WOTC] Tempest Combat
 * [WOTC] Supreme Focus 
+* [WOTC] Ballistic shields - Currently integrated in dev 26.1 and higher. If you use a class with shields from mods (e.g. Hoplite), you do not need this mod but do need https://steamcommunity.com/sharedfiles/filedetails/?id=1428985327 to fix the animations. 
 * [WOTC] Skillful Skirmishing 
 * [WOTC] Not Enough Skirmishing 
 * Templar Reflect on Parry 
@@ -178,7 +179,6 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 * * True Primary Secondaries [BETA]
 * * [WOTC] Dual Wielded Pistols 2.0
 * * Dual Wield Melee
-* * WotC Ballistic Shields
 * * [WOTC] Bio Division 2.0
 * * Ability To Slot Reassignment
 * * Additional Vest Types (Note: you'll also need [WOTC] Bstar's Perk Pack for abilities.)
