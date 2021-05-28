@@ -44,11 +44,9 @@ To get going with the mod, just follow the installation steps below. If you run 
 
  8. You can now exit and enable all other mods, consider subscribing to the [recommended list of LWOTC mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1878558598) for a better experience.
 
- 9. When starting a new campaign, be sure to select the Enable Chosen second wave option (available via the Advanced Options button) if you want to play with the Chosen enabled. When enabled, they won't appear in the game until you reach force level 5 (very end of April/beginning of May typically).
+ 9. If you get an "Enable Tutorial?" pop-up, click "Disable Tutorial". **Doing otherwise will enable the Tutorial, which will brick your campaign**.
 
- 10. If you get an "Enable Tutorial?" pop-up, click "Disable Tutorial". **Doing otherwise will enable the Tutorial, which will brick your campaign**.
-
- 11. If you get a "Disable War of The Chosen Introduction?" pop-up then click "Disable Introduction" **Doing otherwise will enable Lost and Abandoned, which will brick your campaign**.
+ 10. If you get a "Disable War of The Chosen Introduction?" pop-up then click "Disable Introduction" **Doing otherwise will enable Lost and Abandoned, which will brick your campaign**.
 
 
 **Note**
