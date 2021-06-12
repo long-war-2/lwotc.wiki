@@ -53,6 +53,7 @@ To get going with the mod, just follow the installation steps below. If you run 
 
  1. Please do not play with Iron Man enabled! LWOTC is still in development and needs reproducible examples to help fix bugs. Iron Man makes it much harder to get a save file that reproduces a specific problem (plus the developers have to play with Iron Man enabled too).
  2. Enable auto saving, so you almost always have easy access to a save file that reproduces any bug you encounter.
+ 3. Make sure LWOTC is installed to `...\XCom2-WarOfTheChosen\XComGame\Mods\` not `...\XCom2\XComGame\Mods\`.
 
 
 ## Mods, Compatibility, and Extra Steps.
