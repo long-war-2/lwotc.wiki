@@ -88,7 +88,6 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 * [WOTC] New Promotion Screen By Default
 * [WOTC] Tempest Combat
 * [WOTC] Supreme Focus 
-* [WOTC] Ballistic shields - Currently integrated in dev 26.1 and higher. If you use a class with shields from mods (e.g. Hoplite), you do not need this mod but do need https://steamcommunity.com/sharedfiles/filedetails/?id=1428985327 to fix the animations. 
 * [WOTC] Skillful Skirmishing 
 * [WOTC] Not Enough Skirmishing 
 * Templar Reflect on Parry 
@@ -155,18 +154,19 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 * Playable Aliens and MEC Troopers ports to LWOTC (these do not require the original versions)
 * Shadow Ops Classes for LWOTC: Full LWOTC integration of Shadow Ops Classes for LW2.
 * Buildable Units for LWOTC - this will be required for some functionality of Mod Jam such as Advent Psiops or Celatid Turret buildable version, but otherwise is not required for the base enemy/item compatibility.  
-* Mod Jam: A pretty intensive compatibility patch for several WOTC mods. Designed to be modular in mind but there is some interplay between the mods it makes compatible. **_READ. THE. DESCRIPTION. AND. DISCUSSIONS_**. Easiest way to run Mod Jam is to subscribe to Sgt. Hobo´s collection (Arubiano in the LWOTC discord) which includes all requirements for Mod Jam (https://steamcommunity.com/sharedfiles/filedetails/?id=2299170518&searchtext=mod+jam). Mod Jam includes integration for the following: (as of 04.04.21)
+* Mod Jam: A pretty intensive compatibility patch for several WOTC mods. Designed to be modular in mind but there is some interplay between the mods it makes compatible. **_READ. THE. DESCRIPTION. AND. DISCUSSIONS_**. Easiest way to run Mod Jam is to subscribe to Sgt. Hobo´s collection (Arubiano in the LWOTC discord) which includes all requirements for Mod Jam (https://steamcommunity.com/sharedfiles/filedetails/?id=2299170518&searchtext=mod+jam). Mods are still being added to Mod Jam and Kiruka has no brakes so this list is by no means complete: check the Workshop page for details
 * * [WOTC] Bayonets by Iridar
-* * [WOTC] Iridar's SPARK Arsenal 3.0
+* * [WOTC] Iridar's SPARK Arsenal 3.0. Ballistic Shields, Bitterfrost Protocol, Chemthrower Abilities, Immolator Overhaul and Rocket Launchers all add their features as SPARK gear. 
 * * [WOTC] Iridar's Underbarrel Attachments
 * * [WOTC] Rocket Launchers 2.0 -_**THIS MOD WILL REQUIRE YOU TO DISABLE LWOTC´S ABILITY ICON COSTS OR FLECHE WILL MAKE YOUR GAME CRASH. WARNING ISSUED. **_
 * * * Disable LWOTC´s integrated ability color HUD in LWOverhaul.ini and select "Use Base Game Ability Hud" in the in game options:
 `[LW_Overhaul.LWTemplateMods]`
 `USE_ACTION_ICON_COLORS=FALSE`
-* * [WoTC]ADVENT Sniper
+* * * Note that as per Beta 4.0 and subsequent Dev builds, there are attempts at fixing this bug. See the LWOTC modding discord for details. 
+* * [WoTC]ADVENT Sniper. Interacts with SPARK Arsenal (Snipers are the requirement for one of the items, Sabot Ammo)
 * * [WoTC]ADVENT Duelist
 * * [WOTC] Advent Psi Ops
-* * [WoTC] Pathfinders
+* * [WoTC] Pathfinders. Interacts with Additional Ammo Types.
 * * Additional Ammo Types
 * * Immolator + Chemthrower Abilities
 * * [WOTC] Immolator Overhaul
@@ -183,7 +183,7 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 * * Ability To Slot Reassignment
 * * Additional Vest Types (Note: you'll also need [WOTC] Bstar's Perk Pack for abilities.)
 * * [WOTC] Corrosive Rounds
-* * Explosives Destroy Corpses
+* * Explosives Destroy Corpses: while the base feature of explosives destroying corpses is LWOTC native, this is needed for Mod Jam added enemies to also be affected by it. 
 * * XCOM Psionics Overhaul V3 (Note: you'll also need Mitzruti's Perk Pack, its DLC Extension, [WOTC] More Psi Abilities and [WOTC] Stormrider Class to complete the Psion Tree. The Stormrider's class itself can be disabled if you don't want to use it.)
 * * [WotC] EU Psi Armor
 * * SPARK Launchers Redux
@@ -197,6 +197,7 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 * * Scouting Protocol WOTC
 * * ADVENT Warlock - WotC (Note: you'll also need Mitzruti's Perk Pack for abilities.)
 * * Flame Viper - WotC
+* * [WOTC] Ballistic shields - Note that this will add another set of shields to your game; they are different than the ones Templars use from Beta 4 onwards. SPARK Arsenal relies on this to add SPARK shields, but can be used without. 
 * * [WoTC] Muton Harriers (Note: you'll also need Additional Ammo Types for an inventory image.)
 * * [WOTC] Advent Medic (Note: you'll also need [WOTC] Extended Perk Pack and [WOTC] Shadow Ops Perk Pack for abilities.)
 * * [WotC] Gene Mods (Note: you'll also need Mitzruti's Perk Pack, [WOTC] Shadow Ops Perk Pack, [WOTC]Bstar's Perk Pack, Flame Viper - WotC, [WOTC] Celatid Alien, and [WOTC] Bio Division 2.0 for more Gene Mods, abilities, corpses and autopsies.)
