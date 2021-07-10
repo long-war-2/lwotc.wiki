@@ -97,12 +97,7 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 * [WOTC] Fair Lost Targeting
 * Musashi´s Tactical UI mod - Unresolved hard crash when equipping pistol slots in Faction Hero classes. 
 * [WotC] Revival Protocol Fixes
-* Special note on Dedicated Pistol Slot 2.0: partially integrated in LWOTC, but can be made to override LWOTC for the purposes of mod compatibility: 
-Add the following lines to DPS 2.0´s XCOMGame.ini
-`[WOTC_PistolSlot CHDLCRunOrder]`
-`+RunBefore=LongWarOfTheChosen`
-`RunPriorityGroup=RUN_First`
-You should see that only the soldiers with pistol slots templated according to DPS 2.0 have pistol slots. If all of them do and can only equip pistols - LWOTC is still overriding things. 
+
 
 LWOTC has a particular provision for not overriding mod classes added by other mods from the base game - the above trick can be used to have other mods load instead of LWOTC´s version (e.g. Detailed Soldier Lists), but **_be careful! This is not guaranteed to work without issues._**. Those mods were integrated for a reason rather than just making LWOTC dependent on them. 
 
@@ -216,7 +211,8 @@ _Stay updated on progress by checking the #modcompatibility and #lwotc-modding c
 _There are three types of mods listed below:_
 
 _1. Mods that are mostly compatible but might require some ini edits, or patches to function properly_. Most Voice packs and Cosmetic/Soldier customization mod fall here, barring issues with the models themselves. You might need to add WOTC soldier classes to the Xcom Content.ini files in that mod. 
-
+* Dedicated Pistol Slot 2.0: To use this, the integrated Pistol Slot in LWOTC has to be disabled by the following .ini edit: 
+* * DISABLE_LW_PISTOL_SLOT = True in XcomLWOverhaul.ini
 _2. Mods that work but have minor issues that would need to be fixed by the original mod author (or caretaker) but are playable in their current state._
 
 _3. Mods that are not compatible yet or are actively being tested and tweaked by the community_
