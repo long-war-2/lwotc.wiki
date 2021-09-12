@@ -114,7 +114,9 @@ For a full list of mods and information, we have a HUGE [[community-maintained l
 
  5. You can use the [Extended Information!](https://steamcommunity.com/sharedfiles/filedetails/?id=1183444470) mod, but you will need to open the mod settings for Extended Information and *disable* anything related to Aim Assist.
 
- 6. You can use the [Reliable Ever Vigilant](https://steamcommunity.com/sharedfiles/filedetails/?id=2071833199&searchtext=vigilant) mod to avoid [the bug](https://github.com/long-war-2/lwotc/issues/496) where Ever Vigilant perk activates pistol overwatch instead of primary weapon overwatch when soldier has a pistol.
+**Optional mod for bug fix.** 
+
+ 1. You can use the [Reliable Ever Vigilant](https://steamcommunity.com/sharedfiles/filedetails/?id=2071833199&searchtext=vigilant) mod to avoid [the bug](https://github.com/long-war-2/lwotc/issues/496) where Ever Vigilant perk activates pistol overwatch instead of primary weapon overwatch when soldier has a pistol.
 
 
 
