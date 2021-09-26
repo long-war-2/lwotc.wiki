@@ -1,3 +1,4 @@
+```
 [XComGame.X2AIBTBehaviorTree]
 +EquivalentAbilities=( KeyName=Overwatch, EquivalentAbilityName[0]=LongWatch )
 
@@ -35,3 +36,4 @@
     Child[8]=SelectAbility-PistolOverwatch, \\
     Child[9]=SelectAbility-HunkerDown, \\
     Child[10]=SelectAbility-OneForAll)
+```
