@@ -377,7 +377,7 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * Show More Buff Details
 * SIGINT Soldier Nicknames
 * Skirmisher Cape
-* Smart Overwatch All (fomerly "Quick End Turn") [WotC]
+* Smart Overwatch All (fomerly "Quick End Turn") [WotC] [XComAI.ini version that knows about SteadyWeapon and OneForAll](https://github.com/long-war-2/lwotc/wiki/SmartOverwatchAll-XComAI.ini)
 * Smooth Scrolling
 * Soldier's development
 * Soundtrack Restoration
