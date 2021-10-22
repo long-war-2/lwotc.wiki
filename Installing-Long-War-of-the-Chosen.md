@@ -54,7 +54,7 @@ To get going with the mod, just follow the installation steps below. If you run 
  1. Please do not play with Iron Man enabled! LWOTC is still in development and needs reproducible examples to help fix bugs. Iron Man makes it much harder to get a save file that reproduces a specific problem (plus the developers have to play with Iron Man enabled too).
  2. Enable auto saving, so you almost always have easy access to a save file that reproduces any bug you encounter.
  3. Make sure LWOTC is installed to `...\XCom2-WarOfTheChosen\XComGame\Mods\` not `...\XCom2\XComGame\Mods\`.
- 4. If you want to install Dev 28.2 version, [The Community Promotion Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=2550561145&searchtext=community+promotion) is no longer part of the LWOTC package: **you must subscribe [it](https://steamcommunity.com/sharedfiles/filedetails/?id=2550561145&searchtext=community+promotion) on Steam Workshop and activate it with Dev 28.2**.
+ 4. If you want to install Dev 28.2 version, [The Community Promotion Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=2550561145&searchtext=community+promotion) is no longer part of the LWOTC package: **you must subscribe to [it](https://steamcommunity.com/sharedfiles/filedetails/?id=2550561145&searchtext=community+promotion) on Steam Workshop and activate it with Dev 28.2**.
 
 
 ## Mods, Compatibility, and Extra Steps.
