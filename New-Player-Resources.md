@@ -17,7 +17,7 @@ _The information below is based on vanilla XCOM2 WotC and Long War 2. It is stil
 These are some useful modifications to the launch parameters of XCOM2:
 
 * -allowconsole - allows the use of console commands
-* -log - generates a log
+* -log - generates the launch log in a pop up window if you want  to monitor the game's progress in a separate window.
 * -autodebug - seems to help reduce crashes in some cases, not 100% what it actually does in this instance 
 * -nostartupmovies - no start up movies
 * -noRedScreens - stops the game from throwing Red Screen errors (these are errors that do not necessarily break the game, and can mostly be ignored by the player. They are really for mod authors and testers.
