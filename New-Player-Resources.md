@@ -21,8 +21,8 @@ These are some useful modifications to the launch parameters of XCOM2:
 * -autodebug - seems to help reduce crashes in some cases, not 100% what it actually does in this instance 
 * -nostartupmovies - no start up movies
 * -noRedScreens - stops the game from throwing Red Screen errors (these are errors that do not necessarily break the game, and can mostly be ignored by the player. They are really for mod authors and testers.
-* -review - allows you to run the game log in a separate monitor screen while the game is running. It can help with troubleshooting
-* -regenrateinis - This is meant to refresh your config folder when you launch the game, it seems to not completely reset your config files so I'd skip it unless you know of a specific reason to use it
+* -review - switches off the debug shell screen and present the player with the final shell screen by default.
+* -regenrateinis - Don't use this setting it breaks everything when used incorrectly. If you need to regenerate your ini files just delete the *My Documents\My Games\XCOM2 War of the Chosen\XComGame\config" folder.
 
 
 
