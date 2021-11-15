@@ -30,15 +30,9 @@ As soon as a LWOTC-compatible version of the Community Highlander is available o
 
 ## What WOTC features are in/not in LWOTC?
 
-Most of the new WOTC features, like covert actions and the Chosen themselves, are in Long War of the Chosen too. Some are better integrated than others.
+Most of the new WOTC features, like covert actions and the Chosen themselves, are in LWOTC. Some are better integrated than others.
 
-The main features that are missing are:
-
-* Research breakthroughs
-* Sit reps
-* Many of the resistance orders (although the mechanic itself is in the game)
-
-Note that missing features _will_ be added if we can find ways to make them interesting and work well within the Long War system.
+The main feature that is off by default are resistance orders (there is a second wave option to enable them, however they have not been balanced)
 
 ## Is Long War of the Chosen balanced and as challenging as the original Long War 2?
 
