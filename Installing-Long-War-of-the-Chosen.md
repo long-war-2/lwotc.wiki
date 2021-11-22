@@ -6,13 +6,13 @@ To get going with the mod, just follow the installation steps below. If you run 
 
  1. **Unsubscribe from the [X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495) mod if you're subscribed to it. Don't worry, the version that comes with LWOTC (and is required by LWOTC) is backwards compatible with the version on the Workshop.**
 
- 2. Download either the latest Dev build or the LWOTC beta 4.1 stable release from [Nexus Mods](https://www.nexusmods.com/xcom2/mods/757/?tab=files). The full releases include Long War of the Chosen itself and a custom version of the Community Highlander.
+ 2. Download the LWOTC beta 5 stable release from [Nexus Mods](https://www.nexusmods.com/xcom2/mods/757/?tab=files). The full releases include Long War of the Chosen itself and a custom version of the Community Highlander/DLC2 Highlander.
 
  3. Unpack the zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory (on Windows). If the 'Mods' directory doesn't exist, create it first.
 
     You should end up with the directories `...\XCom2-WarOfTheChosen\XComGame\Mods\LongWarOfTheChosen` and `...\XCom2-WarOfTheChosen\XComGame\Mods\X2WOTCCommunityHighlander`.
 
-    **Upgrading from an earlier version of LWOTC** Remove any existing `LongWarOfTheChosen` and `X2WOTCCommunityHighlander` folders from the 'Mods' directory before unpacking the new ones.
+    **Upgrading from an earlier version of LWOTC** If you're installing the complete package (approx. 2.2GB), remove any existing `LongWarOfTheChosen`, `X2WOTCCommunityHighlander` and `DLC2CommunityHighlander` folders from the 'Mods' directory before unpacking the new ones. If you're installing an update package, unpack it into `Mods` without deleting the existing mods first, and overwrite the existing files.
 
     **Mac users** See Feral Interactive's instructions on ["installing mods that you have downloaded"](https://support.feralinteractive.com/en/mac-linux-games/xcom2/faqs/modding_steam_full/) for Mac OS X
 
@@ -53,10 +53,7 @@ To get going with the mod, just follow the installation steps below. If you run 
 
  1. Please do not play with Iron Man enabled! LWOTC is still in development and needs reproducible examples to help fix bugs. Iron Man makes it much harder to get a save file that reproduces a specific problem (plus the developers have to play with Iron Man enabled too).
  2. Enable auto saving, so you almost always have easy access to a save file that reproduces any bug you encounter.
- 3. Make sure LWOTC is installed to `...\XCom2-WarOfTheChosen\XComGame\Mods\` not `...\XCom2\XComGame\Mods\`.
- 4. If you want to install Dev 28.2 version, [The Community Promotion Screen](https://steamcommunity.com/sharedfiles/filedetails/?id=2550561145&searchtext=community+promotion) is no longer part of the LWOTC package: **you must subscribe to [it](https://steamcommunity.com/sharedfiles/filedetails/?id=2550561145&searchtext=community+promotion) on Steam Workshop and activate it with Dev 28.2**.
-
-
+ 3. Make sure LWOTC is installed to `...\XCom2-WarOfTheChosen\XComGame\Mods\` not `...\XCOM 2\XComGame\Mods\`.
 ## Mods, Compatibility, and Extra Steps.
 
 For a full list of mods and information, we have a HUGE [[community-maintained list of mods and their compatibility|Mod-compatibility-(community-maintained)]]. However, there are a few mods the LWOTC team would like to explicitly talk about.
