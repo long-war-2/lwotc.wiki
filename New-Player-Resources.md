@@ -105,9 +105,7 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 
 ### Long War of the Chosen Resources
 
-_The early stages of documentation specific to LWotC_
-
-* [Long War of the Chosen 101](https://www.reddit.com/r/LongWar101/comments/e6k8bw/long_war_of_the_chosen_101/) 
+TBD
 
 ### Applications
  
