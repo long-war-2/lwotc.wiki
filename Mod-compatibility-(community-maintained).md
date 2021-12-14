@@ -438,13 +438,6 @@ _Mods that are commonly requested. Feel free to subscribe to them and test them 
 
 _(5/20/21)_  The mods I have in my list are here: [p51douglas' LWOTC Modlist](https://steamcommunity.com/workshop/filedetails/?id=2057088483). Please note that this list WILL make your game harder. Not recommended for inexperienced WOTC/LWOTC players and suggested difficulty is Veteran/Commander. Please contact me on Discord with issues or feedback.
 
-### LWOTC Testing and Suggested Mods - Deacon Ivory (Update 01/22/2020)
-
-Mods that I'm currently running in a test campaign are located here: [Testing Collection on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1928399590).  
-
-Mods that I'm comfortable running and haven't noticed anything game-breaking (yet): [Suggested Mods for Beta 2.0 Collection on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1928380085). Bear in mind that I don't do balance testing only functionality testing. If it works consistently then I'll include it.
-
-
 ### Four collections of currently in use, compatible but not in use, incompatible and in-need-of-more-testing, by Kaeso Venator:
 
 _(4/12/20)_  The following link should take you to my collections: [Kaeso Venator's LWOTC mods collections](https://steamcommunity.com/profiles/76561198003846807/myworkshopfiles/?section=collections). I'll try to expand the descriptions as needed. The currently in use mods will make your game easier, and I am planning to remove several of them for the next campaign. If you have any questions, contact me on Steam or on Discord (Venator#8754)
