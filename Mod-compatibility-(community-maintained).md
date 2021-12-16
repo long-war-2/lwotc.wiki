@@ -19,7 +19,7 @@
 * War of the Chosen was released on August 29th, 2017 if a mod has not been updated since that date, and it is not specifically identified in the description or comments as “works with WotC” it is a safe bet that that mod will not be compatible.
 * Remember that even mods compatible with LWotC can, and do, conflict with each other. So don't assume that just because you are having issues with a mod that LWotC is to blame.
 * The Alternative Mod Laucher sometimes shows "Conflict found for 'X2Action_MoveClimbWall'" and this ClimbWall override is a method that several mods (ABA, MOCX, WWL, ...) use to enable wall climbing animations for units that previously didn't have any. All those mods do exactly the same thing here, so it's not a conflict, it's just redundancy. You can safely ignore it. [From DerBK's Super FAQ](https://steamcommunity.com/sharedfiles/filedetails/?id=1126623381).
-* Mods requiring either of the following don´t need them if running LWOTC - just ignore the missing dependency warnings in AML as the LWOTC files  will perform exactly the same function.
+* Mods requiring any of the following mods don´t need them if you are running LWOTC - just ignore the missing dependency warnings in AML as the LWOTC files  will perform exactly the same function.
   * Long War Alien Pack
   * Long War Hero Perk Pack
   * Long War Laser Pack
