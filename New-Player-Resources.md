@@ -128,7 +128,7 @@ These are the two most basic paths to include:
 
 ### Very Basic Troubleshooting Steps for XCOM2 Issues: _Including failure to launch, hangs, slowness and crashing._
 
-1) Set exceptions in your Anti Virus for Steam,XCOM2, and AML
+1) Set exceptions in your Anti Virus for Steam, XCOM2, and AML
 
 2) Close everything else on your PC (browsers, chat, overlays, etc.) when XCOM2 is running.
 
