@@ -262,7 +262,7 @@ There appear to be incompatibilities due to the integration of New Promotion Scr
 
 _If a mod is on this list someone has tested it with LWotC and is confident enough to claim that they are compatible. Nothing in modding can ever be 100% accurate for every circumstance and load order, but installing these mods is probably a safe bet if you bear in mind that LWotC is still in Beta._
 
-(updated 2019/12/30 - Deacon Ivory)
+(updated 2019/12/30 - Deacon Ivory. _2021 Note: The last time I checked this list was 2 years ago, so I have no knowledge of where these mods stand now. Try them out, and add any that you find._)
 
 * (AL) APEX LEGENDS: Wraith [WOTC]                                                                                              
 * (WOTC) Zip Mode Combat Protocol Camera Fix
