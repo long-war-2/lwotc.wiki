@@ -49,12 +49,13 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 ### UI addons to the above
 * [WOTC] YAF1 Autopsy Required Extension (Yet Another F1)
 * [WOTC] Core Collection Meta Mod. Adds general bugfixes to the following mods (which do work with LWOTC): 
-* * Overwatch All/Others WotC
-* * (WOTC) UI Mod for Defense/Mobility/Psi
-* * WOTC - Extended Information! - To run this mod, open the mod config menu settings for Extended Information and *disable* anything related to Aim Assist
-* * Turrets Are Cover [WOTC]
-* * [WOTC] Peek From Concealment
-* * [WotC] Peek From Concealment UI Fix
+  * Overwatch All/Others WotC
+  * (WOTC) UI Mod for Defense/Mobility/Psi
+  * WOTC - Extended Information! - To run this mod, open the mod config menu settings for Extended Information and *disable* anything related to Aim Assist
+  * Turrets Are Cover [WOTC]
+  * [WOTC] Peek From Concealment
+  * [WotC] Peek From Concealment UI Fix
+
 ## Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
 
 **_Don't install these mods, either vanilla or WotC versions_:**
