@@ -124,7 +124,7 @@ LWOTC has a particular provision for not overriding mod classes added by other m
 * [WOTC] Unlimited Ability Icons - Need special handling, check the mod discussions. It might be usable but you need to test it with your load order
 ### Map Mod Compatibility:
 
-**_Most map mods are just not compatible at the moment. It appears that most if not all have been abandoned or are no longer under development. So it is unlikely that they will ever be made compatible._**
+**_Some map mods are just not stable with LWotC. If a map mod has been abandoned or is no longer under development it is unlikely that it will ever be made compatible. Use at your own risk_**
 
 The following however are potentially compatible provided specific steps are taken - but this only covers game stability, no objective spawning, etc. So _**expect bugs.**_ 
 * Maps by Vozati [WotC Edition]; no hard crashes as-is    
@@ -196,7 +196,7 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 * * [WOTC] Advent Medic (Note: you'll also need [WOTC] Extended Perk Pack and [WOTC] Shadow Ops Perk Pack for abilities.)
 * * [WotC] Gene Mods (Note: you'll also need Mitzruti's Perk Pack, [WOTC] Shadow Ops Perk Pack, [WOTC]Bstar's Perk Pack, Flame Viper - WotC, [WOTC] Celatid Alien, and [WOTC] Bio Division 2.0 for more Gene Mods, abilities, corpses and autopsies.)
 
-**InterventoR has made a metric fuckload of patches for other class and enemy mods to work with LWOTC. The Class changes are reccomended to be run as a whole but the enemy mod and gear patches can run standalone. Overwrite the parent mod folders with those from the BT Mod Collection**
+**InterventoR has made a ton of patches for other class and enemy mods to work with LWOTC. The Class changes are recommended to be run as a whole but the enemy mod and gear patches can run standalone. Overwrite the parent mod folders with those from the BT Mod Collection**
 https://discord.com/channels/590853492084572170/615617695852920845/660948570874052639
 
 The main 3 files are ClassPool Redux (integrates a lot of classes in the LWOTC ecosystem), Expanded Enemies Redux (ditto for enemy mods, mostly fully modular) and Raider Factions Redux (integrates 4th faction raider teams like RealityMachina´s Marauders, PumaTheGreat´s GOP operatives or SCP MTFs etc.)
@@ -205,7 +205,6 @@ The main 3 files are ClassPool Redux (integrates a lot of classes in the LWOTC e
 ### Mods that are undergoing some testing and/or require some manual changes to work with LWotC
 
 _Stay updated on progress by checking the #modcompatibility and #lwotc-modding channels of the [LWotC Discord](https://discord.gg/7Q7YkB9)_
-
 
 _There are three types of mods listed below:_
 
@@ -238,9 +237,9 @@ _3. Mods that are not compatible yet or are actively being tested and tweaked by
 * Chimera Perk Pack and Classes - _"(May work if you actively splice CPP abilities and/or disable CPP Long War scripts)"_ 
 
 
-### Musashi's RPG Overhaul (Updated 2020.03.11)
+### Musashi's RPG Overhaul
 
-There is a fair amount of playtesting underway. However, there are incompatibilities due to the integration of New Promotion Screen By Default (NPSBD) and [WOTC] Detailed Soldier Lists (DSL) into both mods. A switch has been added to prevent the conflict with NPSBD but it doesn't address the GeoScape lag issue. There are some conversations occurring about potential fixes on the modding Discords. Be patient.
+There appear to be incompatibilities due to the integration of New Promotion Screen By Default (NPSBD) and [WOTC] Detailed Soldier Lists (DSL) into both mods. A switch has been added to prevent the conflict with NPSBD but it doesn't address the GeoScape lag issue._If you have experience running RPGO and LWotC together please post it here (deaconivory 2021.12.16)_
 
 ### LWotC Incompatible Mods:
 * Sensor Fences - HARD CRASH AFTER MISSION END IF A FENCE IS BROKEN. USE AT YOUR OWN RISK. 
