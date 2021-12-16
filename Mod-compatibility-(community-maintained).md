@@ -8,9 +8,9 @@
 * **Rule of thumb for modding LWOTC (and XCOM 2 in general). Read. The. Description.** Read each mod’s descriptions and comment section thoroughly, there are quite a few abandoned mods and it is worth a few minutes to avoid hours of frustration when you are twenty hours into your campaign and you get an unsolvable CTD. Only ask questions related to a mod when you can´t find the info there.
 * ***Join the #modcompatibility conversation on the [LWotC Discord](https://discord.gg/7Q7YkB9 ) to get the latest updates and #lwotc-modding conversation to discuss particular issues with LWOTC-specific mod creation.***
 * For general modding installation and know-how, there is a pretty detailed wiki on Reddit (https://www.reddit.com/r/xcom2mods/wiki/index#wiki_testing_.26amp.3B_debugging.). Reccomended reading: 
-* * https://www.reddit.com//r/xcom2mods/wiki/mod_troubleshooting - your first stop in the case of crashes, things not working, etc.
-* * https://www.reddit.com/r/xcom2mods/wiki/index/dlcrunorder How to make a mod´s scripts load before LWOTC
-* * Also reccomended to look at Robojumper´s blog. Particularly the black magic XCOM 2´s Load Order is: https://robojumper.github.io/too-real/load-order/
+* https://www.reddit.com//r/xcom2mods/wiki/mod_troubleshooting - your first stop in the case of crashes, things not working, etc.
+* https://www.reddit.com/r/xcom2mods/wiki/index/dlcrunorder How to make a mod´s scripts load before LWOTC
+* Also reccomended to look at Robojumper´s blog. Particularly the black magic XCOM 2´s Load Order is: https://robojumper.github.io/too-real/load-order/
 
 ## Modding LWotC Tips:
 * Only mods compatible with WotC can possibly be compatible. If it isn't compatible with WotC it will not work with LWotC. This doesn't mean that vanilla or LW2 specific mods are automatically incompatible, but you do need to test anything not specifically noted as compatible and many will not be.
