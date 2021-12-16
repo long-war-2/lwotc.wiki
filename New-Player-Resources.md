@@ -1,6 +1,6 @@
 
 ***
-_The information below was based on vanilla XCOM2 WotC and Long War 2. It is still mostly applicable. The release of LWotC to the Steam Workshop means that new information will be coming forward and players should feel free to update this wiki as needed._
+_The information below was based on vanilla XCOM2 WotC and Long War 2. It is still mostly applicable but just be aware that some data may have changed. The release of LWotC to the Steam Workshop means that new information will be coming forward and players should feel free to update this wiki as needed. The LWotC Ufopaedia should have the latest updated information_
 
 ### XCOM 2, WotC, and LWotC Folder Paths
 
