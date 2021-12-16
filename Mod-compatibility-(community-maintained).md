@@ -96,6 +96,8 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 * [WOTC] Fair Lost Targeting
 * Musashi´s Tactical UI mod - Unresolved hard crash when equipping pistol slots in Faction Hero classes. 
 * [WotC] Revival Protocol Fixes
+* Strategy Overhaul: Covert Infiltration
+* [WOTC] Prototype Armoury
 
 
 LWOTC has a particular provision for not overriding mod classes added by other mods from the base game - the above trick can be used to have other mods load instead of LWOTC´s version (e.g. Detailed Soldier Lists), but **_be careful! This is not guaranteed to work without issues._**. Those mods were integrated for a reason rather than just making LWOTC dependent on them. 
