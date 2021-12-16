@@ -53,7 +53,7 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 
 * Create a profile with just LWotC, the included Beta Highlander, and the required mods, then load it whenever you are instructed to launch the mod with only required mods installed.
 
-* Verfiy that you only ever have one Community Highlander activated. There are several versions and you only want to use the one that comes with LWotC (at least until the HL on the Steam Workshop is updated).
+* Verify that you have the Community Highlander enabled, and if you have Alien Hunters that you have that highlander enabled as well. 
 
 * You can easily modify the config files for any mod within AML using the built in text editor.
 
