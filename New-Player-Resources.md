@@ -45,7 +45,7 @@ These are the two most basic paths to include:
 
 * **SteamApps\workshop\content\268500**
 
-* **Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\**
+* **Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame**
 
 **Some AML Tips**
 
