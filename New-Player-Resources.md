@@ -125,4 +125,29 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 * [/r/xcom](https://www.reddit.com/r/Xcom/)
 
 * [/r/xcom2mods](https://www.reddit.com/r/xcom2mods/)
+
+### Basic Troubleshooting Steps
+
+1) Set exceptions in your Anti Virus for Steam,XCOM2, and AML (if you use it)
+
+2) Close everything else on your PC (browsers, chat, overlays, etc.) when XCOM2 is running.
+
+3) Check your Windows Updates and if there are any queued up, run them. 
+
+4) Ditto for your GPU drivers
+
+5) Make sure that your Visual C Redistributable and Microsoft DotNet are up to date
+
+https://dotnet.microsoft.com/en-us/download/dotnet-framework
+
+https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170
+
+6)  If these steps don't work, try these links:
+
+https://support.2k.com/hc/en-us/articles/217132417-XCOM-2-Basic-Tech-Troubleshooting
+
+https://support.2k.com/hc/en-us/articles/216271958-XCOM-2-Known-Issues
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=1377951450
+
 ***
