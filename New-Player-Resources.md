@@ -61,6 +61,8 @@ These are the two most basic paths to include:
 
 * You can easily modify the config files for any mod within AML using the built in text editor.
 
+* Large mods like LwotC can take a little while to download so AML may appear frozen while it verifies and downloads your mod list. You can open aml.log and check the progress of the download and configuration if you are worried that it has crashed.
+
 ### Long War of the Chosen Resources
 
 * [Long War of the Chosen Ufopaedia](https://www.ufopaedia.org/index.php/Long_War_of_the_Chosen)
