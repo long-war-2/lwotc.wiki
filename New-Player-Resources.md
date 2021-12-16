@@ -140,13 +140,15 @@ These are the two most basic paths to include:
 
 4) Ditto for your GPU drivers
 
-5) Make sure that your Visual C Redistributable and Microsoft DotNet are up to date
+5) Make sure that "Framerate Smoothing" is unchecked in XCOM2's options menu
+
+6) Make sure that your Visual C Redistributable and Microsoft DotNet are up to date
 
 * https://dotnet.microsoft.com/en-us/download/dotnet-framework
 
 * https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170
 
-6)  If these steps don't work, try these links:
+7)  If these steps don't work, try these links:
 
 * https://www.reddit.com/r/xcom2mods/wiki/mod_troubleshooting
 
