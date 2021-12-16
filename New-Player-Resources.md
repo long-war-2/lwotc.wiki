@@ -41,11 +41,11 @@ These are some useful modifications to the launch parameters of XCOM2:
 ### Alternative Mod Launcher
 The [AML](https://github.com/X2CommunityCore/xcom2-launcher/releases) is almost required for playing modded XCOM2, there is really no reason not to use it. Their discord is [here](https://discord.gg/tBcQ97j). The key to using the AML is to understand the file folder paths where everything XCOM2 related lives on your computer. 99% of all problems can be traced back to incorrect file paths.
 
-These are the two most basic paths to include: https://imgur.com/6KnOyeC
+These are the two most basic paths to include:
 
 * **SteamApps\workshop\content\268500**
 
-* **Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods**
+* **Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\**
 
 **Some AML Tips**
 
