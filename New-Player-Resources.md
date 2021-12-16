@@ -26,6 +26,8 @@ These are some useful modifications to the launch parameters of XCOM2:
 
 ### General XCOM Resources
 
+* [Mod Troubleshooting](https://www.reddit.com/r/xcom2mods/wiki/mod_troubleshooting)
+
 * [Murphy's Laws (X-COM)](https://www.ufopaedia.org/index.php/Murphy's_Laws_(X-COM)) (_This is a running joke and is not not meant to be serious_)
 
 * [Storyline Missions (XCOM2)](https://www.ufopaedia.org/index.php/Storyline_Missions_(XCOM2))
