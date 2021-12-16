@@ -3,8 +3,7 @@
 ## If you won´t read anything else, READ THIS:
 
 * **_Mods created for the original Long War 2 will not be compatible unless they are also compatible with WoTC. There is no point in listing all of them as incompatible so we'll focus on the the ones that work. If an LW2 mod is not listed as compatible it is safe to assume that it will not work._**
-* **_LWOTC is as-is pretty much a stable build (dev 25 at the time of writing). However, modding will nearly always require adjustments on the user end, and that means YOU._**
-* **_YOU DO NOT NEED, AND IN FACT SHOULDN´T, INSTALL THE WORKSHOP VERSION OF THE COMMUNITY HIGHLANDER. ONLY RUN THE VERSION WHICH COMES IN THE LWOTC INSTALL ZIP._**
+* ** Strategy Overhaul" Covert Infiltration is not compatible. Full stop.
 * **_Check out the [Alternative Mod Launcher](https://www.reddit.com/r/xcom2mods/comments/7joq13/alternative_mod_launcher/) and stay updated by joining the [discord](https://discord.gg/tBcQ97j). It is a much better resource than the default launcher._**
 * **Rule of thumb for modding LWOTC (and XCOM 2 in general). Read. The. Description.** Read each mod’s descriptions and comment section thoroughly, there are quite a few abandoned mods and it is worth a few minutes to avoid hours of frustration when you are twenty hours into your campaign and you get an unsolvable CTD. Only ask questions related to a mod when you can´t find the info there.
 * ***Join the #modcompatibility conversation on the [LWotC Discord](https://discord.gg/7Q7YkB9 ) to get the latest updates and #lwotc-modding conversation to discuss particular issues with LWOTC-specific mod creation.***
@@ -13,7 +12,7 @@
 * * https://www.reddit.com/r/xcom2mods/wiki/index/dlcrunorder How to make a mod´s scripts load before LWOTC
 * * Also reccomended to look at Robojumper´s blog. Particularly the black magic XCOM 2´s Load Order is: https://robojumper.github.io/too-real/load-order/
 
-## Testing Tips:
+## Modding LWotC Tips:
 * Only mods compatible with WotC can possibly be compatible. If it isn't compatible with WotC it will not work with LWotC. This doesn't mean that vanilla or LW2 specific mods are automatically incompatible, but you do need to test anything not specifically noted as compatible and many will not be.
 * Install [Remove Missing Mods for WotC](https://steamcommunity.com/sharedfiles/filedetails/?id=1127050498) and use it if you need to remove a conflicting mod. There is no 100% guarantee that it will prevent save corruption, but it should allow you to continue testing.
 * Nearly all cosmetic mods and voice packs will work out-of-the-box, unless they also add other content such as missions, characters, etc. A way to check this is in the file contents: if the mod contains only an XComContent.ini besides XcomGame, XCOMEngine, and XComEditor.ini (1kb each), it´s likely safe. 
