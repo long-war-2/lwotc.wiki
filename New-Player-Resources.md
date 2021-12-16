@@ -39,7 +39,9 @@ These are some useful modifications to the launch parameters of XCOM2:
 * [Meet The Chosen](https://xcom.fandom.com/wiki/The_Chosen)
 
 ### Alternative Mod Launcher
-The [AML](https://github.com/X2CommunityCore/xcom2-launcher/releases) is almost required for playing modded XCOM2, there is really no reason not to use it. Their discord is [here](https://discord.gg/tBcQ97j). The key to using the AML is to understand the file folder paths where everything XCOM2 related lives on your computer. 99% of all problems can be traced back to incorrect file paths.
+Since early 2021 and the Steam update that seems to have broken the game's default 2K launcher the [AML](https://github.com/X2CommunityCore/xcom2-launcher/releases) is essential for playing modded XCOM2, there is really no reason not to use it. 
+
+Their discord is located [here](https://discord.gg/tBcQ97j). The key to using the AML is to understand the file folder paths where everything XCOM2 related lives on your computer. 99% of all problems can be traced back to incorrect file paths.
 
 These are the two most basic paths to include:
 
