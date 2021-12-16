@@ -59,7 +59,7 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 
 ### Long War of the Chosen Resources
 
-* [Long War of the Chosen UfoPaedia](https://www.ufopaedia.org/index.php/Long_War_of_the_Chosen)
+* [Long War of the Chosen Ufopaedia](https://www.ufopaedia.org/index.php/Long_War_of_the_Chosen)
 
 * [Long War of the Chosen Discord](https://discord.gg/Rj5SJtx)
 
@@ -67,7 +67,7 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 
 * [XCOM Discord Channel](https://discord.gg/DZ6Wbx6) - Scroll down for the LW2 and LWotC Channel
 
-### Long War 2 Resources
+### Legacy Long War 2 Resources
 
 * [Pavonis Long War 201 Forum](http://www.pavonisinteractive.com/phpBB3/viewforum.php?f=20)
 
@@ -85,7 +85,7 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 
 * [LW2 Tech Tree - Simplified (Download)](https://www.dropbox.com/s/7lvi5ewn9m3wabm/XCOM%202%20Long%20War%20Tech%20Tree%20no%20stats.png?dl=0)
 
-### Long War 2 UFOpaedia
+### Legacy Long War 2 UFOpaedia
 
 * [Console Commands](https://www.ufopaedia.org/index.php/Console_Commands_(LW2))
 
