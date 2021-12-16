@@ -145,7 +145,7 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 
 ### Mods that are designed to work with LWOTC:
 
-** _Note that [Kiruka](https://steamcommunity.com/id/kiruka/myworkshopfiles/?appid=268500) has created doznes of compatible mods. Keynote examples:_ **
+** Mods from [Kiruka](https://steamcommunity.com/id/kiruka/myworkshopfiles/?appid=268500): **
 
 * Playable Aliens and MEC Troopers ports to LWOTC (these do not require the original versions)
 * Shadow Ops Classes for LWOTC: Full LWOTC integration of Shadow Ops Classes for LW2.
