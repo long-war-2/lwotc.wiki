@@ -1,6 +1,6 @@
 
 ***
-_The information below is based on vanilla XCOM2 WotC and Long War 2. It is still mostly applicable, although as the mod progresses many things will likely be re-balanced/changed. Clearly there will be some info that is not applicable but it should still a good place to start._
+_The information below was based on vanilla XCOM2 WotC and Long War 2. It is still mostly applicable. The release of LWotC to the Steam Workshop means that new information will be coming forward and players should feel free to update this wiki as needed._
 
 ### XCOM 2, WotC, and LWotC Folder Paths
 
