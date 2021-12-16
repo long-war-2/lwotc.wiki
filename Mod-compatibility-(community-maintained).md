@@ -260,11 +260,31 @@ There appear to be incompatibilities due to the integration of New Promotion Scr
 
 `+NonInfiltrationMissions="missionname"`
 * Any mod adding classes is likely "compatible" but won´t be set up for LWOTC so performance can be inconsistent. Your mileage may vary. 
+
 ### LWotC Compatible Mods: 
 
-_If a mod is on this list someone has tested it with LWotC and is confident enough to claim that they are compatible. Nothing in modding can ever be 100% accurate for every circumstance and load order, but installing these mods is probably a safe bet if you bear in mind that LWotC is still in Beta._
+_If a mod is on this list someone has tested it with LWotC and is confident enough to claim that they are compatible. Nothing in modding can ever be 100% accurate for every circumstance and load order, but installing these mods is probably a safe bet. (updated 2019/12/30 - Deacon Ivory)_ 
 
-(updated 2019/12/30 - Deacon Ivory. _2021 Note: The last time I checked this list was 2 years ago, so I have no knowledge of where these mods stand now. Try them out, and add any that you find._)
+** _2021.12.16 Note: The last time I checked this list was 2 years ago, so I have no knowledge of where these mods stand now. So, instead of relying on very old information the best option is to try the collections from current LWotC players:_ **
+
+[Der Ava's Mod Jam Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2655471732)
+
+[p51douglas LWotC Collection](https://steamcommunity.com/workshop/filedetails/?id=2057088483)
+
+[Venator's LWOTC Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=1924996470)
+
+[Kaen's LWOTC Modlist - Long War of the Chosen](https://steamcommunity.com/sharedfiles/filedetails/?id=2589321259)
+
+[Kaen's LWOTC Mod Jam MEGAPACK (Long War of the Chosen, Modjam)](https://steamcommunity.com/sharedfiles/filedetails/?id=2612759047)
+
+[Sgt Hobo's QOL Collection for LWOTC](https://steamcommunity.com/sharedfiles/filedetails/?id=2367591059)
+
+[Illogical's LWOTC BASICS](https://steamcommunity.com/sharedfiles/filedetails/?id=2575668678)
+
+** We'll leave these up, but the collections above are a much better resource.**
+
+
+
 
 * (AL) APEX LEGENDS: Wraith [WOTC]                                                                                              
 * (WOTC) Zip Mode Combat Protocol Camera Fix
