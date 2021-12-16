@@ -265,7 +265,7 @@ There appear to be incompatibilities due to the integration of New Promotion Scr
 
 _If a mod is on this list someone has tested it with LWotC and is confident enough to claim that they are compatible. Nothing in modding can ever be 100% accurate for every circumstance and load order, but installing these mods is probably a safe bet. (updated 2019/12/30 - Deacon Ivory)_ 
 
-**_(2021.12.16 Deacon Ivory) Note: The last time I checked this list was 2 years ago, so I have no knowledge of where these mods stand now. So, instead of relying on very old information the best option is to try the collections from current LWotC players:_**
+**_(2021.12.16 Deacon Ivory) Note: The last time I checked this list was 2 years ago, so I have no knowledge of where these mods stand now. So, instead of relying on very old information the best option is to use the collections from current LWotC players:_**
 
 [Der Ava's Mod Jam Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2655471732)
 
