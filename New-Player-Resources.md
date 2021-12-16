@@ -57,6 +57,15 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 
 * You can easily modify the config files for any mod within AML using the built in text editor.
 
+### Long War of the Chosen Resources
+
+* [Long War of the Chosen UfoPaedia](https://www.ufopaedia.org/index.php/Long_War_of_the_Chosen)
+
+* [Long War of the Chosen Discord](https://discord.gg/Rj5SJtx)
+
+* [XCOM2 Modding Community - LWotC Channel](https://discord.gg/amKVKsM)
+
+* [XCOM Discord Channel](https://discord.gg/DZ6Wbx6) - Scroll down for the LW2 and LWotC Channel
 
 ### Long War 2 Resources
 
@@ -75,6 +84,7 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 * [LW2 Tech Tree - Detailed (Download)](https://www.dropbox.com/s/bbgyx7907vsd5x8/XCOM%202%20Long%20War%20Tech%20Tree.png?dl=0)
 
 * [LW2 Tech Tree - Simplified (Download)](https://www.dropbox.com/s/7lvi5ewn9m3wabm/XCOM%202%20Long%20War%20Tech%20Tree%20no%20stats.png?dl=0)
+
 ### Long War 2 UFOpaedia
 
 * [Console Commands](https://www.ufopaedia.org/index.php/Console_Commands_(LW2))
@@ -99,31 +109,12 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 
 * [LW2 Troubleshooting](https://www.ufopaedia.org/index.php/Troubleshooting)
 
-
-
-### Long War of the Chosen Resources
-
-[Long War of the Chosen Discord](https://discord.gg/Rj5SJtx)
-
-[XCOM2 Modding Community - LWotC Channel](https://discord.gg/amKVKsM)
-
-[XCOM Discord Channel](https://discord.gg/DZ6Wbx6) - Scroll down for the LW2 and LWotC Channel
-
-### Applications
+### Helpful Applications
  
 * [Winmerge](https://winmerge.org/) _PROTIP: Use this to compare two INI files. So you can save your edits to an existing INI file and when you update just open the new IN I file and your old file to compare the changes. This is also great to see what changed after an LWotC update._
 
 * [Notepad++](https://notepad-plus-plus.org/) _the de facto leader in text editors for non-programmers._
 
-
-
-### Discord
-
-* [LWOTC Discord](https://discord.gg/Rj5SJtx)
-
-* [XCOM Discord - #longwar2-and-lwotc](https://discord.gg/DZ6Wbx6)
-
-* [XCOM 2 Modding - #lwotc](https://discord.gg/amKVKsM)
 
 ### Reddit
 
