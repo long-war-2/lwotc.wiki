@@ -126,9 +126,9 @@ These are the two most basic paths to include: https://imgur.com/6KnOyeC
 
 * [/r/xcom2mods](https://www.reddit.com/r/xcom2mods/)
 
-### Basic Troubleshooting Steps
+### Basic Troubleshooting Steps for generic XCOM2 issues including slowness and crashing.
 
-1) Set exceptions in your Anti Virus for Steam,XCOM2, and AML (if you use it)
+1) Set exceptions in your Anti Virus for Steam,XCOM2, and AML
 
 2) Close everything else on your PC (browsers, chat, overlays, etc.) when XCOM2 is running.
 
