@@ -126,7 +126,7 @@ These are the two most basic paths to include:
 
 * [/r/xcom2mods](https://www.reddit.com/r/xcom2mods/)
 
-### Basic Troubleshooting Steps for generic XCOM2 issues including slowness and crashing.
+### Very Basic Troubleshooting Steps for XCOM2 Issues: _Including failure to launch, hangs, slowness and crashing._
 
 1) Set exceptions in your Anti Virus for Steam,XCOM2, and AML
 
@@ -138,16 +138,18 @@ These are the two most basic paths to include:
 
 5) Make sure that your Visual C Redistributable and Microsoft DotNet are up to date
 
-https://dotnet.microsoft.com/en-us/download/dotnet-framework
+* https://dotnet.microsoft.com/en-us/download/dotnet-framework
 
-https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170
+* https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170
 
 6)  If these steps don't work, try these links:
 
-https://support.2k.com/hc/en-us/articles/217132417-XCOM-2-Basic-Tech-Troubleshooting
+* https://www.reddit.com/r/xcom2mods/wiki/mod_troubleshooting
 
-https://support.2k.com/hc/en-us/articles/216271958-XCOM-2-Known-Issues
+* https://support.2k.com/hc/en-us/articles/217132417-XCOM-2-Basic-Tech-Troubleshooting
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=1377951450
+* https://support.2k.com/hc/en-us/articles/216271958-XCOM-2-Known-Issues
+
+* https://steamcommunity.com/sharedfiles/filedetails/?id=1377951450
 
 ***
