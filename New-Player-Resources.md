@@ -8,7 +8,7 @@ _The information below is based on vanilla XCOM2 WotC and Long War 2. It is stil
 
 * **My Documents\My Games\XCOM2 War of the Chosen\XComGame** - this is the folder where XCOM 2 pulls all of its configuration to run the game, it also saves your configuration profile, savegame data, photobooth, and character pools. Mods make changes to these files through ini file edits located in their own config folders.
 
-* **SteamApps\workshop\content\268500\2683996590\ - All files for LWOTC reside in this folder, including config ini files
+* **SteamApps\workshop\content\268500\2683996590\** - All files for LWOTC reside in this folder, including config ini files
 
 ### Launch Arguments
 
