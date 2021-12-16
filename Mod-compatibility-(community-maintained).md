@@ -281,7 +281,7 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 
 [Illogical's LWOTC BASICS](https://steamcommunity.com/sharedfiles/filedetails/?id=2575668678)
 
-** We'll leave these up, but the collections above are a much better resource. **
+**We'll leave these up, but the collections above are a much better resource.**
 
 
 
