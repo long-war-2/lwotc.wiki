@@ -246,6 +246,10 @@ _3. Mods that are not compatible yet or are actively being tested and tweaked by
 
 There appear to be incompatibilities due to the integration of New Promotion Screen By Default (NPSBD) and [WOTC] Detailed Soldier Lists (DSL) into both mods. A switch has been added to prevent the conflict with NPSBD but it doesn't address the GeoScape lag issue._If you have experience running RPGO and LWotC together please post it here (deaconivory 2021.12.16)_
 
+### Strategy Overhaul: Covert Infiltration
+
+ This mod and its bridges are not compatible. Full stop.
+
 ### LWotC Incompatible Mods:
 * Sensor Fences - HARD CRASH AFTER MISSION END IF A FENCE IS BROKEN. USE AT YOUR OWN RISK. 
 * Additional Mission Types Redux: missions are not set up for LWOTC interaction. 
