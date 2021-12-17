@@ -132,23 +132,27 @@ These are the two most basic paths to include:
 
 ### Very Basic Troubleshooting Steps for XCOM2 Issues: _Including failure to launch, hangs, slowness and crashing._
 
-1) Set exceptions in your Anti Virus for Steam, XCOM2, and AML
+1) The very first troubleshooting step for any issue with XCOM2 is to backup and delete this folder: **..\Documents\my games\XCOM2 War of the Chosen\XComGame\Config**
 
-2) Close everything else on your PC (browsers, chat, overlays, etc.) when XCOM2 is running.
+2) If that doesn't fix your problem open the Steam Menu for XCOM2 > Properties > Local Files > Verify the integrity of local files
 
-3) Check your Windows Updates and if there are any queued up, run them. 
+3) Set exceptions in your Anti Virus for Steam, XCOM2, and AML
 
-4) Ditto for your GPU drivers
+4) Close everything else on your PC (browsers, chat, overlays, etc.) when XCOM2 is running.
 
-5) Make sure that "Framerate Smoothing" is unchecked in XCOM2's options menu
+5) Check your Windows Updates and if there are any queued up, run them. 
 
-6) Make sure that your Visual C Redistributable and Microsoft DotNet are up to date
+6) Ditto for your GPU drivers
+
+7) Make sure that "Framerate Smoothing" is unchecked in XCOM2's options menu
+
+8) Make sure that your Visual C Redistributable and Microsoft DotNet are up to date
 
 * https://dotnet.microsoft.com/en-us/download/dotnet-framework
 
 * https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170
 
-7)  If these steps don't work, try these links:
+9)  If these steps don't work, try these links:
 
 * https://www.reddit.com/r/xcom2mods/wiki/mod_troubleshooting
 
