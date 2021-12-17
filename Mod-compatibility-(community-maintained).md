@@ -129,7 +129,7 @@ LWOTC has a particular provision for not overriding mod classes added by other m
 * [WOTC] Unlimited Ability Icons - Need special handling, check the mod discussions. It might be usable but you need to test it with your load order
 ### Map Mod Compatibility:
 
-**_Some map mods are just not stable with LWotC. If a map mod has been abandoned or is no longer under development it is unlikely that it will ever be made compatible. Use at your own risk_**
+**_Some map mods are just not stable with LWotC. If a map mod has been abandoned or is no longer under development it is unlikely that it will ever be made compatible. Out of the box even vanilla maps have weird LOS issues, so there is no quesiton that modded maps can have edge cases that make LOS work in unpredictable ways. This is not an issue with LWotC. Use at your own risk_**
 
 The following however are potentially compatible provided specific steps are taken - but this only covers game stability, no objective spawning, etc. So _**expect bugs.**_ 
 * Maps by Vozati [WotC Edition]; no hard crashes as-is    
