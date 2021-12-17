@@ -56,7 +56,7 @@ You can easily install these mods by subscribing to [this Steam Collection](http
   * [WOTC] Peek From Concealment
   * [WotC] Peek From Concealment UI Fix
 
-## Mods possibly integrated into LWotC, or mods where the functionality is included, modified, or duplicated in LWotC. Eventually most fixes from LW2 should be ported to LWotC.
+## Mods whose functionality is integrated into LWotC, or duplicated by LWotC. 
 
 **_Don't install these mods, either vanilla or WotC versions_:**
 
