@@ -133,18 +133,19 @@ LWOTC has a particular provision for not overriding mod classes added by other m
 
 **_Some map mods are just not stable with LWotC. If a map mod has been abandoned or is no longer under development it is unlikely that it will ever be made compatible. Out of the box even vanilla maps have weird LOS issues, so there is no quesiton that modded maps can have edge cases that make LOS work in unpredictable ways. This is not an issue with LWotC. Use at your own risk_**
 
-The following however are potentially compatible provided specific steps are taken - but this only covers game stability, no objective spawning, etc. So _**expect bugs.**_ 
+These mods are potentially compatible provided specific steps are taken - but this only covers game stability, no objective spawning, etc. So _**expect bugs.**_ 
+
 * Maps by Vozati [WotC Edition]; no hard crashes as-is    
 * [WOTC] Waterfowl's Map Pack; no hard crashes as-is         
 * Even More Maps! [WOTC]; no hard crashes as-is     
 * Missing Packages Fix - Parcels and Maps Edition; For this one, you´ll need to replace some files (thanks to RustyDios for providing the fix):
-* * https://steamcommunity.com/workshop/filedetails/discussion/1140305914/2641874742501027600/.
+  * https://steamcommunity.com/workshop/filedetails/discussion/1140305914/2641874742501027600/.
 * Doctor Mandarbs Map-Pack (WotC); For this one, you´ll need to replace some files (again, thanks to RustyDios):
-* *  https://discord.com/channels/590853492084572170/590853874760417302/786723203463774208
-* * https://steamcommunity.com/workshop/filedetails/discussion/1140305914/2641874742501027600/.  
+  *  https://discord.com/channels/590853492084572170/590853874760417302/786723203463774208
+  * https://steamcommunity.com/workshop/filedetails/discussion/1140305914/2641874742501027600/.  
 * Doctor Mandarbs Map-Pack (TLE); no hard crashes as-is     
 * Operations Unknown: An XCOM 2 Map Mod [WOTC]; no hard crashes as-is    
-* Eclipsezr's Map Pack runs with LWOTC but the maps themselves are quite buggy - it´s not reccomended to run it with LWOTC due to this. 
+* Eclipsezr's Map Pack runs with LWOTC but the maps themselves are quite buggy - it´s not recommended to run it with LWOTC due to this. 
 
 TL;DR Don't run map mods with LWotC unless you really know what you are doing **_and_** are willing to deal with bugs coming your way. 
 
