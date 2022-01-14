@@ -1,18 +1,16 @@
-If you would like to play test Long War of the Chosen, first: thank you! It's much appreciated.
+# Steam Installation (recommended)
 
-To get going with the mod, just follow the installation steps below. If you run into issues, check out the [Troubleshooting Guide](https://docs.google.com/document/d/1EEZqmzCQQoprh3sDFZQZyiuyRE8I_lsA7Z8pHTSRuzU/edit?usp=sharing).
+LWOTC 1.0 was [released on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2683996590) ~upon the heat death of the universe~ on 16 Dec 2021! For the latest release version, subscribe to and follow all directions there (rather than the manual method described below)
 
-# Installation steps
+# Manual Installation
 
- 1. **Unsubscribe from the [X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495) mod if you're subscribed to it. Don't worry, the version that comes with LWOTC (and is required by LWOTC) is backwards compatible with the version on the Workshop.**
+ 1. Download the latest LWOTC release from [Nexus Mods](https://www.nexusmods.com/xcom2/mods/757/?tab=files). Starting with version 1.0, LWOTC does not require a customized highlander; use the one on the workshop.
 
- 2. Download the LWOTC beta 5 stable release from [Nexus Mods](https://www.nexusmods.com/xcom2/mods/757/?tab=files). The full releases include Long War of the Chosen itself and a custom version of the Community Highlander/DLC2 Highlander.
-
- 3. Unpack the zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory (on Windows). If the 'Mods' directory doesn't exist, create it first.
+ 2. Unpack the zip archive to your `Steam\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods` directory (on Windows). If the 'Mods' directory doesn't exist, create it first.
 
     You should end up with the directories `...\XCom2-WarOfTheChosen\XComGame\Mods\LongWarOfTheChosen` and `...\XCom2-WarOfTheChosen\XComGame\Mods\X2WOTCCommunityHighlander`.
 
-    **Upgrading from an earlier version of LWOTC** If you're installing the complete package (approx. 2.2GB), remove any existing `LongWarOfTheChosen`, `X2WOTCCommunityHighlander` and `DLC2CommunityHighlander` folders from the 'Mods' directory before unpacking the new ones. If you're installing an update package, unpack it into `Mods` without deleting the existing mods first, and overwrite the existing files.
+    **Upgrading from an earlier version of LWOTC** If you're installing the complete package (approx. 2.2GB), remove any existing `LongWarOfTheChosen`, `X2WOTCCommunityHighlander` and `DLC2CommunityHighlander` folders from the 'Mods' directory before unpacking the new `LongWarOfTheChosen`. If you're installing an update package, unpack it into `Mods` without deleting the existing mods first, and overwrite the existing files.
 
     **Mac users** See Feral Interactive's instructions on ["installing mods that you have downloaded"](https://support.feralinteractive.com/en/mac-linux-games/xcom2/faqs/modding_steam_full/) for Mac OS X
 
