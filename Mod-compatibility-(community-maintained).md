@@ -6,7 +6,7 @@
 * **_Strategy Overhaul: Covert Infiltration is not compatible. Full stop._**
 * **_Check out the [Alternative Mod Launcher](https://www.reddit.com/r/xcom2mods/comments/7joq13/alternative_mod_launcher/) and stay updated by joining the [discord](https://discord.gg/tBcQ97j). It is a much better resource than the default launcher._**
 * **Rule of thumb for modding LWOTC (and XCOM 2 in general). Read. The. Description.** Read each mod’s descriptions and comment section thoroughly, there are quite a few abandoned mods and it is worth a few minutes to avoid hours of frustration when you are twenty hours into your campaign and you get an unsolvable CTD. Only ask questions related to a mod when you can´t find the info there.
-* ***Join the #modcompatibility conversation on the [LWotC Discord](https://discord.gg/7Q7YkB9 ) to get the latest updates and #lwotc-modding conversation to discuss particular issues with LWOTC-specific mod creation.***
+* ***Join the #modcompatibility conversation on the [LWotC Discord](https://discord.gg/YvgQTmj) to get the latest updates and #lwotc-modding conversation to discuss particular issues with LWOTC-specific mod creation.***
 * For general modding installation and know-how, there is a pretty detailed wiki on Reddit (https://www.reddit.com/r/xcom2mods/wiki/index#wiki_testing_.26amp.3B_debugging.). Reccomended reading: 
 * https://www.reddit.com//r/xcom2mods/wiki/mod_troubleshooting - your first stop in the case of crashes, things not working, etc.
 * https://www.reddit.com/r/xcom2mods/wiki/index/dlcrunorder How to make a mod´s scripts load before LWOTC
@@ -205,7 +205,7 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 * * [WotC] Gene Mods (Note: you'll also need Mitzruti's Perk Pack, [WOTC] Shadow Ops Perk Pack, [WOTC]Bstar's Perk Pack, Flame Viper - WotC, [WOTC] Celatid Alien, and [WOTC] Bio Division 2.0 for more Gene Mods, abilities, corpses and autopsies.)
 
 **InterventoR has made a ton of patches for other class and enemy mods to work with LWOTC. The Class changes are recommended to be run as a whole but the enemy mod and gear patches can run standalone. Overwrite the parent mod folders with those from the BT Mod Collection**
-https://discord.com/channels/590853492084572170/615617695852920845/660948570874052639
+https://drive.google.com/drive/folders/1kMBb1uc4T_r2axK5af-5YNoW1Ut8pYdM
 
 The main 3 files are ClassPool Redux (integrates a lot of classes in the LWOTC ecosystem), Expanded Enemies Redux (ditto for enemy mods, mostly fully modular) and Raider Factions Redux (integrates 4th faction raider teams like RealityMachina´s Marauders, PumaTheGreat´s GOP operatives or SCP MTFs etc.)
 * Running Faction Anchor and Ai to AI activations is reccomended, but not required. 
