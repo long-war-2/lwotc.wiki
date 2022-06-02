@@ -147,6 +147,8 @@ These mods are potentially compatible provided specific steps are taken - but th
 * Operations Unknown: An XCOM 2 Map Mod [WOTC]; no hard crashes as-is    
 * Eclipsezr's Map Pack runs with LWOTC but the maps themselves are quite buggy - it´s not recommended to run it with LWOTC due to this. 
 
+**_Eclipsezr is rebuilding his maps and releasing them individually. They are worth a shot if you are interested in his work._**
+
 TL;DR Don't run map mods with LWotC unless you really know what you are doing **_and_** are willing to deal with bugs coming your way. 
 
 ### Mods that are designed to work with LWOTC:
