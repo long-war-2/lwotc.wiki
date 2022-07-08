@@ -81,6 +81,8 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 * Show Infiltration percentage in Squad Select
 * Simple Red Fog
 * Skulljack Feedback Fix
+* Panic Mod WOTC
+* Realistic Panic Behavior
 * SWR Hidden Potential , and ANYTHING ADDING HIDDEN POTENTIAL
 * SWR Not Created Equal, and ANYTHING ADDING NCE
 * Working Scientists
