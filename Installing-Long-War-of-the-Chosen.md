@@ -88,7 +88,7 @@ For a full list of mods and information, we have a HUGE [[community-maintained l
   
  2. List of Quality of Life mods that work OK with LWOTC, and we recommend.
     
-    * [\[WOTC\] Additional Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1127409511)
+    * [\[WOTC\] Unit Flag Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2285967646)
     Lets you see enemy Damage Range, Aim, Movement, and HP on the map.
 
     * [Free Camera Rotation](https://steamcommunity.com/sharedfiles/filedetails/?id=616359783)
