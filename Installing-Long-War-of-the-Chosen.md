@@ -1,6 +1,6 @@
 # Steam Installation (recommended)
 
-LWOTC 1.0 was [released on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2683996590) ~upon the heat death of the universe~ on 16 Dec 2021! For the latest release version, subscribe to and follow all directions there (rather than the manual method described below)
+LWOTC 1.0 is [available on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2683996590). For the latest release version, subscribe to and follow all directions there (rather than the manual method described below)
 
 # Manual Installation
 
