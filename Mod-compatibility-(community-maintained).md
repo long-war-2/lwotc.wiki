@@ -161,52 +161,52 @@ TL;DR Don't run map mods with LWotC unless you really know what you are doing **
 * Shadow Ops Classes for LWOTC: Full LWOTC integration of Shadow Ops Classes for LW2.
 * Buildable Units for LWOTC - this will be required for some functionality of Mod Jam such as Advent Psiops or Celatid Turret buildable version, but otherwise is not required for the base enemy/item compatibility.  
 * Mod Jam: A pretty intensive compatibility patch for several WOTC mods. Designed to be modular in mind but there is some interplay between the mods it makes compatible. **_READ. THE. DESCRIPTION. AND. DISCUSSIONS_**. Easiest way to run Mod Jam is to subscribe to Sgt. Hobo´s collection (Arubiano in the LWOTC discord) which includes all requirements for Mod Jam (https://steamcommunity.com/sharedfiles/filedetails/?id=2299170518&searchtext=mod+jam). Mods are still being added to Mod Jam and Kiruka has no brakes so this list is by no means complete: check the Workshop page for details
-* * [WOTC] Bayonets by Iridar
-* * [WOTC] Iridar's SPARK Arsenal 3.0. Ballistic Shields, Bitterfrost Protocol, Chemthrower Abilities, Immolator Overhaul and Rocket Launchers all add their features as SPARK gear. 
-* * [WOTC] Iridar's Underbarrel Attachments
-* * [WOTC] Rocket Launchers 2.0 -_**THIS MOD WILL REQUIRE YOU TO DISABLE LWOTC´S ABILITY ICON COSTS OR FLECHE WILL MAKE YOUR GAME CRASH. WARNING ISSUED. **_
-* * * Disable LWOTC´s integrated ability color HUD in LWOverhaul.ini and select "Use Base Game Ability Hud" in the in game options:
+  * [WOTC] Bayonets by Iridar
+  * [WOTC] Iridar's SPARK Arsenal 3.0. Ballistic Shields, Bitterfrost Protocol, Chemthrower Abilities, Immolator Overhaul and Rocket Launchers all add their features as SPARK gear. 
+  * [WOTC] Iridar's Underbarrel Attachments
+  * [WOTC] Rocket Launchers 2.0 -_**THIS MOD WILL REQUIRE YOU TO DISABLE LWOTC´S ABILITY ICON COSTS OR FLECHE WILL MAKE YOUR GAME CRASH. WARNING ISSUED. **_
+    * Disable LWOTC´s integrated ability color HUD in LWOverhaul.ini and select "Use Base Game Ability Hud" in the in game options:
 `[LW_Overhaul.LWTemplateMods]`
 `USE_ACTION_ICON_COLORS=FALSE`
-* * * Note that as per Beta 4.0 and subsequent Dev builds, there are attempts at fixing this bug. See the LWOTC modding discord for details. 
-* * [WoTC]ADVENT Sniper. Interacts with SPARK Arsenal (Snipers are the requirement for one of the items, Sabot Ammo)
-* * [WoTC]ADVENT Duelist
-* * [WOTC] Advent Psi Ops
-* * [WoTC] Pathfinders. Interacts with Additional Ammo Types.
-* * Additional Ammo Types
-* * Immolator + Chemthrower Abilities
-* * [WOTC] Immolator Overhaul
-* * Bitterfrost Protocol (Note: this one's changes in particular are very reliant on Advent Cryo Priest Standalone. Be sure to run them together. A Better DLC can be used instead of Advent Cryo Priest Standalone if you want.)
-* * [WOTC] System Infiltration 2.2
-* * [WOTC] Spart's Standalone Sawed-Off Shotgun
-* * [WOTC] Celatid Alien
-* * [WOTC] Jet Packs
-* * Jump Jets
-* * True Primary Secondaries [BETA]
-* * [WOTC] Dual Wielded Pistols 2.0
-* * Dual Wield Melee
-* * [WOTC] Bio Division 2.0
-* * Ability To Slot Reassignment
-* * Additional Vest Types (Note: you'll also need [WOTC] Bstar's Perk Pack for abilities.)
-* * [WOTC] Corrosive Rounds
-* * Explosives Destroy Corpses: while the base feature of explosives destroying corpses is LWOTC native, this is needed for Mod Jam added enemies to also be affected by it. 
-* * XCOM Psionics Overhaul V3 (Note: you'll also need Mitzruti's Perk Pack, its DLC Extension, [WOTC] More Psi Abilities and [WOTC] Stormrider Class to complete the Psion Tree. The Stormrider's class itself can be disabled if you don't want to use it.)
-* * [WotC] EU Psi Armor
-* * SPARK Launchers Redux
-* * Advent Cryo Priest Standalone (Note: this one's changes in particular are very reliant on Bitterfrost Protocol. Be sure to run them together.)
-* * [WOTC] Iridar's LW2 Laser and Coil Weapons - Assets (Note: you do not need to sub to any of the mentioned requirements in that mod's description that you didn't already have before. Mod Jam handles the creating and editing of the templates.)
-* * [WOTC] Playable Titan Armor
-* * [WoTC] Custodian Pack (Note: you'll also need Mitzruti's Perk Pack, its DLC Extension, [WOTC] Extended Perk Pack and [WOTC] Shadow Ops Perk Pack for abilities. You can disable the Shadow Ops classes if you don't want to use them, or get my LWOTC version if you do want to use them.)
-* * [WOTC] Iridar's Autopistol Overhaul
-* * [WOTC] Gun Raise Animation
-* * [WoTC] Purge Priests (Note: you'll also need [WOTC] Extended Perk Pack and a recent Dev Build of Long War of the Chosen for abilities.)
-* * Scouting Protocol WOTC
-* * ADVENT Warlock - WotC (Note: you'll also need Mitzruti's Perk Pack for abilities.)
-* * Flame Viper - WotC
-* * [WOTC] Ballistic shields - Note that this will add another set of shields to your game; they are different than the ones Templars use from Beta 4 onwards. SPARK Arsenal relies on this to add SPARK shields, but can be used without. 
-* * [WoTC] Muton Harriers (Note: you'll also need Additional Ammo Types for an inventory image.)
-* * [WOTC] Advent Medic (Note: you'll also need [WOTC] Extended Perk Pack and [WOTC] Shadow Ops Perk Pack for abilities.)
-* * [WotC] Gene Mods (Note: you'll also need Mitzruti's Perk Pack, [WOTC] Shadow Ops Perk Pack, [WOTC]Bstar's Perk Pack, Flame Viper - WotC, [WOTC] Celatid Alien, and [WOTC] Bio Division 2.0 for more Gene Mods, abilities, corpses and autopsies.)
+    * Note that as per Beta 4.0 and subsequent Dev builds, there are attempts at fixing this bug. See the LWOTC modding discord for details. 
+  * [WoTC]ADVENT Sniper. Interacts with SPARK Arsenal (Snipers are the requirement for one of the items, Sabot Ammo)
+  * [WoTC]ADVENT Duelist
+  * [WOTC] Advent Psi Ops
+  * [WoTC] Pathfinders. Interacts with Additional Ammo Types.
+  * Additional Ammo Types
+  * Immolator + Chemthrower Abilities
+  * [WOTC] Immolator Overhaul
+  * Bitterfrost Protocol (Note: this one's changes in particular are very reliant on Advent Cryo Priest Standalone. Be sure to run them together. A Better DLC can be used instead of Advent Cryo Priest Standalone if you want.)
+  * [WOTC] System Infiltration 2.2
+  * [WOTC] Spart's Standalone Sawed-Off Shotgun
+  * [WOTC] Celatid Alien
+  * [WOTC] Jet Packs
+  * Jump Jets
+  * True Primary Secondaries [BETA]
+  * [WOTC] Dual Wielded Pistols 2.0
+  * Dual Wield Melee
+  * [WOTC] Bio Division 2.0
+  * Ability To Slot Reassignment
+  * Additional Vest Types (Note: you'll also need [WOTC] Bstar's Perk Pack for abilities.)
+  * [WOTC] Corrosive Rounds
+  * Explosives Destroy Corpses: while the base feature of explosives destroying corpses is LWOTC native, this is needed for Mod Jam added enemies to also be affected by it. 
+  * XCOM Psionics Overhaul V3 (Note: you'll also need Mitzruti's Perk Pack, its DLC Extension, [WOTC] More Psi Abilities and [WOTC] Stormrider Class to complete the Psion Tree. The Stormrider's class itself can be disabled if you don't want to use it.)
+  * [WotC] EU Psi Armor
+  * SPARK Launchers Redux
+  * Advent Cryo Priest Standalone (Note: this one's changes in particular are very reliant on Bitterfrost Protocol. Be sure to run them together.)
+  * [WOTC] Iridar's LW2 Laser and Coil Weapons - Assets (Note: you do not need to sub to any of the mentioned requirements in that mod's description that you didn't already have before. Mod Jam handles the creating and editing of the templates.)
+  * [WOTC] Playable Titan Armor
+  * [WoTC] Custodian Pack (Note: you'll also need Mitzruti's Perk Pack, its DLC Extension, [WOTC] Extended Perk Pack and [WOTC] Shadow Ops Perk Pack for abilities. You can disable the Shadow Ops classes if you don't want to use them, or get my LWOTC version if you do want to use them.)
+  * [WOTC] Iridar's Autopistol Overhaul
+  * [WOTC] Gun Raise Animation
+  * [WoTC] Purge Priests (Note: you'll also need [WOTC] Extended Perk Pack and a recent Dev Build of Long War of the Chosen for abilities.)
+  * Scouting Protocol WOTC
+  * ADVENT Warlock - WotC (Note: you'll also need Mitzruti's Perk Pack for abilities.)
+  * Flame Viper - WotC
+  * [WOTC] Ballistic shields - Note that this will add another set of shields to your game; they are different than the ones Templars use from Beta 4 onwards. SPARK Arsenal relies on this to add SPARK shields, but can be used without. 
+  * [WoTC] Muton Harriers (Note: you'll also need Additional Ammo Types for an inventory image.)
+  * [WOTC] Advent Medic (Note: you'll also need [WOTC] Extended Perk Pack and [WOTC] Shadow Ops Perk Pack for abilities.)
+  * [WotC] Gene Mods (Note: you'll also need Mitzruti's Perk Pack, [WOTC] Shadow Ops Perk Pack, [WOTC]Bstar's Perk Pack, Flame Viper - WotC, [WOTC] Celatid Alien, and [WOTC] Bio Division 2.0 for more Gene Mods, abilities, corpses and autopsies.)
 
 **InterventoR has made a ton of patches for other class and enemy mods to work with LWOTC. The Class changes are recommended to be run as a whole but the enemy mod and gear patches can run standalone. Overwrite the parent mod folders with those from the BT Mod Collection**
 https://drive.google.com/drive/folders/1kMBb1uc4T_r2axK5af-5YNoW1Ut8pYdM
@@ -222,7 +222,7 @@ _There are three types of mods listed below:_
 
 _1. Mods that are mostly compatible but might require some ini edits, or patches to function properly_. Most Voice packs and Cosmetic/Soldier customization mod fall here, barring issues with the models themselves. You might need to add WOTC soldier classes to the Xcom Content.ini files in that mod. 
 * Dedicated Pistol Slot 2.0: To use this, the integrated Pistol Slot in LWOTC has to be disabled by the following .ini edit: 
-* * DISABLE_LW_PISTOL_SLOT = True in XcomLWOverhaul.ini
+  * DISABLE_LW_PISTOL_SLOT = True in XcomLWOverhaul.ini
 _2. Mods that work but have minor issues that would need to be fixed by the original mod author (or caretaker) but are playable in their current state._
 
 _3. Mods that are not compatible yet or are actively being tested and tweaked by the community_
@@ -237,15 +237,15 @@ _3. Mods that are not compatible yet or are actively being tested and tweaked by
  * WOTC Idle Suppression - technically mod functions as intended, but LW2 generally has a higher # of actors on screen at any one time, so the mod drains system resources very quickly.
  * Allies Unknown - As it adds a new faction on the map, but for some reason it causes the game performance in battle to go down considerably. _Note: This was the case in LW2 as well, it is unlikely to be corrected_
 18.04.2021, Knight of NSFW: I have noticed this happens only with specific Resistance Orders (e.g. Alien Defector, Xenomedicine). Bigger issue is that it offers free resistance operations at no cost (since there is no tied Chosen for an ambush)
-* * * Allies Unknown Species Mod: Asari
-* * * Allies Unknown Species Mod: Krogans
-* * * Allies Unknown Species Mod: Quarians
-* * * Allies Unknown Species Mod: Rogue ADVENT Hybrids
-* * * Allies Unknown Species Mod: Salarians
-* * * Allies Unknown Species Mod: Turians
-* * * Allies Unknown Species Mod: Twi'leks
-* * * Allies Unknown Species(?) Mod: HK-Series Droids
-* * * Allies Unknown: War or the Chosen Edition
+    * Allies Unknown Species Mod: Asari
+    * Allies Unknown Species Mod: Krogans
+    * Allies Unknown Species Mod: Quarians
+    * Allies Unknown Species Mod: Rogue ADVENT Hybrids
+    * Allies Unknown Species Mod: Salarians
+    * Allies Unknown Species Mod: Turians
+    * Allies Unknown Species Mod: Twi'leks
+    * Allies Unknown Species(?) Mod: HK-Series Droids
+    * Allies Unknown: War or the Chosen Edition
 * Chimera Perk Pack and Classes - _"(May work if you actively splice CPP abilities and/or disable CPP Long War scripts)"_ 
 
 
