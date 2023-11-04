@@ -1,1 +1,0 @@
-This page has moved to [[Installing Long War of the Chosen]].
