@@ -1,12 +1,13 @@
 ## What is Long War of the Chosen?
 
-Long War of the Chosen is a total conversion mod that makes significant changes to [XCOM 2](https://store.steampowered.com/app/268500/XCOM_2/) with the [War of the Chosen DLC](https://store.steampowered.com/app/593380/XCOM_2_War_of_the_Chosen/) Enabled, such as making the global mission selection screen, the Geoscape, a battlefield unto itself. One of the most significant changes is the increased number of soldiers the commander can take on each mission, allowing for more rapid promotions. The mod integrates the custom classes introduced in [Long War 2](https://steamcommunity.com/sharedfiles/filedetails/?id=844674609) with the new Faction Hero Classes introduced in the War of the Chosen DLC. 
+Long War of the Chosen is a total conversion mod that makes significant changes to [XCOM 2](https://store.steampowered.com/app/268500/XCOM_2/) with the [War of the Chosen DLC](https://store.steampowered.com/app/593380/XCOM_2_War_of_the_Chosen/) Enabled, such as making the global mission selection screen, the Geoscape, a battlefield unto itself. One of the most significant changes is the increased number of soldiers the commander can take on each mission, allowing for more rapid promotions. The mod integrates the custom classes introduced in [Long War 2](https://steamcommunity.com/sharedfiles/filedetails/?id=844674609) with the new Faction Hero Classes introduced in the War of the Chosen DLC.
 
-Some other changes include: A much longer and more challenging campaign, running for 100 to 120 missions on average (200-300 hours). New Infiltration mechanics that require you to send out multiple squads at once. Manage resistance Havens and have resistance members scrounge for supplies, gather intelligence or recruit more people to your cause. 
+Some other changes include: A much longer and more challenging campaign, running for 100 to 120 missions on average (200-300 hours). New Infiltration mechanics that require you to send out multiple squads at once. Manage resistance Havens and have resistance members scrounge for supplies, gather intelligence or recruit more people to your cause.
 
-Thirteen Soldier classes: Reaper, Templar, Skirmisher, Sharpshooter, Shinobi, Ranger, Assault, Gunner, Grenadier, Specialist, Technical and Psionic Operative (plus [Sparks](https://store.steampowered.com/app/433091/XCOM_2_Shens_Last_Gift/) for DLC owners), each with unique secondary weapons and unique skill trees. 
+Thirteen Soldier classes: Reaper, Templar, Skirmisher, Sharpshooter, Shinobi, Ranger, Assault, Gunner, Grenadier, Specialist, Technical and Psionic Operative (plus [SPARKs](https://store.steampowered.com/app/433091/XCOM_2_Shens_Last_Gift/) for DLC owners), each with unique secondary weapons and unique skill trees.
 
-Two new weapon tiers, Lasers and Coilguns. Dozens of new enemies including “The Chosen” who will invade your missions unannounced and make things harder for the XCOM project. And Smarter battlefield AI ADVENT strategic AI that tries to counter your moves. 
+Two new weapon tiers, Lasers and Coilguns. Dozens of new enemies including "The Chosen" who will launch increasingly deadly interventions against your resistance contacts and make things harder for the XCOM project. And smarter ADVENT battlefield AI that tries to counter your moves.
+
 
 ## Who’s developing Long War of the Chosen?
 
@@ -14,25 +15,20 @@ Long War of the Chosen is primarily a port of the existing [Long War 2](https://
 
 There have been several attempts to create a Long War of the Chosen. This is the latest, started by [Peter Ledbrook](https://github.com/pledbrook) in early 2019. He single-handedly rebooted the project, put it on [GitHub](https://github.com/long-war-2/lwotc) and on April 4th 2019 released the first fully playable alpha. He has since been joined by a community of modders, [streamers](http://Twitch.tv/Kaen_SG) and players who are trying to make the game great again.
 
+After the Steam release, the previous developers went on a hiatus. The project was handed over to [Tedster](https://github.com/Tedster59) in summer 2023.
+
 
 ## How do I install Long War of the Chosen?
 
-Follow the installation instructions [on this wiki](Installing-Long-War-of-the-Chosen).
+The easiest way is to subscribe on Steam Workshop. Alternatively, follow the installation instructions [on this wiki](Installing-Long-War-of-the-Chosen).
 
-## Why isn’t it on Steam Workshop?
-
-Long War of the Chosen depends on a modified version of the Community Highlander, which isn’t yet available on Steam Workshop. Until it is, we can’t reasonably publish LWOTC there.
-
-
-## When can I get it on the Steam Workshop?
-
-As soon as a LWOTC-compatible version of the Community Highlander is available on the Steam Workshop, we will publish LWOTC. We don’t yet have a time frame for when that will happen, but we will work to get it done as soon as we can.
 
 ## What WOTC features are in/not in LWOTC?
 
 Most of the new WOTC features, like covert actions and the Chosen themselves, are in LWOTC. Some are better integrated than others.
 
 The main feature that is off by default are resistance orders (there is a second wave option to enable them, however they have not been balanced)
+
 
 ## Is Long War of the Chosen balanced and as challenging as the original Long War 2?
 
@@ -41,7 +37,7 @@ The War of the Chosen expansion introduced a lot of new features that have alrea
 The core aim at this point is to keep the mod as close to the challenge and difficulty of version 1.5 of Long War 2. That means some much-loved elements of WOTC will be removed or nerfed in the interests of both balance and time. Ultimately, we want to get a playable mod into players hands as soon as possible.
 
 
-## I’ve followed the installation instructions and LWOTC doesn’t work, what can I do?
+## I've followed the installation instructions and LWOTC doesn't work, what can I do?
 
 Follow the step-by-step instructions in our [LWOTC Troubleshooting Guide](https://docs.google.com/document/d/1EEZqmzCQQoprh3sDFZQZyiuyRE8I_lsA7Z8pHTSRuzU/edit?usp=sharing).
 
@@ -79,6 +75,7 @@ We are still working on our own wiki. In the meantime, you can get more informat
 **~~YES!!!~~**...  No. This is an open source, community-driven, volunteer project. No one is getting paid anything by anyone for working on it. While we appreciate that many people would like to support the project financially, we are currently not accepting any monetary donations.
 
 Except maybe [Kaen](https://www.youtube.com/c/Kaen_SG), who gets paid in Likes. And for the 7 “Likes” he got from the 1000+ hours spent working on the project, he is now sailing around the Mediterranean on his $150M Luxury Yacht streaming LWOTC from his private satellite. Thanks guys! 
+
 
 ## How can I contribute to the Project?
 
@@ -136,29 +133,15 @@ Some mods have been fully and/or partially integrated into Long War of the Chose
 
 These mods have been fully integrated into LWOTC:
 
-[[WOTC] New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091) by Tzarnal - MoonWolf
-
-[[WOTC] Detailed Soldier Lists](https://steamcommunity.com/sharedfiles/filedetails/?id=1128263618) by -bg-
-
-[LW2: View Infiltrating Squad](https://steamcommunity.com/sharedfiles/filedetails/?id=897020660) by LeaderEnemyBoss
-
-[LW2 Information Display](https://steamcommunity.com/sharedfiles/filedetails/?id=925598042) by notgreat
-
-[Show Infiltration percentage in Squad Select](https://steamcommunity.com/sharedfiles/filedetails/?id=888102133) -bg-
-
-[[WOTC] Tempest Combat](https://steamcommunity.com/sharedfiles/filedetails/?id=1428718101) by Udaya
-
-[[WOTC] Supreme Focus](https://steamcommunity.com/sharedfiles/filedetails/?id=1445339034) by Udaya
-
-[[WOTC] Skillful Skirmishing](https://steamcommunity.com/sharedfiles/filedetails/?id=1465736030) by Udaya
-
-[[WOTC] Not Enough Skirmishing](https://steamcommunity.com/sharedfiles/filedetails/?id=1123582370) by NotSoLoneWolf
-
-[Templar Reflect on Parry](https://steamcommunity.com/sharedfiles/filedetails/?id=1561966168) by AngelRane
-
-[[WOTC] Hero Classes Rebalance](https://steamcommunity.com/sharedfiles/filedetails/?id=1731970378) by Grobobobo
-
-[[WoTC]Long war Hero Perk pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1554154684) by Alterd-Rushnano
-
-
-<!-- Docs to Markdown version 1.0β17 -->
+* [[WOTC] New Promotion Screen By Default](https://steamcommunity.com/sharedfiles/filedetails/?id=1124609091) by Tzarnal - MoonWolf
+* [[WOTC] Detailed Soldier Lists](https://steamcommunity.com/sharedfiles/filedetails/?id=1128263618) by -bg-
+* [LW2: View Infiltrating Squad](https://steamcommunity.com/sharedfiles/filedetails/?id=897020660) by LeaderEnemyBoss
+* [LW2 Information Display](https://steamcommunity.com/sharedfiles/filedetails/?id=925598042) by notgreat
+* [Show Infiltration percentage in Squad Select](https://steamcommunity.com/sharedfiles/filedetails/?id=888102133) -bg-
+* [[WOTC] Tempest Combat](https://steamcommunity.com/sharedfiles/filedetails/?id=1428718101) by Udaya
+* [[WOTC] Supreme Focus](https://steamcommunity.com/sharedfiles/filedetails/?id=1445339034) by Udaya
+* [[WOTC] Skillful Skirmishing](https://steamcommunity.com/sharedfiles/filedetails/?id=1465736030) by Udaya
+* [[WOTC] Not Enough Skirmishing](https://steamcommunity.com/sharedfiles/filedetails/?id=1123582370) by NotSoLoneWolf
+* [Templar Reflect on Parry](https://steamcommunity.com/sharedfiles/filedetails/?id=1561966168) by AngelRane
+* [[WOTC] Hero Classes Rebalance](https://steamcommunity.com/sharedfiles/filedetails/?id=1731970378) by Grobobobo
+* [[WoTC]Long war Hero Perk pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1554154684) by Alterd-Rushnano
