@@ -9,7 +9,7 @@ steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods
 ```
 Create the directory `Mods` if it doesn't exist yet. Keep the explorer window open, you'll need it soon.
 
-3. You need to make AML aware of the local mod directory. Open AML's settings, and *Add* the local mod directory to *Mod Directories* if it's not there yet.
+3. You need to make AML aware of the local mod directory. Open AML's *Options > Settings...* and *Add* the local mod directory to *Mod Directories* if it's not there yet.
 4. Look for Long War of the Chosen in AML's list of mods. Right-click it and select *Show in Explorer*. You'll end up in a directory that ends in `268500/2683996590`. Move `2683996590` to `Mods` by dragging and dropping it. You should end up with a directory that ends in something like
 ```
 steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods\2683996590
