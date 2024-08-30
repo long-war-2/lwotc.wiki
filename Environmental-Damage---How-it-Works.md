@@ -12,7 +12,7 @@ There are 3 types of destructible objects. All objects in Unreal Engine are acto
 ## How environmental damage **should** work:
 First - Destructible actor cannot be destroyed or damaged by multiple hits. Not enough damage means none is dealt. There is one exception for now - targetable objects like gas barrels, they can be destroyed with multiple shots.
 
-Every weapon has a *environmental* damage parameter, every object hit causes a calculation. If the Enviroment damage is enough ti change the actor state, the actor will be damaged or destroyed. If the damage is not above the threshold,  damage is only cosmetic and only textures and models will change.
+Every weapon has a *environmental* damage parameter, every object hit causes a calculation. If the Enviroment damage is enough to change the actor state, the actor will be damaged or destroyed. If the damage is not above the threshold,  damage is only cosmetic and only textures and models will change.
 
 AOE damage has falloff reduction mechanics for both character damage and environment damage. For now this mechanic is applied to Grenades, Rockets and Shredgun/Shredstorm.
 
