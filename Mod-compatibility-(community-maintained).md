@@ -111,7 +111,7 @@ LWOTC has a particular provision for not overriding mod classes added by other m
 
 ## UI mods lists which can be used with LWOTC 
 ### Additional UI addons which seem compatible (bingo12345, 24.11.25)
-these are relatively new UI mods as of 2024. they can be listed already in other places. use **'[WOTC] Core Collection Meta Mod.'** for preventing potential bug. check detail of mod description. you may not need them all.
+these are relatively new UI mods as of 2024. they might be listed already in other places. use **'[WOTC] Core Collection Meta Mod'** to prevent potential bugs. check detail of mod description. you may not need them all.
 * [WOTC] Detailed Soldier Lists Redux
 * [WOTC] Extended Personnel Info Redux
 * [WOTC] Gotcha Again Redux - don't use it with [WOTC Gotcha Again](https://steamcommunity.com/sharedfiles/filedetails/?id=1124288875)
