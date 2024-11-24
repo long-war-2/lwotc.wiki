@@ -110,7 +110,7 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 LWOTC has a particular provision for not overriding mod classes added by other mods from the base game - the above trick can be used to have other mods load instead of LWOTC´s version (e.g. Detailed Soldier Lists), but **_be careful! This is not guaranteed to work without issues._**. Those mods were integrated for a reason rather than just making LWOTC dependent on them. 
 
 
-### Other UI addons which seem compatible (Knight of NSFW, 04.04.21)
+## Other UI addons which seem compatible (Knight of NSFW, 04.04.21)
 * [WotC] Armory Camera Tweak
 * [WOTC] Better Armory Item Stats
 * [WotC] Better Grappling!
@@ -131,7 +131,7 @@ LWOTC has a particular provision for not overriding mod classes added by other m
 * Show More Buff Details
 * WotC: Color Coded Bonds
 * [WOTC] Unlimited Ability Icons - Need special handling, check the mod discussions. It might be usable but you need to test it with your load order
-### Map Mod Compatibility:
+## Map Mod Compatibility:
 
 **_Some map mods are just not stable with LWotC. If a map mod has been abandoned or is no longer under development it is unlikely that it will ever be made compatible. Out of the box even vanilla maps have weird LOS issues, so there is no quesiton that modded maps can have edge cases that make LOS work in unpredictable ways. This is not an issue with LWotC. Use at your own risk_**
 
@@ -153,7 +153,7 @@ These mods are potentially compatible provided specific steps are taken - but th
 
 TL;DR Don't run map mods with LWotC unless you really know what you are doing **_and_** are willing to deal with bugs coming your way. 
 
-### Mods that are designed to work with LWOTC:
+## Mods that are designed to work with LWOTC:
 
 **Mods from [Kiruka](https://steamcommunity.com/id/kiruka/myworkshopfiles/?appid=268500):**
 
@@ -214,7 +214,7 @@ https://drive.google.com/drive/folders/1kMBb1uc4T_r2axK5af-5YNoW1Ut8pYdM
 The main 3 files are ClassPool Redux (integrates a lot of classes in the LWOTC ecosystem), Expanded Enemies Redux (ditto for enemy mods, mostly fully modular) and Raider Factions Redux (integrates 4th faction raider teams like RealityMachina´s Marauders, PumaTheGreat´s GOP operatives or SCP MTFs etc.)
 * Running Faction Anchor and Ai to AI activations is reccomended, but not required. 
 
-### Mods that are undergoing some testing and/or require some manual changes to work with LWotC
+## Mods that are undergoing some testing and/or require some manual changes to work with LWotC
 
 _Stay updated on progress by checking the #modcompatibility and #lwotc-modding channels of the [LWotC Discord](https://discord.gg/7Q7YkB9)_
 
@@ -249,17 +249,17 @@ _3. Mods that are not compatible yet or are actively being tested and tweaked by
 * Chimera Perk Pack and Classes - _"(May work if you actively splice CPP abilities and/or disable CPP Long War scripts)"_ 
 
 
-### Musashi's RPG Overhaul
+## Musashi's RPG Overhaul
 
 There appear to be incompatibilities due to the integration of New Promotion Screen By Default (NPSBD) and [WOTC] Detailed Soldier Lists (DSL) into both mods. A switch has been added to prevent the conflict with NPSBD but it doesn't address the GeoScape lag issue._If you have experience running RPGO and LWotC together please post it here (deaconivory 2021.12.16)_
 
 **_Update 2022.03.27: A new mod has been released that works to resolve incompatibilities between LWotC and RPGO. [RPGO & LWOTC - Compatibility and Balance Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2774354113)
 
-### Strategy Overhaul: Covert Infiltration
+## Strategy Overhaul: Covert Infiltration
 
  This mod and its bridges are not compatible. Full stop.
 
-### LWotC Incompatible Mods:
+## LWotC Incompatible Mods:
 * Sensor Fences - HARD CRASH AFTER MISSION END IF A FENCE IS BROKEN. USE AT YOUR OWN RISK. 
 * Additional Mission Types Redux: missions are not set up for LWOTC interaction. 
 * [WOTC] Dedicated Pistol Slot: use the 2.0 version and read  the notes above. 
@@ -277,7 +277,7 @@ There appear to be incompatibilities due to the integration of New Promotion Scr
 `+NonInfiltrationMissions="missionname"`
 * Any mod adding classes is likely "compatible" but won´t be set up for LWOTC so performance can be inconsistent. Your mileage may vary. 
 
-### LWotC Compatible Mods: 
+## LWotC Compatible Mods: 
 
 _If a mod is on this list someone has tested it with LWotC and is confident enough to claim that they are compatible. Nothing in modding can ever be 100% accurate for every circumstance and load order, but installing these mods is probably a safe bet. (updated 2019/12/30 - Deacon Ivory)_ 
 
@@ -450,7 +450,7 @@ _If a mod is on this list someone has tested it with LWotC and is confident enou
 * [WOTC] Civilians Revamped
 * WotC: Show GTS Class Counts 
 
-### User Requests (a.k.a. Community Wish-list)
+## User Requests (a.k.a. Community Wish-list)
 _Mods that are commonly requested. Feel free to subscribe to them and test them out. Report back with your findings._
 
 * More Resistance Ops
