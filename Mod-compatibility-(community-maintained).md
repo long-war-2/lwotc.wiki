@@ -118,8 +118,8 @@ these are relatively new UI mods as of 2024. they can be listed already in other
 , [Peek From Concealment ](https://steamcommunity.com/sharedfiles/filedetails/?id=1123555539)and its [UI Fix ](https://steamcommunity.com/sharedfiles/filedetails/?id=1136981000)and [MissClick Protection ](https://steamcommunity.com/sharedfiles/filedetails/?id=2480522533). it's not simple UI mod. it's changing game a little bit. use [WOTC Gotcha Again](https://steamcommunity.com/sharedfiles/filedetails/?id=1124288875) if you don't want concealment change about cover.
 * [WOTC] Quick Soldier Info
 * [WOTC] Soldier Info Redux
-* [WOTC] Tactical UI Kill Counter Redux
-* [WOTC] Unit Flag Extended
+* [WOTC] Tactical UI Kill Counter Redux - don't use it with 'TacticalUI Kill Counter'
+* [WOTC] Unit Flag Extended - (Alternatively: '[WOTC] Additional Icons'), don't use them both.
 
 
 ### UI addons which seem compatible (Knight of NSFW, 21.04.04)
