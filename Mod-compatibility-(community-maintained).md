@@ -109,8 +109,20 @@ You can easily install these mods by subscribing to [this Steam Collection](http
 
 LWOTC has a particular provision for not overriding mod classes added by other mods from the base game - the above trick can be used to have other mods load instead of LWOTC´s version (e.g. Detailed Soldier Lists), but **_be careful! This is not guaranteed to work without issues._**. Those mods were integrated for a reason rather than just making LWOTC dependent on them. 
 
+## UI mods lists which can be used with LWOTC 
+### Additional UI addons which seem compatible (bingo12345, 24.11.25)
+these are relatively new UI mods as of 2024. they can be listed already in other places. use **'[WOTC] Core Collection Meta Mod.'** for preventing potential bug. check detail of mod description. you may not need them all.
+* [WOTC] Detailed Soldier Lists Redux
+* [WOTC] Extended Personnel Info Redux
+* [WOTC] Gotcha Again Redux - don't use it with [WOTC Gotcha Again](https://steamcommunity.com/sharedfiles/filedetails/?id=1124288875)
+, [Peek From Concealment ](https://steamcommunity.com/sharedfiles/filedetails/?id=1123555539)and its [UI Fix ](https://steamcommunity.com/sharedfiles/filedetails/?id=1136981000)and [MissClick Protection ](https://steamcommunity.com/sharedfiles/filedetails/?id=2480522533). it's not simple UI mod. it's changing game a little bit. use [WOTC Gotcha Again](https://steamcommunity.com/sharedfiles/filedetails/?id=1124288875) if you don't want concealment change about cover.
+* [WOTC] Quick Soldier Info
+* [WOTC] Soldier Info Redux
+* [WOTC] Tactical UI Kill Counter Redux
+* [WOTC] Unit Flag Extended
 
-## Other UI addons which seem compatible (Knight of NSFW, 04.04.21)
+
+### UI addons which seem compatible (Knight of NSFW, 21.04.04)
 * [WotC] Armory Camera Tweak
 * [WOTC] Better Armory Item Stats
 * [WotC] Better Grappling!
