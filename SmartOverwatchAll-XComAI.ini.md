@@ -9,6 +9,8 @@
 +Behaviors=(BehaviorName=SelectAbility-PistolOverwatch, NodeType=Action)
 
 
++Behaviors=(BehaviorName=SelectAbility-IRI_TemplarShield, NodeType=Action)
++Behaviors=(BehaviorName=SelectAbility-IRI_Rider_Intercept, NodeType=Action)
 +Behaviors=(BehaviorName=SelectAbility-OneForAll, NodeType=Action)
 +Behaviors=(BehaviorName=SelectAbility-SteadyWeapon, NodeType=Action)
 +Behaviors=(BehaviorName=SelectAbility-Stock_LW_Bsc_Ability, NodeType=Action)
@@ -32,8 +34,10 @@
     Child[4]=SelectAbility-Stock_LW_Sup_Ability, \\
     Child[5]=SelectAbility-SniperRifleOverwatch, \\
     Child[6]=SelectAbility-SnapShotOverwatch, \\
-    Child[7]=SelectAbility-Overwatch, \\
-    Child[8]=SelectAbility-PistolOverwatch, \\
-    Child[9]=SelectAbility-HunkerDown, \\
-    Child[10]=SelectAbility-OneForAll)
+    Child[7]=SelectAbility-PistolOverwatch, \\
+    Child[8]=SelectAbility-Overwatch, \\
+    Child[9]=SelectAbility-IRI_Rider_Intercept, \\
+    Child[10]=SelectAbility-IRI_TemplarShield, \\
+    Child[11]=SelectAbility-OneForAll, \\
+    Child[12]=SelectAbility-HunkerDown)
 ```
