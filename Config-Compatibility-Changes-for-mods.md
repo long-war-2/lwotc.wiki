@@ -303,6 +303,15 @@ DLCIdentifier="WOTC_ReliableEverVigilant"
 [WOTC_ReliableEverVigilant.X2Ability_EverVigilant]
 ;basic actions
 +EverVigilantIgnore=Loot ; Non-movement abilities that don't stop ever vigilant
++EverVigilantIgnore=Hack
++EverVigilantIgnore=Hack_Chest
++EverVigilantIgnore=Hack_ObjectiveChest
++EverVigilantIgnore=Hack_Workstation
++EverVigilantIgnore=CancelHack
++EverVigilantIgnore=IntrusionProtocol
++EverVigilantIgnore=HaywireProtocol
++EverVigilantIgnore=CancelIntrusion
++EverVigilantIgnore=CancelHaywire
 +EverVigilantIgnore=Interact
 +EverVigilantIgnore=Interact_OpenDoor ; opens doors
 +EverVigilantIgnore=Interact_OpenChest ; opens advent loot crates
