@@ -303,18 +303,6 @@ DLCIdentifier="WOTC_ReliableEverVigilant"
 [WOTC_ReliableEverVigilant.X2Ability_EverVigilant]
 ;basic actions
 +EverVigilantIgnore=Loot ; Non-movement abilities that don't stop ever vigilant
-+EverVigilantIgnore=Hack
-+EverVigilantIgnore=Hack_Chest
-+EverVigilantIgnore=Hack_ObjectiveChest
-+EverVigilantIgnore=Hack_Workstation
-+EverVigilantIgnore=CancelHack
-+EverVigilantIgnore=IntrusionProtocol
-+EverVigilantIgnore=HaywireProtocol
-+EverVigilantIgnore=CancelIntrusion
-+EverVigilantIgnore=CancelHaywire
-+EverVigilantIgnore=FullOverride
-+EverVigilantIgnore=CancelFullOverride
-+EverVigilantIgnore=Hack_Scan
 +EverVigilantIgnore=Interact
 +EverVigilantIgnore=Interact_OpenDoor ; opens doors
 +EverVigilantIgnore=Interact_OpenChest ; opens advent loot crates
@@ -368,6 +356,42 @@ DLCIdentifier="WOTC_ReliableEverVigilant"
 +EverVigilantIgnore=ABBBodyHarvest ; mod jam
 +EverVigilantIgnore=PAViciousBite ; mod jam
 
+;hacking
++EverVigilantIgnore=Hack
++EverVigilantIgnore=Hack_Chest
++EverVigilantIgnore=Hack_Workstation
++EverVigilantIgnore=Hack_ObjectiveChest
++EverVigilantIgnore=Hack_ElevatorControl
++EverVigilantIgnore=Hack_Scan
++EverVigilantIgnore=Hack_ElevatorControl
++EverVigilantIgnore=IntrusionProtocol
++EverVigilantIgnore=IntrusionProtocol_Chest
++EverVigilantIgnore=IntrusionProtocol_Workstation
++EverVigilantIgnore=IntrusionProtocol_ObjectiveChest
++EverVigilantIgnore=IntrusionProtocol_Scan
++EverVigilantIgnore=IntrusionProtocol_Hack_ElevatorControl
++EverVigilantIgnore=HaywireProtocol
+
++EverVigilantIgnore=FullOverride
++EverVigilantIgnore=LW2WotC_FullOverride
++EverVigilantIgnore=WOTC_APA_FullOverride
++EverVigilantIgnore=WOTC_APA_ReaperHack
++EverVigilantIgnore=Hack_CovertObjectiveChest
++EverVigilantIgnore=RTTechnopathy_Hack
++EverVigilantIgnore=RTTechnopathy_Chest
++EverVigilantIgnore=RTTechnopathy_Workstation
++EverVigilantIgnore=RTTechnopathy_ObjectiveChest
+
+; Finalizing a hack will stop Ever Vigilant
++EverVigilantStopOnAbility=FinalizeHack
++EverVigilantStopOnAbility=FinalizeIntrusion
++EverVigilantStopOnAbility=FinalizeHaywire
++EverVigilantStopOnAbility=FinalizeSKULLJACK
++EverVigilantStopOnAbility=FinalizeSKULLMINE
+
++EverVigilantStopOnAbility=FinalizeFullOverride
++EverVigilantStopOnAbility=WOTC_APA_FinalizeFullOverride
++EverVigilantStopOnAbility=RTFinalizeTechnopathyHack
 
 +EverVigilantStopOnAbility=OffensiveMovementExample ; Movement abilities that stops ever vigilant
 +OverwatchAbilities=Overwatch ; Overwatch abilities, goes from top to bottom, picks the first ability you have in the list where you have enough ammo to use
