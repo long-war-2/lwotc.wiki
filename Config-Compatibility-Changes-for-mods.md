@@ -315,6 +315,22 @@ DLCIdentifier="WOTC_ReliableEverVigilant"
 +EverVigilantIgnore=IntegratedComms ; These are hack rewards that have an ability trigger
 +EverVigilantIgnore=VideoFeed ; These are hack rewards that have an ability trigger
 +EverVigilantIgnore=DisguisedSignals ; These are hack rewards that have an ability trigger
++EverVigilantIgnore=Interact_PlantBomb
++EverVigilantIgnore=Interact_TakeVial
++EverVigilantIgnore=Interact_StasisTube
++EverVigilantIgnore=Interact_SweaterTube
++EverVigilantIgnore=Interact_ActivateSpark
++EverVigilantIgnore=Interact_AtmosphereComputer
++EverVigilantIgnore=Interact_DLC2Transmitter
++EverVigilantIgnore=AbortMission
++EverVigilantIgnore=PlaceEvacZone
+
+; Utility abilities
++EverVigilantIgnore=OverwatchOthers
++EverVigilantIgnore=OthersHunkerDown
++EverVigilantIgnore=PreviewLOS
++EverVigilantIgnore=PreviewMovement
++EverVigilantIgnore=PreviewBodyLocation
 
 ;base/lw abilities
 +EverVigilantIgnore=Fortify ; fortify 
@@ -356,12 +372,11 @@ DLCIdentifier="WOTC_ReliableEverVigilant"
 +EverVigilantIgnore=ABBBodyHarvest ; mod jam
 +EverVigilantIgnore=PAViciousBite ; mod jam
 
-;hacking
+; Hacking
 +EverVigilantIgnore=Hack
 +EverVigilantIgnore=Hack_Chest
 +EverVigilantIgnore=Hack_Workstation
 +EverVigilantIgnore=Hack_ObjectiveChest
-+EverVigilantIgnore=Hack_ElevatorControl
 +EverVigilantIgnore=Hack_Scan
 +EverVigilantIgnore=Hack_ElevatorControl
 +EverVigilantIgnore=IntrusionProtocol
