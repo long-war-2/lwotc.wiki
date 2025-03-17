@@ -1,5 +1,6 @@
-Config to add lw abilities to smart overwatch all, this should also work with overwatch all/others
-```
+## Smart Overwatch All
+This should also work with Overwatch all/others.
+```ini
 [XComGame.X2AIBTBehaviorTree]
 +EquivalentAbilities=( KeyName=Overwatch, EquivalentAbilityName[0]=LongWatch )
 
@@ -43,8 +44,9 @@ Config to add lw abilities to smart overwatch all, this should also work with ov
     Child[12]=SelectAbility-HunkerDown)
 ```
 
-Still Stop Wasting My Time Config for lw abilities
-```
+## [Still Stop Wasting My Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1793418015)
+`XComStillDontWasteMyTime.ini`:
+```ini
 [StillDontWasteMyTime.UISL_StrategyMap]
 DEFAULT_SPEED=2
 UPDATE_SPEED=2
@@ -288,15 +290,10 @@ DEFAULT_SPEED=1
 +CustomAbilities = (Ability=SI_SystemInfiltration,     Speed=2)
 
 ; Mods
-
-
-
-
-
 ```
 
-Reliable Ever Vigilant Config for lw abilities
-```
+## [Reliable Ever Vigilant](https://steamcommunity.com/sharedfiles/filedetails/?id=2071833199)
+```ini
 [WOTC_ReliableEverVigilant.X2DownloadableContentInfo_ReliableEverVigilant]
 DLCIdentifier="WOTC_ReliableEverVigilant"
 
@@ -412,4 +409,13 @@ DLCIdentifier="WOTC_ReliableEverVigilant"
 +OverwatchAbilities=Overwatch ; Overwatch abilities, goes from top to bottom, picks the first ability you have in the list where you have enough ammo to use
 +OverwatchAbilities=PistolOverwatch
 +TurnEndEventPriority=50 ; Increase this value to allow ever vigilant to stack with deep cover at all times, decrease to stop it from stacking with deep cover forever
+```
+
+## [Enemy Preview - Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2924342363)
+`XcomWOTC_EnemyPreview_Extended.ini`:
+```ini
++ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = CloseEncounters, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Red", MaxTileRange = 4)
++ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = KnifeEncounters, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Red", MaxTileRange = 4)
++ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = ZoneOfControl_LWEffect, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Green", MaxTileRange = 5)
++ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = Brawler, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Purple", MaxTileRange = 4)
 ```
