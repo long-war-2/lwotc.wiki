@@ -482,9 +482,6 @@ _Mods that are commonly requested. Feel free to subscribe to them and test them 
 * [WOTC] The Hive
 * [WotC] World War L 
 
-### Additional mods currently tested by p51douglas:
-
-_(5/20/21)_  The mods I have in my list are here: [p51douglas' LWOTC Modlist](https://steamcommunity.com/workshop/filedetails/?id=2057088483). Please note that this list WILL make your game harder. Not recommended for inexperienced WOTC/LWOTC players and suggested difficulty is Veteran/Commander. Please contact me on Discord with issues or feedback.
 
 ### Four collections of currently in use, compatible but not in use, incompatible and in-need-of-more-testing, by Kaeso Venator:
 
