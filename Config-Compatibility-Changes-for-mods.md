@@ -1,5 +1,5 @@
 ## Smart Overwatch All
-This should also work with Overwatch all/others.
+This should also work with Overwatch all/others. Apply these in the `XComAI.ini`
 ```ini
 [XComGame.X2AIBTBehaviorTree]
 +EquivalentAbilities=( KeyName=Overwatch, EquivalentAbilityName[0]=LongWatch )
@@ -45,7 +45,7 @@ This should also work with Overwatch all/others.
 ```
 
 ## [Still Stop Wasting My Time](https://steamcommunity.com/sharedfiles/filedetails/?id=1793418015)
-`XComStillDontWasteMyTime.ini`:
+Apply these in `XComStillDontWasteMyTime.ini`:
 ```ini
 [StillDontWasteMyTime.UISL_StrategyMap]
 DEFAULT_SPEED=2
@@ -293,6 +293,7 @@ DEFAULT_SPEED=1
 ```
 
 ## [Reliable Ever Vigilant](https://steamcommunity.com/sharedfiles/filedetails/?id=2071833199)
+Apply these in `XComGame.ini` , can remove ";" if you want the commented abilities to apply
 ```ini
 [WOTC_ReliableEverVigilant.X2DownloadableContentInfo_ReliableEverVigilant]
 DLCIdentifier="WOTC_ReliableEverVigilant"
@@ -330,44 +331,44 @@ DLCIdentifier="WOTC_ReliableEverVigilant"
 +EverVigilantIgnore=PreviewBodyLocation
 
 ;base/lw abilities
-+EverVigilantIgnore=Fortify ; fortify 
-+EverVigilantIgnore=Shadow ; shadow
-+EverVigilantIgnore=Dedication_LW ; dedication
-+EverVigilantIgnore=RapidTargeting ; rapid targeting
-+EverVigilantIgnore=QuickZap_LW ; quick zap
-+EverVigilantIgnore=Interference ; interference
-+EverVigilantIgnore=InspireAgility_LW ; inspire agility
-+EverVigilantIgnore=Ghostwalker ; ghostwalker
-+EverVigilantIgnore=RapidDeployment ; rapid deployment
-+EverVigilantIgnore=SkirmisherInterrupt_LW ; interrupt
-+EverVigilantIgnore=SkirmisherGrapple ; skirmisher's grapple
-+EverVigilantIgnore=Grapple ; grapple 
-+EverVigilantIgnore=GrapplePowered ; wraith suit grapple
-+EverVigilantIgnore=ScanningProtocol ; scanning protocol
-+EverVigilantIgnore=Quickburn ; quickburn
-+EverVigilantIgnore=ScoutScanner ; Reconnoiter
-+EverVigilantIgnore=FreeScanner ; Reconnoiter
-+EverVigilantIgnore=BodyShield ; Body Shield
-+EverVigilantIgnore=Nova ; Nova
-+EverVigilantIgnore=LightningHands ; Lightning Hands
-+EverVigilantIgnore=Incoming ; Incoming
-+EverVigilantIgnore=WallPhasing ; Wraith Suit Wraith
+;+EverVigilantIgnore=Fortify ; fortify 
+;+EverVigilantIgnore=Shadow ; shadow
+;+EverVigilantIgnore=Dedication_LW ; dedication
+;+EverVigilantIgnore=RapidTargeting ; rapid targeting
+;+EverVigilantIgnore=QuickZap_LW ; quick zap
+;+EverVigilantIgnore=Interference ; interference
+;+EverVigilantIgnore=InspireAgility_LW ; inspire agility
+;+EverVigilantIgnore=Ghostwalker ; ghostwalker
+;+EverVigilantIgnore=RapidDeployment ; rapid deployment
+;+EverVigilantIgnore=SkirmisherInterrupt_LW ; interrupt
+;+EverVigilantIgnore=SkirmisherGrapple ; skirmisher's grapple
+;+EverVigilantIgnore=Grapple ; grapple 
+;+EverVigilantIgnore=GrapplePowered ; wraith suit grapple
+;+EverVigilantIgnore=ScanningProtocol ; scanning protocol
+;+EverVigilantIgnore=Quickburn ; quickburn
+;+EverVigilantIgnore=ScoutScanner ; Reconnoiter
+;+EverVigilantIgnore=FreeScanner ; Reconnoiter
+;+EverVigilantIgnore=BodyShield ; Body Shield
+;+EverVigilantIgnore=Nova ; Nova
+;+EverVigilantIgnore=LightningHands ; Lightning Hands
+;+EverVigilantIgnore=Incoming ; Incoming
+;+EverVigilantIgnore=WallPhasing ; Wraith Suit Wraith
 
 ;mod jam abilities
-+EverVigilantIgnore=NimbleHands ; mod jam
-+EverVigilantIgnore=TitanStrike ; mod jam
-+EverVigilantIgnore=FiredUp_LW ; mod jam
-+EverVigilantIgnore=XcomSmartScanner ; mod jam
-+EverVigilantIgnore=F_PierceTheVeil ; mod jam
-+EverVigilantIgnore=MZBlink ; mod jam
-+EverVigilantIgnore=ShieldTaunt ; mod jam
-+EverVigilantIgnore=HiddenReserves ; mod jam
-+EverVigilantIgnore=MZFrigidWhisper ; mod jam
-+EverVigilantIgnore=BS_StrainMind ; mod jam
-+EverVigilantIgnore=BS_StrainMindPassive ; mod jam
-+EverVigilantIgnore=BS_RapidStun ; mod jam
-+EverVigilantIgnore=ABBBodyHarvest ; mod jam
-+EverVigilantIgnore=PAViciousBite ; mod jam
+;+EverVigilantIgnore=NimbleHands ; mod jam
+;+EverVigilantIgnore=TitanStrike ; mod jam
+;+EverVigilantIgnore=FiredUp_LW ; mod jam
+;+EverVigilantIgnore=XcomSmartScanner ; mod jam
+;+EverVigilantIgnore=F_PierceTheVeil ; mod jam
+;+EverVigilantIgnore=MZBlink ; mod jam
+;+EverVigilantIgnore=ShieldTaunt ; mod jam
+;+EverVigilantIgnore=HiddenReserves ; mod jam
+;+EverVigilantIgnore=MZFrigidWhisper ; mod jam
+;+EverVigilantIgnore=BS_StrainMind ; mod jam
+;+EverVigilantIgnore=BS_StrainMindPassive ; mod jam
+;+EverVigilantIgnore=BS_RapidStun ; mod jam
+;+EverVigilantIgnore=ABBBodyHarvest ; mod jam
+;+EverVigilantIgnore=PAViciousBite ; mod jam
 
 ; Hacking
 +EverVigilantIgnore=Hack
@@ -412,7 +413,7 @@ DLCIdentifier="WOTC_ReliableEverVigilant"
 ```
 
 ## [Enemy Preview - Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2924342363)
-`XcomWOTC_EnemyPreview_Extended.ini`:
+Apply these in the `XcomWOTC_EnemyPreview_Extended.ini`:
 ```ini
 +ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = CloseEncounters, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Red", MaxTileRange = 4)
 +ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = KnifeEncounters, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Red", MaxTileRange = 4)
