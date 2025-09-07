@@ -421,4 +421,7 @@ Apply these in the `XcomWOTC_EnemyPreview_Extended.ini`:
 +ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = CloseCombatSpecialist, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Blue", MaxTileRange = 4)
 +ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = ZoneOfControl_LWEffect, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Green", MaxTileRange = 5)
 +ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = Brawler, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Purple", MaxTileRange = 5)
++ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = LW_SoulStorm, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Purple", MaxTileRange = 5.333,  bReduceRangeToInt=false)
++ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = Nova, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_White", MaxTileRange = 2.666,  bReduceRangeToInt=false)
++ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = Gunslinger, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Yellow", MaxTileRange = 7.333,  bReduceRangeToInt=false)
 ```
