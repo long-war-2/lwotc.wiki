@@ -416,7 +416,9 @@ DLCIdentifier="WOTC_ReliableEverVigilant"
 Apply these in the `XcomWOTC_EnemyPreview_Extended.ini`:
 ```ini
 +ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = CloseEncounters, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Red", MaxTileRange = 4)
-+ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = KnifeEncounters, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Red", MaxTileRange = 4)
++ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = KnifeEncounters, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Red", MaxTileRange = 5)
++ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = KnifeEncountersExtendedRange, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Red", MaxTileRange = 6)
++ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = CloseCombatSpecialist, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Blue", MaxTileRange = 4)
 +ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = ZoneOfControl_LWEffect, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Green", MaxTileRange = 5)
-+ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = Brawler, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Purple", MaxTileRange = 4)
++ENEMY_PREVIEW_RANGED_EFFECTS = (EffectName = Brawler, IconPath = "img:///UILibrary_WOTC_EnemyPreview_Extended.target_InRange_Purple", MaxTileRange = 5)
 ```
